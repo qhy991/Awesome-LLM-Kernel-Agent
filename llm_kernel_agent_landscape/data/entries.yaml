@@ -1961,3 +1961,88 @@
   timeline_date: "2026-10"
   url: https://github.com/apple-aiml-research/ml-rsi-inference-bench
   notes: Provides 37 long-horizon vLLM and SGLang tasks covering day-0 model support, inference optimization, and regression repair on H100 and B200 GPUs.
+- id: warpline
+  name: Warpline
+  year: 2026
+  period: 2026+
+  category: Agent4Kernel
+  subcategory: Binary-level warp tracing
+  backends:
+  - CUDA
+  method_tags:
+  - agent
+  - binary-instrumentation
+  - warp-trace
+  - profiler-alignment
+  source: awesome_llm_kernel_agent
+  affiliation_short: Unknown
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: "2026-11"
+  url: https://arxiv.org/abs/2611.04331
+  notes: Instruments GPU binaries without recompilation and aligns warp-level traces with hardware profiling so kernel agents can target where time is spent.
+- id: ask_dont_equip
+  name: Ask, Don't Equip
+  year: 2026
+  period: 2026+
+  category: Agent4Kernel
+  subcategory: Question-driven kernel optimization
+  backends:
+  - CUDA
+  method_tags:
+  - agent
+  - question-driven
+  - hypothesis-selection
+  - kernel-optimization
+  source: awesome_llm_kernel_agent
+  affiliation_short: Snowflake · CMU · UCSD
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: "2026-11"
+  url: https://arxiv.org/abs/2611.03517
+  notes: Guides kernel optimization with explicit questions that select a hypothesis and the evidence needed to test it, reducing premature tool use and trial-heavy search.
+- id: ascendgym
+  name: AscendGYM
+  year: 2026
+  period: 2026+
+  category: Benchmarks
+  subcategory: Ascend NPU kernel optimization
+  backends:
+  - Ascend NPU
+  method_tags:
+  - benchmark
+  - kernel-optimization
+  - real-workload-shapes
+  - cost-aware
+  source: awesome_llm_kernel_agent
+  affiliation_short: SLAI
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: "2026-11"
+  url: https://arxiv.org/abs/2611.17621
+  notes: Provides 48 Ascend kernels across three difficulty levels with data types and tensor shapes sampled from real training and inference workloads.
+- id: metakernelbench
+  name: MetaKernelBench
+  year: 2026
+  period: 2026+
+  category: Benchmarks
+  subcategory: Kernel knowledge transfer
+  backends:
+  - CuTe DSL
+  - TIRx
+  method_tags:
+  - benchmark
+  - knowledge-transfer
+  - agent-memory
+  - dsl-portability
+  source: awesome_llm_kernel_agent
+  affiliation_short: Unknown
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: "2026-10"
+  url: https://arxiv.org/abs/2610.05014
+  notes: Tests whether experience learned for a fused subgraph in one GPU DSL transfers to a fresh implementation of the same problem in another DSL.
