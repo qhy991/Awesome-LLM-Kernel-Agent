@@ -1891,3 +1891,73 @@
   show_in_report: true
   show_in_full: true
   highlight: true
+- id: together_compiler
+  name: Together Compiler
+  year: 2026
+  period: 2026+
+  category: Agent4Kernel
+  subcategory: Continual agentic inference compilation
+  backends:
+  - GPU
+  method_tags:
+  - agent
+  - continual-optimization
+  - inference-compilation
+  - megakernel
+  - persistent-engine
+  source: awesome_llm_kernel_agent
+  affiliation_short: Together AI
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: "2026-11"
+  url: https://arxiv.org/abs/2611.14681
+  notes: Builds a continual agent optimization loop around persistent engines and parallelism seeding, targeting whole-model inference forwards rather than isolated kernels.
+- id: infrathon
+  name: Infrathon
+  year: 2026
+  period: 2026+
+  category: Benchmarks
+  subcategory: Long-horizon AI infrastructure optimization
+  backends:
+  - GPU
+  method_tags:
+  - benchmark
+  - coding-agent
+  - long-horizon
+  - ai-infrastructure
+  - inference-optimization
+  source: awesome_llm_kernel_agent
+  affiliation_short: Unknown
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: "2026-11"
+  url: https://arxiv.org/abs/2611.11995
+  notes: Evaluates frontier agents on diverse 24-hour AI infrastructure tasks and reports how model rankings change with the evaluation horizon.
+- id: rsi_inference_bench
+  name: RSI-Inference Bench
+  year: 2026
+  period: 2026+
+  category: Benchmarks
+  subcategory: Long-horizon self-improving inference systems
+  backends:
+  - H100
+  - B200
+  - vLLM
+  - SGLang
+  method_tags:
+  - benchmark
+  - coding-agent
+  - inference-serving
+  - long-horizon
+  - day-0-support
+  - regression-fix
+  source: awesome_llm_kernel_agent
+  affiliation_short: Apple
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: "2026-10"
+  url: https://github.com/apple-aiml-research/ml-rsi-inference-bench
+  notes: Provides 37 long-horizon vLLM and SGLang tasks covering day-0 model support, inference optimization, and regression repair on H100 and B200 GPUs.

@@ -52,9 +52,11 @@ def translate_papers_block(en_readme: str, zh: dict) -> str:
         "> This section covers methods that use LLMs to automatically generate and optimize GPU kernels across various platforms.",
         f"> {zh['methods_desc']}",
     )
-    papers_block = papers_block.replace(
-        "<summary><b>📋 View All Methods (82 papers)</b></summary>",
+    papers_block = re.sub(
+        r"<summary><b>📋 View All Methods \(\d+ papers\)</b></summary>",
         f"<summary><b>📋 {zh['methods_summary']}</b></summary>",
+        papers_block,
+        count=1,
     )
     papers_block = re.sub(
         r"\| Title .* \|                                     Topics                                      \|",

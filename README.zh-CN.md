@@ -224,6 +224,9 @@ timeline
     2026-10 : JustGoal
              : Evolving Agent Teams
              : SEIS
+             : RSI-Inference Bench
+    2026-11 : Together Compiler
+             : Infrathon
 ```
 
 <!-- LANDSCAPE-TIMELINE-FULL:END -->
@@ -307,6 +310,7 @@ flowchart TB
         seis["SEIS<br/><i>Agentic inference-engine self-evolution</i>"]
         solar["SOLAR<br/><i>SOL performance analysis</i>"]
         stitchcuda["StitchCUDA<br/><i>Multi-agent + RL</i>"]
+        together_compiler["Together Compiler<br/><i>Continual agentic inference compilation</i>"]
         xe_forge["Xe-Forge<br/><i>Intel GPU multi-stage</i>"]
         davinci_kernel["daVinci-kernel<br/><i>Co-evolving skill library</i>"]
     end
@@ -339,11 +343,13 @@ flowchart TB
         flashinfer_bench["FlashInfer-Bench<br/><i>Inference virtuous cycle</i>"]
         iso_bench["ISO-Bench<br/><i>Real-world inference optimization patches</i>"]
         inferencebench["InferenceBench<br/><i>Open-ended inference-serving optimization</i>"]
+        infrathon["Infrathon<br/><i>Long-horizon AI infrastructure optimization</i>"]
         kernelbench_verified["KernelBench-Verified<br/><i>Robust KernelBench evaluation</i>"]
         kernelbenchx["KernelBenchX<br/><i>Failure analysis</i>"]
         kernelcraft["KernelCraft<br/><i>Emerging hardware</i>"]
         kernelgenbench["KernelGenBench<br/><i>Multi-source and multi-chip evaluation</i>"]
         ptxbench["PTXBench<br/><i>Architecture-specific PTX evaluation and adaptation</i>"]
+        rsi_inference_bench["RSI-Inference Bench<br/><i>Long-horizon self-improving inference systems</i>"]
         rooflinebench["RooflineBench<br/><i>Roofline analysis</i>"]
         sol_execbench["SOL-ExecBench<br/><i>Speed-of-light</i>"]
         swe_serve["SWE-Serve<br/><i>Production inference-engineering evaluation</i>"]
@@ -392,10 +398,11 @@ cd llm_kernel_agent_landscape && make svg pptx drawio
 > 本节涵盖使用 LLM 在各平台上自动生成与优化 GPU 内核的方法。
 
 <details open>
-<summary><b>📋 查看全部方法（82 篇）</b></summary>
+<summary><b>📋 查看全部方法（83 篇）</b></summary>
 
 | 标题 | 发表 venue | 日期 | 代码 | 第一作者 | 末位作者 | 单位 | 主题 |
 | :--- | :------ | :--- | :--- | :--- | :--- | :--- | :--- |
+| [**Together Compiler: Continual Compilation for AI Inference**](https://arxiv.org/abs/2611.14681) | arXiv | 2026-11 | - | Simran Arora | - | Together AI | `Agent` `Continual-Compilation` `Inference-Optimization` `Megakernel` `Persistent-Engine` |
 | [**ForgeKernel: Self-Evolving Kernels Catching and Surpassing Experts and Agents**](https://openreview.net/forum?id=EtV3f5BPD4) | OpenReview | - | - | - | - | - | `Kernel-Optimization` `Agent` `Self-Evolution` |
 | [**JustGoal: With Only a Goal, the AI Baseline Is Above the Expert Kernels**](https://arxiv.org/abs/2610.36434) | arXiv | 2026-10 | [GitHub](https://github.com/OpenBMB/JustGoal) | Yaojian Chen | Zhiyuan Liu | Tsinghua University; ModelBest; Harbin Institute of Technology; University of Chinese Academy of Sciences | `CUDA` `B200` `Goal-Only-Baseline` `Kernel-Optimization` `Agent` `Evaluation` |
 | [**Evolving Agent Teams**](https://arxiv.org/abs/2610.36848) | NeurIPS 2026 | 2026-10 | [GitHub](https://github.com/caoshiyi/EAT) | Shiyi Cao | Ion Stoica | University of California, Berkeley | `Multi-Agent` `Team-Evolution` `GPU-Kernel` `Persistent-Memory` `CUDA` `AMD` `Apple-Silicon` |
@@ -501,6 +508,8 @@ cd llm_kernel_agent_landscape && make svg pptx drawio
 
 | 标题 | 发表 venue | 日期 | 代码 | 第一作者 | 末位作者 | 单位 | 平台 |
 | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------: | :-----: | :---------------------------------------------------------------------------------------------------------------------: | :----------------------------: | :---------------------------: | :---------------------------------------------------------------------------------------: | :--------------------------------: |
+| [**Infrathon: Benchmarking Language Agents for Real-World, Long-Horizon AI Infra Optimization**](https://arxiv.org/abs/2611.11995) | arXiv | 2026-11 | - | Radha Poovendran | - | - | `Agent-Benchmark` `Long-Horizon` `AI-Infrastructure` `Inference-Optimization` `GPU` |
+| [**RSI-Inference Bench: A Long-Horizon Benchmark for Self-Improving Inference Systems**](https://github.com/apple-aiml-research/ml-rsi-inference-bench) | GitHub | 2026-10 | [GitHub](https://github.com/apple-aiml-research/ml-rsi-inference-bench) | Junteng Liu | Ruixiang Zhang | Apple | `Inference-Systems` `Coding-Agent` `Long-Horizon` `vLLM` `SGLang` `Day-0-Support` `Regression-Fix` `H100` `B200` |
 | [**SiliconBench: Speed, Memory, and Fidelity for LLM Serving on Unified-Memory Desktops**](https://arxiv.org/abs/2609.19169) | arXiv | 2026-09 | [GitHub](https://github.com/WindChimeRan/SiliconBench) | Ranran Haoran Zhang | Rui Zhang | Penn State University; University of Illinois Urbana-Champaign; EXO Labs | `Apple-Silicon` `Unified-Memory` `LLM-Serving` `Benchmark` `Latency` `Fidelity` |
 | [**AMDKernelVault: Large-Scale Datasets and Agentic Training for AMD GPU Kernel Optimization**](https://arxiv.org/abs/2609.12471) | arXiv | 2026-09 | [Code](https://github.com/AMD-AGI/hip_kernel_llm_lab) · [Dataset](https://huggingface.co/datasets/amd/AIG-Datasets) | Ji Liu | Emad Barsoum | AMD | `HIP` `Triton` `ROCm` `Dataset` `Agentic-Generation` `Execution-Verified` `SFT` `RL` |
 | [**InferenceBench: A Benchmark for Open-Ended LLM Inference Optimization by AI Agents**](https://arxiv.org/abs/2607.20468) | arXiv | 2026-07 | [GitHub](https://github.com/aisa-group/InferenceBench) | Jehyeok Yeon | Maksym Andriushchenko | AISA | `H100` `vLLM` `SGLang` `Inference-Serving` `Agent-Benchmark` `Open-Ended-Optimization` |
