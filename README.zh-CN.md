@@ -213,6 +213,7 @@ timeline
              : Zomboss
              : PTXBench
              : Contract-Grade Verifier
+             : KernelArc
     2026-09 : AMDKernelVault
              : KernelOPT
              : FlashVector
@@ -226,6 +227,7 @@ timeline
              : SEIS
              : RSI-Inference Bench
              : MetaKernelBench
+             : DuoDiscover
     2026-11 : Together Compiler
              : Infrathon
              : Warpline
@@ -297,6 +299,7 @@ flowchart TB
         autokernel["AutoKernel<br/><i>Iterative agent-driven search</i>"]
         automegakernel["AutoMegaKernel<br/><i>Megakernel agent harness</i>"]
         cuco["CUCo<br/><i>Compute-comm co-design</i>"]
+        duodiscover["DuoDiscover<br/><i>Proxy-guided autonomous discovery</i>"]
         evolving_agent_teams["Evolving Agent Teams<br/><i>Supervisor-driven team evolution</i>"]
         fact["FACT<br/><i>3-stage agentic</i>"]
         flashvector["FlashVector<br/><i>Hierarchical serving-stack optimization</i>"]
@@ -306,6 +309,7 @@ flowchart TB
         k_search["K-Search<br/><i>Co-evolving world model</i>"]
         keet["KEET<br/><i>Profiling explanation</i>"]
         kernel_contracts["Kernel Contracts<br/><i>Correctness specification</i>"]
+        kernelarc["KernelArc<br/><i>Multi-agent strategy coordination</i>"]
         kernelfoundry["KernelFoundry<br/><i>Hardware-aware evolution</i>"]
         kernelopt["KernelOPT<br/><i>Dispatch-aware compiled-model optimization</i>"]
         kernelskill["KernelSkill<br/><i>Multi-agent + memory</i>"]
@@ -406,13 +410,14 @@ cd llm_kernel_agent_landscape && make svg pptx drawio
 > 本节涵盖使用 LLM 在各平台上自动生成与优化 GPU 内核的方法。
 
 <details open>
-<summary><b>📋 查看全部方法（85 篇）</b></summary>
+<summary><b>📋 查看全部方法（86 篇）</b></summary>
 
 | 标题 | 发表 venue | 日期 | 代码 | 第一作者 | 末位作者 | 单位 | 主题 |
 | :--- | :------ | :--- | :--- | :--- | :--- | :--- | :--- |
 | [**Together Compiler: Continual Compilation for AI Inference**](https://arxiv.org/abs/2611.14681) | arXiv | 2026-11 | - | Simran Arora | - | Together AI | `Agent` `Continual-Compilation` `Inference-Optimization` `Megakernel` `Persistent-Engine` |
 | [**Warpline: Binary-Level Tracing and Unified Evidence for Agentic GPU Kernel Optimization**](https://arxiv.org/abs/2611.04331) | arXiv | 2026-11 | - | Junyu Yin | Keren Zhou | - | `CUDA` `Binary-Instrumentation` `Warp-Trace` `Profiler-Alignment` `Agent` |
 | [**Ask, Don't Equip: Question-Driven Coding Agents for Deep Kernel Optimization**](https://arxiv.org/abs/2611.03517) | arXiv | 2026-11 | - | Gabriele Oliaro | Samyam Rajbhandari | Snowflake AI Research; Carnegie Mellon University; University of California, San Diego | `CUDA` `Question-Driven-Agent` `Hypothesis-Selection` `Kernel-Optimization` |
+| [**KernelArc: A Multi-Agent Framework for GPU Kernel Optimization**](https://arxiv.org/abs/2608.17071) | arXiv | 2026-08 | - | Joyjit Kundu | Ludovic Denoyer | - | `CUDA` `Multi-Agent` `Conclusions-Only-Memory` `Benchmark-Guard` `Plateau-Triggered-Drafting` `SOL-ExecBench` |
 | [**ForgeKernel: Self-Evolving Kernels Catching and Surpassing Experts and Agents**](https://openreview.net/forum?id=EtV3f5BPD4) | OpenReview | - | - | - | - | - | `Kernel-Optimization` `Agent` `Self-Evolution` |
 | [**JustGoal: With Only a Goal, the AI Baseline Is Above the Expert Kernels**](https://arxiv.org/abs/2610.36434) | arXiv | 2026-10 | [GitHub](https://github.com/OpenBMB/JustGoal) | Yaojian Chen | Zhiyuan Liu | Tsinghua University; ModelBest; Harbin Institute of Technology; University of Chinese Academy of Sciences | `CUDA` `B200` `Goal-Only-Baseline` `Kernel-Optimization` `Agent` `Evaluation` |
 | [**Evolving Agent Teams**](https://arxiv.org/abs/2610.36848) | NeurIPS 2026 | 2026-10 | [GitHub](https://github.com/caoshiyi/EAT) | Shiyi Cao | Ion Stoica | University of California, Berkeley | `Multi-Agent` `Team-Evolution` `GPU-Kernel` `Persistent-Memory` `CUDA` `AMD` `Apple-Silicon` |
@@ -503,6 +508,7 @@ cd llm_kernel_agent_landscape && make svg pptx drawio
 
 | 标题 | 发表 venue | 日期 | 代码 | 第一作者 | 单位 | 主题 |
 | :---------------------------------------------------------------------------------------------------------------- | :---: | :-----: | :-------------------------------------------: | :---------------: | :---------------------------------------------------------------------------------------: | :-----------------------------------------: |
+| [**DuoDiscover: Scaling Autonomous Discovery Beyond the Evaluation Bottleneck**](https://arxiv.org/abs/2610.17184) | arXiv | 2026-10 | - | Shubham Agarwal | - | `Coding-Agent` `Autonomous-Discovery` `Proxy-Evaluation` `Fidelity-Testing` `Search-Orchestration` |
 | [**Harness Engineering for LLM-Driven GPU Kernel Generation**](https://arxiv.org/abs/2607.17979) | arXiv | 2026-07 | [GitHub](https://github.com/syhya/mlsys26-flashinfer-contest) | Yue Shui | Baidu, Inc. | `CUDA` `Triton` `Harness` `Profile-Backed-Controller` `Artifact-Provenance` `Blackwell` |
 | [**Are LLM-Generated GPU Kernels Production-Ready? A Trace-Driven Benchmark and Optimization Agent**](https://arxiv.org/abs/2607.14541) | arXiv | 2026-07 | [Bench](https://github.com/alibaba/atrex-bench) · [Agent](https://github.com/alibaba/atrex-kernel-agent) | Lingyun Yang | ATREX Team, Alibaba Group | `Agent` `Production-Traces` `Roofline` `Optimization-Dropout` `Knowledge-Base` |
 | [**Using GUI Agent for Electronic Design Automation**](https://arxiv.org/pdf/2512.11611)                          | arXiv | 2025-12 | [GitHub](https://github.com/aiben-ch/GUI-EDA) |     Chunyi Li     | Nanyang Technological University / Shanghai Jiao Tong University / Shanghai AI Laboratory |    `GUI-Agent` `EDA` `CAD` `Multimodal`     |

@@ -2046,3 +2046,49 @@
   timeline_date: "2026-10"
   url: https://arxiv.org/abs/2610.05014
   notes: Tests whether experience learned for a fused subgraph in one GPU DSL transfers to a fresh implementation of the same problem in another DSL.
+- id: kernelarc
+  name: KernelArc
+  year: 2026
+  period: 2026+
+  category: Agent4Kernel
+  subcategory: Multi-agent strategy coordination
+  backends:
+  - CUDA
+  - H100
+  - B200
+  method_tags:
+  - multi-agent
+  - conclusions-only-memory
+  - benchmark-guard
+  - plateau-triggered-drafting
+  - sol-execbench
+  source: awesome_llm_kernel_agent
+  affiliation_short: Unknown
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: "2026-08"
+  url: https://arxiv.org/abs/2608.17071
+  notes: Runs strategy-specialized kernel agents in parallel through conclusions-only shared memory, deterministic benchmark guards, and plateau-triggered drafting.
+- id: duodiscover
+  name: DuoDiscover
+  year: 2026
+  period: 2026+
+  category: Agent4Kernel
+  subcategory: Proxy-guided autonomous discovery
+  backends:
+  - Coding Agent
+  method_tags:
+  - coding-agent
+  - autonomous-discovery
+  - proxy-evaluation
+  - fidelity-testing
+  - search-orchestration
+  source: awesome_llm_kernel_agent
+  affiliation_short: Unknown
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: "2026-10"
+  url: https://arxiv.org/abs/2610.17184
+  notes: Lets coding-agent workers co-discover optimization targets and fast proxy evaluators, with fidelity tests that invalidate proxies whose rankings drift from the true objective.
