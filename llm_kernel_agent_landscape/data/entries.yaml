@@ -2092,3 +2092,135 @@
   timeline_date: "2026-10"
   url: https://arxiv.org/abs/2610.17184
   notes: Lets coding-agent workers co-discover optimization targets and fast proxy evaluators, with fidelity tests that invalidate proxies whose rankings drift from the true objective.
+- id: kernel_audit
+  name: KernelAudit
+  year: 2026
+  period: 2026+
+  category: Agent4Kernel
+  subcategory: Validator contract auditing
+  backends:
+  - CUDA
+  method_tags:
+  - validator-audit
+  - contract-awareness
+  - library-constraints
+  - kernel-generation
+  source: awesome_llm_kernel_agent
+  affiliation_short: Unknown
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: "2026-11"
+  url: https://arxiv.org/abs/2611.15506
+  notes: Audits validators used to accept or reject generated kernels, focusing on missed forbidden-library use and incorrect rejection of permitted libraries.
+- id: lark
+  name: LARK
+  year: 2026
+  period: 2026+
+  category: Agent4Kernel
+  subcategory: Lean-assisted kernel verification
+  backends:
+  - CUDA
+  - Lean
+  method_tags:
+  - formal-verification
+  - functional-equivalence
+  - memory-safety
+  - lean
+  source: awesome_llm_kernel_agent
+  affiliation_short: University of Cambridge
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: "2026-11"
+  url: https://arxiv.org/abs/2611.02028
+  notes: Uses an agentic Lean workflow to prove functional and memory behavior equivalence between generated GPU kernels and PyTorch references.
+- id: compoundingkernel
+  name: CompoundingKernel
+  year: 2026
+  period: 2026+
+  category: Agent4Kernel
+  subcategory: Self-improving kernel search
+  backends:
+  - CUDA
+  - B200
+  method_tags:
+  - self-improving-search
+  - sol-execbench
+  - kernel-archive
+  - agent
+  source: awesome_llm_kernel_agent
+  affiliation_short: Unknown
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: "2026-11"
+  url: https://arxiv.org/abs/2611.19230
+  notes: Starts kernel search without reference kernels or scores and maintains a per-problem external archive of verified candidates and results.
+- id: hp_agent_bench
+  name: HPCAgent-Bench
+  year: 2026
+  period: 2026+
+  category: Benchmarks
+  subcategory: Agent harness and skill benchmarking
+  backends:
+  - CPU
+  - GPU
+  - HPC
+  method_tags:
+  - benchmark
+  - agent-harness
+  - skills
+  - code-optimization
+  source: awesome_llm_kernel_agent
+  affiliation_short: ETH Zurich
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: "2026-10"
+  url: https://arxiv.org/abs/2610.20673
+  notes: Provides 722 kernels in loop, HPC-code, and ML-model tracks to isolate the effects of agents, harnesses, and skills across CPU and GPU targets.
+- id: d2k_bench
+  name: D2K-Bench
+  year: 2026
+  period: 2026+
+  category: Benchmarks
+  subcategory: Design-guided kernel translation
+  backends:
+  - CUDA
+  method_tags:
+  - benchmark
+  - design-guidance
+  - dataflow
+  - optimization-knowledge
+  source: awesome_llm_kernel_agent
+  affiliation_short: Unknown
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: "2026-10"
+  url: https://arxiv.org/abs/2610.03226
+  notes: Measures whether agents translate high-level algorithms, dataflow designs, and low-level optimization guidance into efficient GPU kernels.
+- id: proving_generated_kernels
+  name: Proving LLM-Generated GPU Kernels Correct and Safe
+  year: 2026
+  period: 2026+
+  category: Agent4Kernel
+  subcategory: Lean and VerCors verification
+  backends:
+  - CUDA
+  - Lean
+  - VerCors
+  method_tags:
+  - formal-verification
+  - floating-point
+  - safety
+  - kernel-generation
+  source: awesome_llm_kernel_agent
+  affiliation_short: Unknown
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: "2026-10"
+  url: https://arxiv.org/abs/2610.24548
+  notes: Uses a language-model agent with Velvet in Lean and VerCors to prove semantic equivalence and safety properties of generated CUDA kernels.

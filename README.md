@@ -228,11 +228,17 @@ timeline
              : RSI-Inference Bench
              : MetaKernelBench
              : DuoDiscover
+             : HPCAgent-Bench
+             : D2K-Bench
+             : Proving LLM-Generated GPU Kernels Correct and Safe
     2026-11 : Together Compiler
              : Infrathon
              : Warpline
              : Ask, Don't Equip
              : AscendGYM
+             : KernelAudit
+             : LARK
+             : CompoundingKernel
 ```
 
 <!-- LANDSCAPE-TIMELINE-FULL:END -->
@@ -299,6 +305,7 @@ flowchart TB
         autokernel["AutoKernel<br/><i>Iterative agent-driven search</i>"]
         automegakernel["AutoMegaKernel<br/><i>Megakernel agent harness</i>"]
         cuco["CUCo<br/><i>Compute-comm co-design</i>"]
+        compoundingkernel["CompoundingKernel<br/><i>Self-improving kernel search</i>"]
         duodiscover["DuoDiscover<br/><i>Proxy-guided autonomous discovery</i>"]
         evolving_agent_teams["Evolving Agent Teams<br/><i>Supervisor-driven team evolution</i>"]
         fact["FACT<br/><i>3-stage agentic</i>"]
@@ -310,12 +317,15 @@ flowchart TB
         keet["KEET<br/><i>Profiling explanation</i>"]
         kernel_contracts["Kernel Contracts<br/><i>Correctness specification</i>"]
         kernelarc["KernelArc<br/><i>Multi-agent strategy coordination</i>"]
+        kernel_audit["KernelAudit<br/><i>Validator contract auditing</i>"]
         kernelfoundry["KernelFoundry<br/><i>Hardware-aware evolution</i>"]
         kernelopt["KernelOPT<br/><i>Dispatch-aware compiled-model optimization</i>"]
         kernelskill["KernelSkill<br/><i>Multi-agent + memory</i>"]
+        lark["LARK<br/><i>Lean-assisted kernel verification</i>"]
         llm4llm["LLM4LLM<br/><i>Deployment-aware kernel optimization</i>"]
         model2kernel["Model2Kernel<br/><i>Symbolic execution safety</i>"]
         optiml["OptiML<br/><i>Two-stage synthesis</i>"]
+        proving_generated_kernels["Proving LLM-Generated GPU Kernels Correct and Safe<br/><i>Lean and VerCors verification</i>"]
         seis["SEIS<br/><i>Agentic inference-engine self-evolution</i>"]
         solar["SOLAR<br/><i>SOL performance analysis</i>"]
         stitchcuda["StitchCUDA<br/><i>Multi-agent + RL</i>"]
@@ -350,8 +360,10 @@ flowchart TB
         ascendgym["AscendGYM<br/><i>Ascend NPU kernel optimization</i>"]
         cudabench["CUDABench<br/><i>Text-to-CUDA</i>"]
         contract_grade_verifier["Contract-Grade Verifier<br/><i>Adversarial correctness verification</i>"]
+        d2k_bench["D2K-Bench<br/><i>Design-guided kernel translation</i>"]
         fastkernels["FastKernels<br/><i>Production inference alignment</i>"]
         flashinfer_bench["FlashInfer-Bench<br/><i>Inference virtuous cycle</i>"]
+        hp_agent_bench["HPCAgent-Bench<br/><i>Agent harness and skill benchmarking</i>"]
         iso_bench["ISO-Bench<br/><i>Real-world inference optimization patches</i>"]
         inferencebench["InferenceBench<br/><i>Open-ended inference-serving optimization</i>"]
         infrathon["Infrathon<br/><i>Long-horizon AI infrastructure optimization</i>"]
@@ -409,13 +421,14 @@ cd llm_kernel_agent_landscape && make svg pptx drawio
 > This section covers methods that use LLMs to automatically generate and optimize GPU kernels across various platforms.
 
 <details open>
-<summary><b>📋 View All Methods (86 papers)</b></summary>
+<summary><b>📋 View All Methods (87 papers)</b></summary>
 
 | Title                                                                                                                                                                                                                                     |     Venue      |  Date   |                                                   Code                                                    |    First Author     |    Last Author     |                                                                                                                                     Affiliation                                                                                                                                     |                                     Topics                                      |
 | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :------------: | :-----: | :-------------------------------------------------------------------------------------------------------: | :-----------------: | :----------------: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :-----------------------------------------------------------------------------: |
 | [**Together Compiler: Continual Compilation for AI Inference**](https://arxiv.org/abs/2611.14681) | arXiv | 2026-11 | - | Simran Arora | - | Together AI | `Agent` `Continual-Compilation` `Inference-Optimization` `Megakernel` `Persistent-Engine` |
 | [**Warpline: Binary-Level Tracing and Unified Evidence for Agentic GPU Kernel Optimization**](https://arxiv.org/abs/2611.04331) | arXiv | 2026-11 | - | Junyu Yin | Keren Zhou | - | `CUDA` `Binary-Instrumentation` `Warp-Trace` `Profiler-Alignment` `Agent` |
 | [**Ask, Don't Equip: Question-Driven Coding Agents for Deep Kernel Optimization**](https://arxiv.org/abs/2611.03517) | arXiv | 2026-11 | - | Gabriele Oliaro | Samyam Rajbhandari | Snowflake AI Research; Carnegie Mellon University; University of California, San Diego | `CUDA` `Question-Driven-Agent` `Hypothesis-Selection` `Kernel-Optimization` |
+| [**CompoundingKernel: Self-Improving from Zero to First**](https://arxiv.org/abs/2611.19230) | arXiv | 2026-11 | - | Qian Qu | Benoit Dumoulin | - | `CUDA` `Self-Improving-Search` `SOL-ExecBench` `Kernel-Archive` `Agent` |
 | [**KernelArc: A Multi-Agent Framework for GPU Kernel Optimization**](https://arxiv.org/abs/2608.17071) | arXiv | 2026-08 | - | Joyjit Kundu | Ludovic Denoyer | - | `CUDA` `Multi-Agent` `Conclusions-Only-Memory` `Benchmark-Guard` `Plateau-Triggered-Drafting` `SOL-ExecBench` |
 | [**ForgeKernel: Self-Evolving Kernels Catching and Surpassing Experts and Agents**](https://openreview.net/forum?id=EtV3f5BPD4) | OpenReview | - | - | - | - | - | `Kernel-Optimization` `Agent` `Self-Evolution` |
 | [**JustGoal: With Only a Goal, the AI Baseline Is Above the Expert Kernels**](https://arxiv.org/abs/2610.36434) | arXiv | 2026-10 | [GitHub](https://github.com/OpenBMB/JustGoal) | Yaojian Chen | Zhiyuan Liu | Tsinghua University; ModelBest; Harbin Institute of Technology; University of Chinese Academy of Sciences | `CUDA` `B200` `Goal-Only-Baseline` `Kernel-Optimization` `Agent` `Evaluation` |
@@ -508,6 +521,9 @@ cd llm_kernel_agent_landscape && make svg pptx drawio
 | Title                                                                                                             | Venue |  Date   |                     Code                      |   First Author    |                                        Affiliation                                        |                   Topics                    |
 | :---------------------------------------------------------------------------------------------------------------- | :---: | :-----: | :-------------------------------------------: | :---------------: | :---------------------------------------------------------------------------------------: | :-----------------------------------------: |
 | [**DuoDiscover: Scaling Autonomous Discovery Beyond the Evaluation Bottleneck**](https://arxiv.org/abs/2610.17184) | arXiv | 2026-10 | - | Shubham Agarwal | - | `Coding-Agent` `Autonomous-Discovery` `Proxy-Evaluation` `Fidelity-Testing` `Search-Orchestration` |
+| [**KernelAudit: Contract-Aware Auditing of Validators for LLM-Generated GPU Kernels**](https://arxiv.org/abs/2611.15506) | arXiv | 2026-11 | - | Ziyuan Li | - | `Validator-Audit` `Contract-Awareness` `Library-Constraints` `Kernel-Generation` |
+| [**LARK: Lean-Assisted Reasoning for LLM-Generated GPU Kernels**](https://arxiv.org/abs/2611.02028) | arXiv | 2026-11 | - | Zixi Zhang | University of Cambridge | `CUDA` `Lean` `Formal-Verification` `Functional-Equivalence` `Memory-Safety` |
+| [**Proving LLM-Generated GPU Kernels Correct and Safe: Floating-Point Verification in Lean and VerCors**](https://arxiv.org/abs/2610.24548) | arXiv | 2026-10 | - | Archibald Browne | - | `CUDA` `Lean` `VerCors` `Floating-Point-Verification` `Safety` |
 | [**Harness Engineering for LLM-Driven GPU Kernel Generation**](https://arxiv.org/abs/2607.17979) | arXiv | 2026-07 | [GitHub](https://github.com/syhya/mlsys26-flashinfer-contest) | Yue Shui | Baidu, Inc. | `CUDA` `Triton` `Harness` `Profile-Backed-Controller` `Artifact-Provenance` `Blackwell` |
 | [**Are LLM-Generated GPU Kernels Production-Ready? A Trace-Driven Benchmark and Optimization Agent**](https://arxiv.org/abs/2607.14541) | arXiv | 2026-07 | [Bench](https://github.com/alibaba/atrex-bench) · [Agent](https://github.com/alibaba/atrex-kernel-agent) | Lingyun Yang | ATREX Team, Alibaba Group | `Agent` `Production-Traces` `Roofline` `Optimization-Dropout` `Knowledge-Base` |
 | [**Using GUI Agent for Electronic Design Automation**](https://arxiv.org/pdf/2512.11611)                          | arXiv | 2025-12 | [GitHub](https://github.com/aiben-ch/GUI-EDA) |     Chunyi Li     | Nanyang Technological University / Shanghai Jiao Tong University / Shanghai AI Laboratory |    `GUI-Agent` `EDA` `CAD` `Multimodal`     |
@@ -526,7 +542,9 @@ cd llm_kernel_agent_landscape && make svg pptx drawio
 | [**AscendGYM: A Cost-Aware Kernel Optimization Benchmark for Real-World Workloads on Ascend NPUs**](https://arxiv.org/abs/2611.17621) | arXiv | 2026-11 | [GitHub](https://github.com/SLAI-AITP/AscendGYM) | AI Training Platform Team | Zhiquan Luo | SLAI | `Ascend-NPU` `Kernel-Optimization` `Real-Workload-Shapes` `Cost-Aware` `Agent-Benchmark` |
 | [**Infrathon: Benchmarking Language Agents for Real-World, Long-Horizon AI Infra Optimization**](https://arxiv.org/abs/2611.11995) | arXiv | 2026-11 | - | Radha Poovendran | - | - | `Agent-Benchmark` `Long-Horizon` `AI-Infrastructure` `Inference-Optimization` `GPU` |
 | [**RSI-Inference Bench: A Long-Horizon Benchmark for Self-Improving Inference Systems**](https://github.com/apple-aiml-research/ml-rsi-inference-bench) | GitHub | 2026-10 | [GitHub](https://github.com/apple-aiml-research/ml-rsi-inference-bench) | Junteng Liu | Ruixiang Zhang | Apple | `Inference-Systems` `Coding-Agent` `Long-Horizon` `vLLM` `SGLang` `Day-0-Support` `Regression-Fix` `H100` `B200` |
+| [**HPCAgent-Bench: A Framework for Sound Benchmarking of Code-Optimizing Agents, Harnesses, and Skills**](https://arxiv.org/abs/2610.20673) | arXiv | 2026-10 | - | Yakup Koray Budanaz | Torsten Hoefler | ETH Zurich | `CPU` `GPU` `HPC` `Benchmark` `Agent-Harness` `Skills` `C` `Fortran` `NumPy` |
 | [**MetaKernelBench: Measuring GPU Kernel Knowledge Transfer Beyond Code**](https://arxiv.org/abs/2610.05014) | arXiv | 2026-10 | - | Xueyi Chen | Huan Wang | - | `Knowledge-Transfer` `CuTe-DSL` `TIRx` `Agent-Memory` `Kernel-Benchmark` |
+| [**D2K-Bench: Can LLM Agents Turn Expert Designs into Efficient GPU Kernels?**](https://arxiv.org/abs/2610.03226) | arXiv | 2026-10 | - | Daifeng Li | Dayiheng Liu | - | `GPU-Kernel` `Design-Guidance` `Dataflow` `Optimization-Knowledge` `Agent-Benchmark` |
 | [**SiliconBench: Speed, Memory, and Fidelity for LLM Serving on Unified-Memory Desktops**](https://arxiv.org/abs/2609.19169) | arXiv | 2026-09 | [GitHub](https://github.com/WindChimeRan/SiliconBench) | Ranran Haoran Zhang | Rui Zhang | Penn State University; University of Illinois Urbana-Champaign; EXO Labs | `Apple-Silicon` `Unified-Memory` `LLM-Serving` `Benchmark` `Latency` `Fidelity` |
 | [**AMDKernelVault: Large-Scale Datasets and Agentic Training for AMD GPU Kernel Optimization**](https://arxiv.org/abs/2609.12471) | arXiv | 2026-09 | [Code](https://github.com/AMD-AGI/hip_kernel_llm_lab) · [Dataset](https://huggingface.co/datasets/amd/AIG-Datasets) | Ji Liu | Emad Barsoum | AMD | `HIP` `Triton` `ROCm` `Dataset` `Agentic-Generation` `Execution-Verified` `SFT` `RL` |
 | [**InferenceBench: A Benchmark for Open-Ended LLM Inference Optimization by AI Agents**](https://arxiv.org/abs/2607.20468) | arXiv | 2026-07 | [GitHub](https://github.com/aisa-group/InferenceBench) | Jehyeok Yeon | Maksym Andriushchenko | AISA | `H100` `vLLM` `SGLang` `Inference-Serving` `Agent-Benchmark` `Open-Ended-Optimization` |
