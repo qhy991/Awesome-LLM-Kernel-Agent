@@ -2224,3 +2224,29 @@
   timeline_date: "2026-10"
   url: https://arxiv.org/abs/2610.24548
   notes: Uses a language-model agent with Velvet in Lean and VerCors to prove semantic equivalence and safety properties of generated CUDA kernels.
+- id: enginetailor
+  name: EngineTailor
+  year: 2026
+  period: 2026+
+  category: Agent4Kernel
+  subcategory: Target-scoped inference engine evolution
+  backends:
+  - Jetson AGX Orin
+  - SM100
+  - SGLang
+  method_tags:
+  - agent
+  - inference-engine
+  - target-scoped-engine
+  - acceptance-plane
+  - edge
+  - vla
+  - world-model
+  source: awesome_llm_kernel_agent
+  affiliation_short: Beihang · SJTU · Tsinghua
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: "2026-11"
+  url: https://arxiv.org/abs/2611.37129
+  notes: Builds a minimal complete engine for each model-device-workload target, assigns measured bottlenecks to fresh workers, and admits only independently verified correctness and performance changes.

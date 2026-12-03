@@ -239,6 +239,7 @@ timeline
              : KernelAudit
              : LARK
              : CompoundingKernel
+             : EngineTailor
 ```
 
 <!-- LANDSCAPE-TIMELINE-FULL:END -->
@@ -307,6 +308,7 @@ flowchart TB
         cuco["CUCo<br/><i>Compute-comm co-design</i>"]
         compoundingkernel["CompoundingKernel<br/><i>Self-improving kernel search</i>"]
         duodiscover["DuoDiscover<br/><i>Proxy-guided autonomous discovery</i>"]
+        enginetailor["EngineTailor<br/><i>Target-scoped inference engine evolution</i>"]
         evolving_agent_teams["Evolving Agent Teams<br/><i>Supervisor-driven team evolution</i>"]
         fact["FACT<br/><i>3-stage agentic</i>"]
         flashvector["FlashVector<br/><i>Hierarchical serving-stack optimization</i>"]
@@ -421,10 +423,11 @@ cd llm_kernel_agent_landscape && make svg pptx drawio
 > This section covers methods that use LLMs to automatically generate and optimize GPU kernels across various platforms.
 
 <details open>
-<summary><b>📋 View All Methods (87 papers)</b></summary>
+<summary><b>📋 View All Methods (88 papers)</b></summary>
 
 | Title                                                                                                                                                                                                                                     |     Venue      |  Date   |                                                   Code                                                    |    First Author     |    Last Author     |                                                                                                                                     Affiliation                                                                                                                                     |                                     Topics                                      |
 | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :------------: | :-----: | :-------------------------------------------------------------------------------------------------------: | :-----------------: | :----------------: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :-----------------------------------------------------------------------------: |
+| [**EngineTailor: Minimal Complete Inference Engines for Agent-Driven Optimization**](https://arxiv.org/abs/2611.37129) | DAI '26 | 2026-11 | [GitHub](https://github.com/qhy991/EngineTailor) | Haiyan Qin | Wang Kang | Beihang University; Shanghai Jiao Tong University; Tsinghua University | `Agent` `Inference-Engine` `Target-Scoped-Engine` `Acceptance-Plane` `Edge` `VLA` `World-Model` |
 | [**Together Compiler: Continual Compilation for AI Inference**](https://arxiv.org/abs/2611.14681) | arXiv | 2026-11 | - | Simran Arora | - | Together AI | `Agent` `Continual-Compilation` `Inference-Optimization` `Megakernel` `Persistent-Engine` |
 | [**Warpline: Binary-Level Tracing and Unified Evidence for Agentic GPU Kernel Optimization**](https://arxiv.org/abs/2611.04331) | arXiv | 2026-11 | - | Junyu Yin | Keren Zhou | - | `CUDA` `Binary-Instrumentation` `Warp-Trace` `Profiler-Alignment` `Agent` |
 | [**Ask, Don't Equip: Question-Driven Coding Agents for Deep Kernel Optimization**](https://arxiv.org/abs/2611.03517) | arXiv | 2026-11 | - | Gabriele Oliaro | Samyam Rajbhandari | Snowflake AI Research; Carnegie Mellon University; University of California, San Diego | `CUDA` `Question-Driven-Agent` `Hypothesis-Selection` `Kernel-Optimization` |
