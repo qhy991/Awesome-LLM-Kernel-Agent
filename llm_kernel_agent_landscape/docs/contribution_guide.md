@@ -7,9 +7,11 @@
 3. Choose one valid `category` from `data/categories.yaml`.
 4. Choose one valid `period` from `data/categories.yaml`.
 5. Fill `backends`, `method_tags`, `source`, `affiliation_short`, and visibility flags.
-6. Optionally set `timeline_date: "YYYY-MM"` for precise full-timeline placement.
-7. If the work should appear in the **curated report timeline**, add it to `data/timeline.yaml`.
-8. Run `make all` (validates, renders Mermaid, syncs README).
+6. Add `first_author`, `corresponding_author`, and `affiliation`. Use `-` when
+   the primary source does not identify a corresponding author.
+7. Optionally set `timeline_date: "YYYY-MM"` for precise full-timeline placement.
+8. If the work should appear in the **curated report timeline**, add it to `data/timeline.yaml`.
+9. Run `make all` (validates, renders Mermaid, syncs README).
 
 ## Mermaid workflow
 

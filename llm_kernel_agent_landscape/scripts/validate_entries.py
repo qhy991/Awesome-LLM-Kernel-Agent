@@ -21,7 +21,8 @@ REQUIRED_FIELDS = {
     "display_priority", "show_in_report", "show_in_full",
 }
 OPTIONAL_FIELDS = {
-    "affiliation", "url", "notes", "highlight", "y_offset", "x_offset",
+    "affiliation", "first_author", "corresponding_author",
+    "url", "notes", "highlight", "y_offset", "x_offset",
     "timeline_date", "timeline_label",
 }
 DATE_RE = __import__("re").compile(r"^\d{4}-\d{2}$")

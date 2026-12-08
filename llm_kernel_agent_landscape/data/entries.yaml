@@ -1,7 +1,8 @@
 # Canonical data file for the LLM-driven Kernel Engineering Landscape.
 # Run: make all
 #
-# Optional fields: affiliation, url, notes, highlight, y_offset, x_offset,
+# Optional fields: affiliation, first_author, corresponding_author,
+#   url, notes, highlight, y_offset, x_offset,
 #   timeline_date, timeline_label
 #   affiliation_short: shown on figure (keep <= 24 chars)
 #   show_in_report: compact slide figure (~5-6 per column)
@@ -1897,6 +1898,9 @@
   period: 2026+
   category: Agent4Kernel
   subcategory: Continual agentic inference compilation
+  first_author: "Reyna Abhyankar"
+  corresponding_author: "Reyna Abhyankar; Dylan Lim; Simran Arora"
+  affiliation: "Together AI Research"
   backends:
   - GPU
   method_tags:
@@ -1919,6 +1923,9 @@
   period: 2026+
   category: Benchmarks
   subcategory: Long-horizon AI infrastructure optimization
+  first_author: "Zhengyu Hu"
+  corresponding_author: "Yicheng Ding; Teng Xiao; Radha Poovendran"
+  affiliation: "University of Washington; Allen Institute for AI; University of Pennsylvania; Pyromind Dynamics; Stanford University; RadixArk; University of Texas at Austin; Northwestern University"
   backends:
   - GPU
   method_tags:
@@ -1967,6 +1974,9 @@
   period: 2026+
   category: Agent4Kernel
   subcategory: Binary-level warp tracing
+  first_author: "Junyu Yin"
+  corresponding_author: "Keren Zhou"
+  affiliation: "George Mason University; NVIDIA"
   backends:
   - CUDA
   method_tags:
@@ -1988,6 +1998,9 @@
   period: 2026+
   category: Agent4Kernel
   subcategory: Question-driven kernel optimization
+  first_author: "Gabriele Oliaro"
+  corresponding_author: "Gabriele Oliaro"
+  affiliation: "Snowflake AI Research; Carnegie Mellon University; University of California, San Diego"
   backends:
   - CUDA
   method_tags:
@@ -2009,6 +2022,9 @@
   period: 2026+
   category: Benchmarks
   subcategory: Ascend NPU kernel optimization
+  first_author: "AI Training Platform Team"
+  corresponding_author: "-"
+  affiliation: "Shenzhen Loop Area Institute"
   backends:
   - Ascend NPU
   method_tags:
@@ -2098,6 +2114,9 @@
   period: 2026+
   category: Agent4Kernel
   subcategory: Validator contract auditing
+  first_author: "Ziyuan Li"
+  corresponding_author: "Tao Xie; Wei Yang"
+  affiliation: "Fudan University; Peking University; Southeast University; The University of Texas at Dallas"
   backends:
   - CUDA
   method_tags:
@@ -2119,6 +2138,9 @@
   period: 2026+
   category: Agent4Kernel
   subcategory: Lean-assisted kernel verification
+  first_author: "Zixi Zhang"
+  corresponding_author: "George A. Constantinides; Jianyi Cheng"
+  affiliation: "University of Cambridge; University of Edinburgh; Imperial College London; EPFL; Quettaflop AI"
   backends:
   - CUDA
   - Lean
@@ -2141,6 +2163,9 @@
   period: 2026+
   category: Agent4Kernel
   subcategory: Self-improving kernel search
+  first_author: "Qian Qu"
+  corresponding_author: "Qian Qu"
+  affiliation: "Amazon"
   backends:
   - CUDA
   - B200
@@ -2230,6 +2255,9 @@
   period: 2026+
   category: Agent4Kernel
   subcategory: Target-scoped inference engine evolution
+  first_author: "Haiyan Qin"
+  corresponding_author: "Yu Wang; Wang Kang"
+  affiliation: "Beihang University; Fudan University; Infinigence AI; Shanghai Jiao Tong University; Tsinghua University"
   backends:
   - Jetson AGX Orin
   - SM100

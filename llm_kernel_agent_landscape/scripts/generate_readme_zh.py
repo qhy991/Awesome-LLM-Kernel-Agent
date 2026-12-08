@@ -58,11 +58,10 @@ def translate_papers_block(en_readme: str, zh: dict) -> str:
         papers_block,
         count=1,
     )
-    papers_block = re.sub(
-        r"\| Title .* \|                                     Topics                                      \|",
+    papers_block = papers_block.replace(
+        "| Title | Venue | Date | Code | First Author | Last Author | Corresponding Author | Affiliation | Topics |",
         "| " + " | ".join(th["methods"]) + " |",
-        papers_block,
-        count=1,
+        1,
     )
     papers_block = re.sub(
         r"\| :[-: ]+\| :[-: ]+\| :[-: ]+\| :[-: ]+\| :[-: ]+\| :[-: ]+\| :[-: ]+\| :[-: ]+\|",
@@ -81,11 +80,10 @@ def translate_papers_block(en_readme: str, zh: dict) -> str:
         "> General agentic and reasoning techniques applicable to kernel generation and systems optimization.",
         f"> {zh['agent_desc']}",
     )
-    papers_block = re.sub(
-        r"\| Title .* \|                   Topics                    \|",
+    papers_block = papers_block.replace(
+        "| Title | Venue | Date | Code | First Author | Corresponding Author | Affiliation | Topics |",
         "| " + " | ".join(th["agent"]) + " |",
-        papers_block,
-        count=1,
+        1,
     )
 
     papers_block = papers_block.replace(
@@ -96,11 +94,10 @@ def translate_papers_block(en_readme: str, zh: dict) -> str:
         "> Evaluation benchmarks and datasets for assessing LLM-generated kernel quality and performance.",
         f"> {zh['benchmarks_desc']}",
     )
-    papers_block = re.sub(
-        r"\| Title .* \|             Platforms              \|",
+    papers_block = papers_block.replace(
+        "| Title | Venue | Date | Code | First Author | Last Author | Corresponding Author | Affiliation | Platforms |",
         "| " + " | ".join(th["benchmarks"]) + " |",
-        papers_block,
-        count=1,
+        1,
     )
 
     papers_block = papers_block.replace(
