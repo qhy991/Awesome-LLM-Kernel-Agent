@@ -2278,3 +2278,131 @@
   timeline_date: "2026-11"
   url: https://arxiv.org/abs/2611.37129
   notes: Builds a minimal complete engine for each model-device-workload target, assigns measured bottlenecks to fresh workers, and admits only independently verified correctness and performance changes.
+- id: weaveprofiler
+  name: WeaveProfiler
+  year: 2026
+  period: 2026+
+  category: Agent4Kernel
+  subcategory: Automated intra-kernel profiling
+  first_author: "Ziyu Huang"
+  corresponding_author: "-"
+  affiliation: "Shanghai Jiao Tong University; Lenovo"
+  backends:
+  - CUDA
+  - HIP
+  - Triton
+  - CuTeDSL
+  method_tags:
+  - agent
+  - warp-timeline
+  - intra-kernel-profiling
+  - instrumentation
+  source: awesome_llm_kernel_agent
+  affiliation_short: SJTU · Lenovo
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: "2026-12"
+  url: https://arxiv.org/abs/2612.06990
+  notes: Automatically instruments complex GPU kernels to produce per-warp timelines that agents can align with hardware profiler evidence.
+- id: musmith
+  name: μSmith
+  year: 2026
+  period: 2026+
+  category: Agent4Kernel
+  subcategory: Specialized serving-engine factory
+  first_author: "Yaoyao Ding"
+  corresponding_author: "Yaoyao Ding; Qidong Su"
+  affiliation: "NVIDIA; University of Toronto"
+  backends:
+  - CUDA
+  - vLLM
+  - SGLang
+  method_tags:
+  - agent
+  - llm-serving
+  - specialized-engine
+  - cross-component-optimization
+  source: awesome_llm_kernel_agent
+  affiliation_short: NVIDIA · Toronto
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: "2026-12"
+  url: https://arxiv.org/abs/2612.02898
+  notes: Uses an agentic factory to specialize serving engines across framework components while targeting stronger end-to-end performance.
+- id: correct_but_unsafe
+  name: Correct but Unsafe
+  year: 2026
+  period: 2026+
+  category: Agent4Kernel
+  subcategory: CUDA safety audit
+  first_author: "Mohamed Tarek Ibn Ziad"
+  corresponding_author: "-"
+  affiliation: "NVIDIA"
+  backends:
+  - CUDA
+  method_tags:
+  - memory-safety
+  - thread-safety
+  - empirical-study
+  - kernel-generation
+  source: awesome_llm_kernel_agent
+  affiliation_short: NVIDIA
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: "2026-12"
+  url: https://arxiv.org/abs/2612.06798
+  notes: Measures memory and thread-safety failures in LLM-generated CUDA kernels that already pass ordinary correctness tests and benchmark gates.
+- id: kacobench
+  name: KACoBench
+  year: 2026
+  period: 2026+
+  category: Benchmarks
+  subcategory: Kernel-algorithm co-optimization
+  first_author: "Heshen Zhan"
+  corresponding_author: "Ruoyu Sun"
+  affiliation: "ByteDance Seed; The Chinese University of Hong Kong, Shenzhen; Shenzhen Loop Area Institute; SICIAM; The Hong Kong University of Science and Technology"
+  backends:
+  - CUDA
+  - Triton
+  method_tags:
+  - benchmark
+  - kernel-algorithm
+  - co-optimization
+  - model-module-local
+  source: awesome_llm_kernel_agent
+  affiliation_short: ByteDance · CUHK-SZ · HKUST
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: "2026-12"
+  url: https://arxiv.org/abs/2612.05286
+  notes: Evaluates agents across 203 model-, module-, and local-kernel cases where algorithm choices and kernel implementation must be optimized together.
+- id: tensorlean
+  name: TensorLean
+  year: 2026
+  period: 2026+
+  category: Agent4Kernel
+  subcategory: Production-kernel formal verification
+  first_author: "Wei Qiang"
+  corresponding_author: "-"
+  affiliation: "Columbia University; CertiK"
+  backends:
+  - CUDA
+  - PTX
+  - Lean
+  method_tags:
+  - formal-verification
+  - ptx
+  - tensor-programs
+  - correctness
+  source: awesome_llm_kernel_agent
+  affiliation_short: Columbia · CertiK
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: "2026-12"
+  url: https://arxiv.org/abs/2612.05654
+  notes: Verifies compiled PTX from production GPU kernels against tensor-program specifications using Lean.

@@ -240,6 +240,11 @@ timeline
              : LARK
              : CompoundingKernel
              : EngineTailor
+    2026-12 : WeaveProfiler
+             : μSmith
+             : Correct but Unsafe
+             : KACoBench
+             : TensorLean
 ```
 
 <!-- LANDSCAPE-TIMELINE-FULL:END -->
@@ -307,6 +312,7 @@ flowchart TB
         automegakernel["AutoMegaKernel<br/><i>Megakernel agent harness</i>"]
         cuco["CUCo<br/><i>Compute-comm co-design</i>"]
         compoundingkernel["CompoundingKernel<br/><i>Self-improving kernel search</i>"]
+        correct_but_unsafe["Correct but Unsafe<br/><i>CUDA safety audit</i>"]
         duodiscover["DuoDiscover<br/><i>Proxy-guided autonomous discovery</i>"]
         enginetailor["EngineTailor<br/><i>Target-scoped inference engine evolution</i>"]
         evolving_agent_teams["Evolving Agent Teams<br/><i>Supervisor-driven team evolution</i>"]
@@ -331,10 +337,13 @@ flowchart TB
         seis["SEIS<br/><i>Agentic inference-engine self-evolution</i>"]
         solar["SOLAR<br/><i>SOL performance analysis</i>"]
         stitchcuda["StitchCUDA<br/><i>Multi-agent + RL</i>"]
+        tensorlean["TensorLean<br/><i>Production-kernel formal verification</i>"]
         together_compiler["Together Compiler<br/><i>Continual agentic inference compilation</i>"]
         warpline["Warpline<br/><i>Binary-level warp tracing</i>"]
+        weaveprofiler["WeaveProfiler<br/><i>Automated intra-kernel profiling</i>"]
         xe_forge["Xe-Forge<br/><i>Intel GPU multi-stage</i>"]
         davinci_kernel["daVinci-kernel<br/><i>Co-evolving skill library</i>"]
+        musmith["μSmith<br/><i>Specialized serving-engine factory</i>"]
     end
     subgraph datasets["Data Assets"]
         direction TB
@@ -369,6 +378,7 @@ flowchart TB
         iso_bench["ISO-Bench<br/><i>Real-world inference optimization patches</i>"]
         inferencebench["InferenceBench<br/><i>Open-ended inference-serving optimization</i>"]
         infrathon["Infrathon<br/><i>Long-horizon AI infrastructure optimization</i>"]
+        kacobench["KACoBench<br/><i>Kernel-algorithm co-optimization</i>"]
         kernelbench_verified["KernelBench-Verified<br/><i>Robust KernelBench evaluation</i>"]
         kernelbenchx["KernelBenchX<br/><i>Failure analysis</i>"]
         kernelcraft["KernelCraft<br/><i>Emerging hardware</i>"]
@@ -423,10 +433,12 @@ cd llm_kernel_agent_landscape && make svg pptx drawio
 > This section covers methods that use LLMs to automatically generate and optimize GPU kernels across various platforms.
 
 <details open>
-<summary><b>📋 View All Methods (88 papers)</b></summary>
+<summary><b>📋 View All Methods (90 papers)</b></summary>
 
 | Title | Venue | Date | Code | First Author | Last Author | Corresponding Author | Affiliation | Topics |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [**WeaveProfiler: Automated Intra-Kernel GPU Profiling for Modern AI Workloads**](https://arxiv.org/abs/2612.06990) | arXiv | 2026-12 | - |Ziyu Huang|Jingwen Leng|-|Shanghai Jiao Tong University; Lenovo| `CUDA` `HIP` `Triton` `CuTeDSL` `Warp-Timeline` `Agent` |
+| [**μSmith: An Agentic Factory for the Fastest Specialized LLM Serving Engines**](https://arxiv.org/abs/2612.02898) | arXiv | 2026-12 | - |Yaoyao Ding|Gennady Pekhimenko|Yaoyao Ding; Qidong Su|NVIDIA; University of Toronto| `Agent` `LLM-Serving` `Specialized-Engine` `Generalization` `Performance` |
 | [**EngineTailor: Minimal Complete Inference Engines for Agent-Driven Optimization**](https://arxiv.org/abs/2611.37129) | DAI '26 | 2026-11 | [GitHub](https://github.com/qhy991/EngineTailor) |Haiyan Qin|Wang Kang|Yu Wang; Wang Kang|Beihang University; Fudan University; Infinigence AI; Shanghai Jiao Tong University; Tsinghua University| `Agent` `Inference-Engine` `Target-Scoped-Engine` `Acceptance-Plane` `Edge` `VLA` `World-Model` |
 | [**Together Compiler: Continual Compilation for AI Inference**](https://arxiv.org/abs/2611.14681) | arXiv | 2026-11 | - |Reyna Abhyankar|Simran Arora|Reyna Abhyankar; Dylan Lim; Simran Arora|Together AI Research| `Agent` `Continual-Compilation` `Inference-Optimization` `Megakernel` `Persistent-Engine` |
 | [**Warpline: Binary-Level Tracing and Unified Evidence for Agentic GPU Kernel Optimization**](https://arxiv.org/abs/2611.04331) | arXiv | 2026-11 | - |Junyu Yin|Keren Zhou|Keren Zhou|George Mason University; NVIDIA| `CUDA` `Binary-Instrumentation` `Warp-Trace` `Profiler-Alignment` `Agent` |
@@ -523,6 +535,8 @@ cd llm_kernel_agent_landscape && make svg pptx drawio
 
 | Title | Venue | Date | Code | First Author | Corresponding Author | Affiliation | Topics |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [**Correct but Unsafe: Memory- and Thread-Safety Violations in LLM-Generated CUDA Kernels**](https://arxiv.org/abs/2612.06798) | arXiv | 2026-12 | - |Mohamed Tarek Ibn Ziad|-|NVIDIA| `CUDA` `Memory-Safety` `Thread-Safety` `Empirical-Study` |
+| [**TensorLean: Formal Verification of Production GPU Kernels**](https://arxiv.org/abs/2612.05654) | arXiv | 2026-12 | - |Wei Qiang|-|Columbia University; CertiK| `GPU-Kernel` `Formal-Verification` `PTX` `TensorLean` |
 | [**DuoDiscover: Scaling Autonomous Discovery Beyond the Evaluation Bottleneck**](https://arxiv.org/abs/2610.17184) | arXiv | 2026-10 | - | Shubham Agarwal |-| - | `Coding-Agent` `Autonomous-Discovery` `Proxy-Evaluation` `Fidelity-Testing` `Search-Orchestration` |
 | [**KernelAudit: Contract-Aware Auditing of Validators for LLM-Generated GPU Kernels**](https://arxiv.org/abs/2611.15506) | arXiv | 2026-11 | - |Ziyuan Li|Tao Xie; Wei Yang|Fudan University; Peking University; Southeast University; The University of Texas at Dallas| `Validator-Audit` `Contract-Awareness` `Library-Constraints` `Kernel-Generation` |
 | [**LARK: Lean-Assisted Reasoning for LLM-Generated GPU Kernels**](https://arxiv.org/abs/2611.02028) | arXiv | 2026-11 | - |Zixi Zhang|George A. Constantinides; Jianyi Cheng|University of Cambridge; University of Edinburgh; Imperial College London; EPFL; Quettaflop AI| `CUDA` `Lean` `Formal-Verification` `Functional-Equivalence` `Memory-Safety` |
@@ -542,6 +556,7 @@ cd llm_kernel_agent_landscape && make svg pptx drawio
 
 | Title | Venue | Date | Code | First Author | Last Author | Corresponding Author | Affiliation | Platforms |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [**KACoBench: Kernel-Algorithm Co-Optimization for Neural Network Inference**](https://arxiv.org/abs/2612.05286) | arXiv | 2026-12 | - |Heshen Zhan|Ruoyu Sun|Ruoyu Sun|ByteDance Seed; The Chinese University of Hong Kong, Shenzhen; Shenzhen Loop Area Institute; SICIAM; The Hong Kong University of Science and Technology| `Kernel-Algorithm` `Co-Optimization` `Model` `Module` `Local-Kernel` `Agent-Benchmark` |
 | [**AscendGYM: A Cost-Aware Kernel Optimization Benchmark for Real-World Workloads on Ascend NPUs**](https://arxiv.org/abs/2611.17621) | arXiv | 2026-11 | [GitHub](https://github.com/SLAI-AITP/AscendGYM) |AI Training Platform Team|Zhiquan Luo|-|Shenzhen Loop Area Institute| `Ascend-NPU` `Kernel-Optimization` `Real-Workload-Shapes` `Cost-Aware` `Agent-Benchmark` |
 | [**Infrathon: Benchmarking Language Agents for Real-World, Long-Horizon AI Infra Optimization**](https://arxiv.org/abs/2611.11995) | arXiv | 2026-11 | - |Zhengyu Hu|Radha Poovendran|Yicheng Ding; Teng Xiao; Radha Poovendran|University of Washington; Allen Institute for AI; University of Pennsylvania; Pyromind Dynamics; Stanford University; RadixArk; University of Texas at Austin; Northwestern University| `Agent-Benchmark` `Long-Horizon` `AI-Infrastructure` `Inference-Optimization` `GPU` |
 | [**RSI-Inference Bench: A Long-Horizon Benchmark for Self-Improving Inference Systems**](https://github.com/apple-aiml-research/ml-rsi-inference-bench) | GitHub | 2026-10 | [GitHub](https://github.com/apple-aiml-research/ml-rsi-inference-bench) | Junteng Liu | Ruixiang Zhang |-| Apple | `Inference-Systems` `Coding-Agent` `Long-Horizon` `vLLM` `SGLang` `Day-0-Support` `Regression-Fix` `H100` `B200` |
