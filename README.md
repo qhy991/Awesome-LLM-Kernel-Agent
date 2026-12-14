@@ -7,8 +7,8 @@
 ### _A Curated Collection of LLM-Driven GPU Kernel Generation & Optimization Research_
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-August%202026-blue.svg)](https://github.com/qhy991/Awsome-LLM-Kernel-Agent)
-[![Papers](https://img.shields.io/badge/Papers-128+-green.svg)](#)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-December%202026-blue.svg)](https://github.com/qhy991/Awesome-LLM-Kernel-Agent)
+[![Papers](https://img.shields.io/badge/Papers-134+-green.svg)](#)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 [中文 README](README.zh-CN.md)
@@ -41,8 +41,8 @@ GPU kernel programming (CUDA, Triton, HIP, etc.) requires deep expertise in para
 
 ### 📊 Repository Statistics
 
-- **Total Papers**: 128+
-- **Latest Addition**: August 2026
+- **Total Papers**: 134+
+- **Latest Addition**: December 2026
 - **Coverage**: CUDA, Triton, HIP, Metal, NPU, TPU
 - **Approaches**: Agent-based, RL, Fine-tuning, RAG, Prompt Engineering
 
@@ -712,6 +712,6 @@ This work is licensed under a [Creative Commons Zero v1.0 Universal](LICENSE) li
 
 Maintained with ❤️ by the community
 
-_Last Updated: August 2026_
+_Last Updated: December 2026_
 
 </div>

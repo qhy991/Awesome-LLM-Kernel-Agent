@@ -7,8 +7,8 @@
 ### _LLM 驱动的 GPU 内核生成与优化研究精选合集_
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-August%202026-blue.svg)](https://github.com/qhy991/Awesome-LLM-Kernel-Agent)
-[![Papers](https://img.shields.io/badge/Papers-128+-green.svg)](#)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-December%202026-blue.svg)](https://github.com/qhy991/Awesome-LLM-Kernel-Agent)
+[![Papers](https://img.shields.io/badge/Papers-134+-green.svg)](#)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 [English README](README.md)
@@ -41,8 +41,8 @@ GPU 内核编程（CUDA、Triton、HIP 等）需要并行计算、内存层次�
 
 ### 📊 仓库统计
 
-- **论文总数**：128+
-- **最近更新**：2026 年 8 月
+- **论文总数**：134+
+- **最近更新**：2026 年 12 月
 - **覆盖平台**：CUDA、Triton、HIP、Metal、NPU、TPU
 - **主要方法**：Agent、RL、微调、RAG、Prompt Engineering
 
@@ -714,6 +714,6 @@ cd llm_kernel_agent_landscape && make svg pptx drawio
 
 由社区维护
 
-_最后更新：2026 年 8 月_
+_最后更新：2026 年 12 月_
 
 </div>
