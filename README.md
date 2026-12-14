@@ -245,6 +245,12 @@ timeline
              : Correct but Unsafe
              : KACoBench
              : TensorLean
+             : RSInfer
+             : AscendLLM
+             : QScientist
+             : FleetRSI
+             : QiMeng-KernelAgent
+             : KCert
 ```
 
 <!-- LANDSCAPE-TIMELINE-FULL:END -->
@@ -273,6 +279,7 @@ flowchart TB
         tritonrl["TritonRL<br/><i>RL for Triton</i>"]
         ascendcraft["AscendCraft<br/><i>DSL-guided transcompilation</i>"]
         ascend_kernelgen["AscendKernelGen<br/><i>NPU adaptation</i>"]
+        ascendllm["AscendLLM<br/><i>Ascend kernel post-training</i>"]
         asmevo["AsmEvo<br/><i>Verified assembly-level optimization</i>"]
         cake["CAKE<br/><i>Compiler-agent co-design</i>"]
         cuda_agent["CUDA Agent<br/><i>Large-scale agentic RL</i>"]
@@ -318,6 +325,7 @@ flowchart TB
         evolving_agent_teams["Evolving Agent Teams<br/><i>Supervisor-driven team evolution</i>"]
         fact["FACT<br/><i>3-stage agentic</i>"]
         flashvector["FlashVector<br/><i>Hierarchical serving-stack optimization</i>"]
+        fleetrsi["FleetRSI<br/><i>Disaggregated RSI scaling</i>"]
         forge_megakernel["ForgeMegakernel<br/><i>Verified decode megakernel generation</i>"]
         harness_engineering["Harness Engineering<br/><i>Evidence-backed harness and controller</i>"]
         justgoal["JustGoal<br/><i>Goal-only kernel optimization baseline</i>"]
@@ -334,6 +342,9 @@ flowchart TB
         model2kernel["Model2Kernel<br/><i>Symbolic execution safety</i>"]
         optiml["OptiML<br/><i>Two-stage synthesis</i>"]
         proving_generated_kernels["Proving LLM-Generated GPU Kernels Correct and Safe<br/><i>Lean and VerCors verification</i>"]
+        qscientist["QScientist<br/><i>Agentic quantization-kernel co-design</i>"]
+        qimeng_kernelagent["QiMeng-KernelAgent<br/><i>Feedback-action loop kernel agent</i>"]
+        rsinfer["RSInfer<br/><i>Transactional serving-engine hot-reload</i>"]
         seis["SEIS<br/><i>Agentic inference-engine self-evolution</i>"]
         solar["SOLAR<br/><i>SOL performance analysis</i>"]
         stitchcuda["StitchCUDA<br/><i>Multi-agent + RL</i>"]
@@ -397,6 +408,7 @@ flowchart TB
         kernelevolve["KernelEvolve<br/><i>Evolutionary system</i>"]
         kernelfalcon["KernelFalcon<br/><i>Deep agents</i>"]
         ako4all["AKO4ALL<br/><i>Agentic optimization</i>"]
+        kcert["KCert<br/><i>Verified GPU-kernel compilation</i>"]
         kernelmem["KernelMem<br/><i>Memory + multi-agent</i>"]
         kernelowl["KernelOwl<br/><i>Self-evolving platform</i>"]
     end
@@ -433,10 +445,16 @@ cd llm_kernel_agent_landscape && make svg pptx drawio
 > This section covers methods that use LLMs to automatically generate and optimize GPU kernels across various platforms.
 
 <details open>
-<summary><b>📋 View All Methods (90 papers)</b></summary>
+<summary><b>📋 View All Methods (96 papers)</b></summary>
 
 | Title | Venue | Date | Code | First Author | Last Author | Corresponding Author | Affiliation | Topics |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [**KCert: A Verified Optimizing Compiler for GPU Kernels**](https://arxiv.org/abs/2612.18795) | arXiv | 2026-12 | - |Aananth Venkatesh|Aditya Akella|-|University of Texas at Austin| `CUDA` `MLIR` `Rocq` `Formal-Verification` `Compiler` `Agent` |
+| [**QiMeng-KernelAgent: Closing the Feedback-Action Loop for High-Performance Kernel Generation**](https://arxiv.org/abs/2612.18369) | arXiv | 2026-12 | - |Wenyi Li|Ling Li|Shaohui Peng; Ling Li|Institute of Software, Chinese Academy of Sciences; University of Chinese Academy of Sciences; Institute of Computing Technology, Chinese Academy of Sciences| `CUDA` `PlanDSL` `Formal-Performance-Analyzer` `Kernel-Generation` `Agent` |
+| [**FleetRSI: Scaling Recursive Self-Improvement for LLM Serving via Agent-GPU Disaggregation**](https://arxiv.org/abs/2612.16214) | arXiv | 2026-12 | - |Yifei Liu|Weihang Chen|Yifei Liu|Xiaohongshu Inc.; Shanghai Jiao Tong University; Peking University| `SGLang` `CUDA` `Agent` `RSI` `Disaggregation` `Serving` |
+| [**Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving**](https://arxiv.org/abs/2612.12957) | arXiv | 2026-12 | - |Jeffrey T. H. Wong|Yiren Zhao|Jeffrey T. H. Wong; Cheng Zhang; Wayne Luk; Yiren Zhao|Imperial College London; Quettaflop AI| `CUDA` `vLLM` `Agent` `Quantization` `Kernel-Co-Design` `Discovery` |
+| [**AscendLLM: Agentic Post-Training for Ascend Kernel Generation and Optimization**](https://arxiv.org/abs/2612.09625) | arXiv | 2026-12 | - |Bin Wang|Zixiang Lu|-|Huawei| `Ascend C` `Post-Training` `SFT` `RFT` `RSI` `Kernel-Generation` |
+| [**RSInfer: Rethinking Inference Infrastructure When AI Agents Become the Systems Engineers**](https://arxiv.org/abs/2612.05815) | arXiv | 2026-12 | - |Tianyuan Wu|Wei Wang|-|HKUST; Alibaba Group| `vLLM` `SGLang` `CUDA` `Agent` `RSI` `Hot-Reload` |
 | [**WeaveProfiler: Automated Intra-Kernel GPU Profiling for Modern AI Workloads**](https://arxiv.org/abs/2612.06990) | arXiv | 2026-12 | - |Ziyu Huang|Jingwen Leng|-|Shanghai Jiao Tong University; Lenovo| `CUDA` `HIP` `Triton` `CuTeDSL` `Warp-Timeline` `Agent` |
 | [**μSmith: An Agentic Factory for the Fastest Specialized LLM Serving Engines**](https://arxiv.org/abs/2612.02898) | arXiv | 2026-12 | - |Yaoyao Ding|Gennady Pekhimenko|Yaoyao Ding; Qidong Su|NVIDIA; University of Toronto| `Agent` `LLM-Serving` `Specialized-Engine` `Generalization` `Performance` |
 | [**EngineTailor: Minimal Complete Inference Engines for Agent-Driven Optimization**](https://arxiv.org/abs/2611.37129) | DAI '26 | 2026-11 | [GitHub](https://github.com/qhy991/EngineTailor) |Haiyan Qin|Wang Kang|Yu Wang; Wang Kang|Beihang University; Fudan University; Infinigence AI; Shanghai Jiao Tong University; Tsinghua University| `Agent` `Inference-Engine` `Target-Scoped-Engine` `Acceptance-Plane` `Edge` `VLA` `World-Model` |

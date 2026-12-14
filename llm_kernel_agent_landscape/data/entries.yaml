@@ -2406,3 +2406,159 @@
   timeline_date: "2026-12"
   url: https://arxiv.org/abs/2612.05654
   notes: Verifies compiled PTX from production GPU kernels against tensor-program specifications using Lean.
+- id: rsinfer
+  name: RSInfer
+  year: 2026
+  period: 2026+
+  category: Agent4Kernel
+  subcategory: Transactional serving-engine hot-reload
+  first_author: "Tianyuan Wu"
+  corresponding_author: "-"
+  affiliation: "HKUST; Alibaba Group"
+  backends:
+  - vLLM
+  - SGLang
+  - CUDA
+  method_tags:
+  - agent
+  - rsi
+  - inference-engine
+  - hot-reload
+  - transactional
+  source: awesome_llm_kernel_agent
+  affiliation_short: HKUST · Alibaba
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: "2026-12"
+  url: https://arxiv.org/abs/2612.05815
+  notes: Re-architects an LLM serving engine so coding agents can hot-reload serving code and GPU bindings in seconds, with transactional multi-rank reverts and cold-start verification, enabling long autonomous RSI campaigns.
+- id: ascendllm
+  name: AscendLLM
+  year: 2026
+  period: 2026+
+  category: LLM4Kernel
+  subcategory: Ascend kernel post-training
+  first_author: "Bin Wang"
+  corresponding_author: "-"
+  affiliation: "Huawei"
+  backends:
+  - Ascend C
+  method_tags:
+  - post-training
+  - sft
+  - rft
+  - rsi
+  - kernel-generation
+  source: awesome_llm_kernel_agent
+  affiliation_short: Huawei
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: "2026-12"
+  url: https://arxiv.org/abs/2612.09625
+  notes: Builds a world sandbox and an RSI skill-evolution loop to collect Ascend kernel development trajectories, then post-trains AscendLLM with execution-masked SFT and RFT for Ascend C kernel generation and optimization.
+- id: qscientist
+  name: QScientist
+  year: 2026
+  period: 2026+
+  category: Agent4Kernel
+  subcategory: Agentic quantization-kernel co-design
+  first_author: "Jeffrey T. H. Wong"
+  corresponding_author: "Jeffrey T. H. Wong; Cheng Zhang; Wayne Luk; Yiren Zhao"
+  affiliation: "Imperial College London; Quettaflop AI"
+  backends:
+  - CUDA
+  - vLLM
+  method_tags:
+  - agent
+  - quantization
+  - kernel-co-design
+  - memory-layout
+  - discovery
+  source: awesome_llm_kernel_agent
+  affiliation_short: Imperial · Quettaflop
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: "2026-12"
+  url: https://arxiv.org/abs/2612.12957
+  notes: Runs an autonomous agent loop that proposes deployment-specific quantization schemes and co-designs matching GPU kernels and memory layouts, guided by proxy accuracy and speedup metrics.
+- id: fleetrsi
+  name: FleetRSI
+  year: 2026
+  period: 2026+
+  category: Agent4Kernel
+  subcategory: Disaggregated RSI scaling
+  first_author: "Yifei Liu"
+  corresponding_author: "Yifei Liu"
+  affiliation: "Xiaohongshu Inc.; Shanghai Jiao Tong University; Peking University"
+  backends:
+  - SGLang
+  - CUDA
+  method_tags:
+  - agent
+  - rsi
+  - disaggregation
+  - scheduling
+  - serving
+  source: awesome_llm_kernel_agent
+  affiliation_short: Xiaohongshu · SJTU
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: "2026-12"
+  url: https://arxiv.org/abs/2612.16214
+  notes: Separates GPU-free agent exploration from a shared GPU pool so concurrent agents scale RSI for serving engines, with snapshot-pinned local optimization and affinity batching over stateful GPU groups.
+- id: qimeng_kernelagent
+  name: QiMeng-KernelAgent
+  year: 2026
+  period: 2026+
+  category: Agent4Kernel
+  subcategory: Feedback-action loop kernel agent
+  first_author: "Wenyi Li"
+  corresponding_author: "Shaohui Peng; Ling Li"
+  affiliation: "Institute of Software, Chinese Academy of Sciences; University of Chinese Academy of Sciences; Institute of Computing Technology, Chinese Academy of Sciences"
+  backends:
+  - CUDA
+  method_tags:
+  - agent
+  - kernel-generation
+  - dsl
+  - performance-analysis
+  - closed-loop
+  source: awesome_llm_kernel_agent
+  affiliation_short: ISCAS · UCAS · ICT
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: "2026-12"
+  url: https://arxiv.org/abs/2612.18369
+  notes: Aligns hardware feedback with targeted actions via PlanDSL and a formal performance analyzer in an upper planning layer, then lowers frozen plans into CUDA in a lower implementation layer.
+- id: kcert
+  name: KCert
+  year: 2026
+  period: 2026+
+  category: Systems / Platforms
+  subcategory: Verified GPU-kernel compilation
+  first_author: "Aananth Venkatesh"
+  corresponding_author: "-"
+  affiliation: "University of Texas at Austin"
+  backends:
+  - CUDA
+  - MLIR
+  - Rocq
+  method_tags:
+  - formal-verification
+  - compiler
+  - mlir
+  - memory-safety
+  - kernel-generation
+  source: awesome_llm_kernel_agent
+  affiliation_short: UT Austin
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: "2026-12"
+  url: https://arxiv.org/abs/2612.18795
+  notes: An MLIR-to-MLIR compiler whose passes are each proved once in Rocq, letting untrusted agents search pass schedules for kernels that stay memory-safe, race-free, and bit-accurate within a proved error bound.
