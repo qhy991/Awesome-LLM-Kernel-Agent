@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="288" viewBox="0 0 1200 288" role="img" aria-labelledby="title description">
+<title id="title">Awesome LLM Kernel Agent</title>
+<desc id="description">Generation   /   Profiling   /   Verification</desc>
+<defs>
+  <radialGradient id="art0-sky" cx=".79" cy=".54" r=".67"><stop stop-color="#2467de" stop-opacity=".65"/><stop offset=".46" stop-color="#0c254e"/><stop offset="1" stop-color="#061125"/></radialGradient>
+  <linearGradient id="art0-face" x2="1" y2="1"><stop stop-color="#cdf8ff"/><stop offset=".52" stop-color="#59ebff"/><stop offset="1" stop-color="#2467de"/></linearGradient>
+  <pattern id="art0-mesh" width="64" height="34" patternUnits="userSpaceOnUse"><path d="M0 0L64 34M64 0L0 34" stroke="#76caff" stroke-width=".7" opacity=".23"/><circle cx="32" cy="17" fill="#76caff" r="1.3" opacity=".6"/></pattern>
+  <linearGradient id="art0-shade"><stop offset=".55" stop-color="#061125"/><stop offset=".705" stop-color="#061125" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="1200" height="288" fill="#061125"/>
+<rect width="1200" height="288" fill="url(#art0-sky)"/>
+<rect width="1200" height="288" fill="url(#art0-mesh)"/>
+<g transform="translate(942 144) scale(.94)"><g transform="translate(0 14)" stroke="#76caff" stroke-width="1.2">
+<path d="M-336 -60h127l90 49m230 -48l75 -40h110" fill="none" opacity=".36"/><path d="M-200 -60h26" stroke="#cdf8ff" stroke-width="3" opacity=".8"/>
+<path d="M-336 -44h127l90 49m230 -48l75 -40h110" fill="none" opacity=".36"/><path d="M-219 -44h26" stroke="#cdf8ff" stroke-width="3" opacity=".8"/>
+<path d="M-336 -28h127l90 49m230 -48l75 -40h110" fill="none" opacity=".36"/><path d="M-238 -28h26" stroke="#cdf8ff" stroke-width="3" opacity=".8"/>
+<path d="M-336 -12h127l90 49m230 -48l75 -40h110" fill="none" opacity=".36"/><path d="M-257 -12h26" stroke="#cdf8ff" stroke-width="3" opacity=".8"/>
+<path d="M-336 4h127l90 49m230 -48l75 -40h110" fill="none" opacity=".36"/><path d="M-276 4h26" stroke="#cdf8ff" stroke-width="3" opacity=".8"/>
+<path d="M-336 20h127l90 49m230 -48l75 -40h110" fill="none" opacity=".36"/><path d="M-295 20h26" stroke="#cdf8ff" stroke-width="3" opacity=".8"/>
+<path d="M-336 36h127l90 49m230 -48l75 -40h110" fill="none" opacity=".36"/><path d="M-314 36h26" stroke="#cdf8ff" stroke-width="3" opacity=".8"/>
+<g transform="translate(0 20)" stroke-linejoin="round">
+<path d="M-170 0l170 88v9l-170 -88z" fill="#2467de"/>
+<path d="M170 0L0 88v9l170 -88z" fill="#0c254e"/>
+<path d="M0 -88L170 0 0 88 -170 0Z" fill="#0c254e"/></g>
+<g transform="translate(0 -109)" stroke-linejoin="round">
+<path d="M-38 0l38 19v66l-38 -19z" fill="#2467de"/>
+<path d="M38 0L0 19v66l38 -19z" fill="#0c254e"/>
+<path d="M0 -19L38 0 0 19 -38 0Z" fill="#cdf8ff"/></g>
+<g transform="translate(41 -68)" stroke-linejoin="round">
+<path d="M-38 0l38 19v46l-38 -19z" fill="#2467de"/>
+<path d="M38 0L0 19v46l38 -19z" fill="#0c254e"/>
+<path d="M0 -19L38 0 0 19 -38 0Z" fill="#59ebff"/></g>
+<g transform="translate(82 -27)" stroke-linejoin="round">
+<path d="M-38 0l38 19v26l-38 -19z" fill="#2467de"/>
+<path d="M38 0L0 19v26l38 -19z" fill="#0c254e"/>
+<path d="M0 -19L38 0 0 19 -38 0Z" fill="#76caff"/></g>
+<g transform="translate(123 14)" stroke-linejoin="round">
+<path d="M-38 0l38 19v6l-38 -19z" fill="#2467de"/>
+<path d="M38 0L0 19v6l38 -19z" fill="#0c254e"/>
+<path d="M0 -19L38 0 0 19 -38 0Z" fill="#2467de"/></g>
+<g transform="translate(-41 -68)" stroke-linejoin="round">
+<path d="M-38 0l38 19v46l-38 -19z" fill="#2467de"/>
+<path d="M38 0L0 19v46l38 -19z" fill="#0c254e"/>
+<path d="M0 -19L38 0 0 19 -38 0Z" fill="#76caff"/></g>
+<g transform="translate(0 -27)" stroke-linejoin="round">
+<path d="M-38 0l38 19v26l-38 -19z" fill="#2467de"/>
+<path d="M38 0L0 19v26l38 -19z" fill="#0c254e"/>
+<path d="M0 -19L38 0 0 19 -38 0Z" fill="#59ebff"/></g>
+<g transform="translate(41 14)" stroke-linejoin="round">
+<path d="M-38 0l38 19v6l-38 -19z" fill="#2467de"/>
+<path d="M38 0L0 19v6l38 -19z" fill="#0c254e"/>
+<path d="M0 -19L38 0 0 19 -38 0Z" fill="#2467de"/></g>
+<g transform="translate(82 35)" stroke-linejoin="round">
+<path d="M-38 0l38 19v6l-38 -19z" fill="#2467de"/>
+<path d="M38 0L0 19v6l38 -19z" fill="#0c254e"/>
+<path d="M0 -19L38 0 0 19 -38 0Z" fill="#76caff"/></g>
+<g transform="translate(-82 -27)" stroke-linejoin="round">
+<path d="M-38 0l38 19v26l-38 -19z" fill="#2467de"/>
+<path d="M38 0L0 19v26l38 -19z" fill="#0c254e"/>
+<path d="M0 -19L38 0 0 19 -38 0Z" fill="#59ebff"/></g>
+<g transform="translate(-41 14)" stroke-linejoin="round">
+<path d="M-38 0l38 19v6l-38 -19z" fill="#2467de"/>
+<path d="M38 0L0 19v6l38 -19z" fill="#0c254e"/>
+<path d="M0 -19L38 0 0 19 -38 0Z" fill="#2467de"/></g>
+<g transform="translate(0 35)" stroke-linejoin="round">
+<path d="M-38 0l38 19v6l-38 -19z" fill="#2467de"/>
+<path d="M38 0L0 19v6l38 -19z" fill="#0c254e"/>
+<path d="M0 -19L38 0 0 19 -38 0Z" fill="#76caff"/></g>
+<g transform="translate(41 56)" stroke-linejoin="round">
+<path d="M-38 0l38 19v6l-38 -19z" fill="#2467de"/>
+<path d="M38 0L0 19v6l38 -19z" fill="#0c254e"/>
+<path d="M0 -19L38 0 0 19 -38 0Z" fill="#2467de"/></g>
+<g transform="translate(-123 14)" stroke-linejoin="round">
+<path d="M-38 0l38 19v6l-38 -19z" fill="#2467de"/>
+<path d="M38 0L0 19v6l38 -19z" fill="#0c254e"/>
+<path d="M0 -19L38 0 0 19 -38 0Z" fill="#2467de"/></g>
+<g transform="translate(-82 35)" stroke-linejoin="round">
+<path d="M-38 0l38 19v6l-38 -19z" fill="#2467de"/>
+<path d="M38 0L0 19v6l38 -19z" fill="#0c254e"/>
+<path d="M0 -19L38 0 0 19 -38 0Z" fill="#76caff"/></g>
+<g transform="translate(-41 56)" stroke-linejoin="round">
+<path d="M-38 0l38 19v6l-38 -19z" fill="#2467de"/>
+<path d="M38 0L0 19v6l38 -19z" fill="#0c254e"/>
+<path d="M0 -19L38 0 0 19 -38 0Z" fill="#2467de"/></g>
+<g transform="translate(0 77)" stroke-linejoin="round">
+<path d="M-38 0l38 19v6l-38 -19z" fill="#2467de"/>
+<path d="M38 0L0 19v6l38 -19z" fill="#0c254e"/>
+<path d="M0 -19L38 0 0 19 -38 0Z" fill="#2467de"/></g>
+</g></g>
+<rect width="1200" height="288" fill="url(#art0-shade)"/>
+<g fill="#59ebff" transform="translate(57 52)"><path d="M0 24L14 0h10L10 24zm17 0L31 0h10L27 24zm17 0L41 12l7 12z"/></g>
+<text x="120" y="73" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="6" fill="#76caff">AWESOME</text>
+<text x="53" y="165" font-family="Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="76" letter-spacing="-2.8" fill="#f9fbff">LLM Kernel Agent</text>
+<text x="58" y="227" font-family="Arial, sans-serif" font-size="27" fill="#76caff" xml:space="preserve">Generation   /   Profiling   /   Verification</text>
+</svg>

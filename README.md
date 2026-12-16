@@ -1,27 +1,27 @@
 <div align="center">
 
-![Awesome LLM Kernel Agent Cover](assets/cover.png)
+# ![Awesome LLM Kernel Agent](assets/banner.svg)
 
-# 🚀 Awesome LLM Kernel Agent
-
-### _A Curated Collection of LLM-Driven GPU Kernel Generation & Optimization Research_
+Research on **LLM-generated accelerator kernels** for CUDA, Triton, HIP, Metal, NPUs and TPUs.
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Last Updated](https://img.shields.io/badge/Last%20Updated-December%202026-blue.svg)](https://github.com/qhy991/Awesome-LLM-Kernel-Agent)
-[![Papers](https://img.shields.io/badge/Papers-134+-green.svg)](#)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![Papers](https://img.shields.io/badge/Papers-134+-green.svg)](#-research-papers)
 
-[中文 README](README.zh-CN.md)
-
-[📖 Introduction](#-introduction) • [📚 Papers](#-research-papers) • [🗺️ Landscape](#-landscape-map) • [🎯 Benchmarks](#-datasets-and-benchmarks) • [🧰 Tools](#-open-source-tools--frameworks) • [🛠️ Resources](#-traditional-kernel-optimization) • [🤝 Contributing](#-contributing)
+**[中文 README](README.zh-CN.md) · [Papers](#-research-papers) · [Maps](#-landscape-map) · [Benchmarks](#-datasets-and-benchmarks) · [Tools](#-open-source-tools--frameworks) · [Contribute](#-contributing)**
 
 </div>
 
----
-
 ## 📖 Introduction
 
-Welcome to **Awesome LLM Kernel Agent** – a comprehensive collection of cutting-edge research on using Large Language Models (LLMs) for GPU kernel generation and optimization. This repository tracks the rapidly evolving field where AI meets high-performance computing.
+| Goal | Start here |
+| :--- | :--- |
+| **Generate a kernel** | [Generation methods](#-llm-based-kernel-generation-methods) · [Agent techniques](#-agent-methodology--techniques) |
+| **Evaluate the result** | [Datasets and benchmarks](#-datasets-and-benchmarks) · [Competitions](#-competitions--challenges) |
+| **Tune by hand** | [Traditional optimization](#-traditional-kernel-optimization) · [Open-source tools](#-open-source-tools--frameworks) · [Engineering blogs](#-industry-blogs--news) |
+
+<details>
+<summary><b>Background and coverage</b></summary>
 
 ### 🎯 What is LLM-Based Kernel Generation?
 
@@ -46,17 +46,14 @@ GPU kernel programming (CUDA, Triton, HIP, etc.) requires deep expertise in para
 - **Coverage**: CUDA, Triton, HIP, Metal, NPU, TPU
 - **Approaches**: Agent-based, RL, Fine-tuning, RAG, Prompt Engineering
 
----
+[Original cover illustration](assets/cover.png)
 
-## 🗺️ Landscape Map
+</details>
 
-GitHub **natively renders Mermaid** in README files. The landscape is maintained in [`llm_kernel_agent_landscape/`](llm_kernel_agent_landscape/): **edit YAML → generate Mermaid → sync to README**.
+## 🗺 Landscape Map
 
-```bash
-cd llm_kernel_agent_landscape && make all   # validate + render + sync README
-```
-
-### Curated Timeline
+<details>
+<summary><b>Selected milestones</b></summary>
 
 <!-- LANDSCAPE-TIMELINE-REPORT:BEGIN -->
 
@@ -107,6 +104,8 @@ timeline
 ```
 
 <!-- LANDSCAPE-TIMELINE-REPORT:END -->
+
+</details>
 
 <details>
 <summary><b>Full timeline (all curated entries + pending items)</b></summary>
@@ -418,6 +417,15 @@ flowchart TB
 
 </details>
 
+<details>
+<summary><b>Map maintenance</b></summary>
+
+GitHub **natively renders Mermaid** in README files. The landscape is maintained in [`llm_kernel_agent_landscape/`](llm_kernel_agent_landscape/): **edit YAML → generate Mermaid → sync to README**.
+
+```bash
+cd llm_kernel_agent_landscape && make all   # validate + render + sync README
+```
+
 ### Maintenance Quick Reference
 
 | Goal | Edit file |
@@ -433,6 +441,8 @@ flowchart TB
 ```bash
 cd llm_kernel_agent_landscape && make svg pptx drawio
 ```
+
+</details>
 
 </details>
 
@@ -547,6 +557,8 @@ cd llm_kernel_agent_landscape && make svg pptx drawio
 
 ---
 
+[↑ Back to index](#-introduction)
+
 ### 🧠 Agent Methodology & Techniques
 
 > General agentic and reasoning techniques applicable to kernel generation and systems optimization.
@@ -567,6 +579,8 @@ cd llm_kernel_agent_landscape && make svg pptx drawio
 | [**AlphaEvolve: A Coding Agent for Scientific and Algorithmic Discovery**](https://arxiv.org/abs/2506.13131)      | arXiv | 2025-06 |                       -                       | Alexander Novikov |-|                                             -                                             |    `Coding-Agent` `Scientific-Discovery` |
 
 ---
+
+[↑ Back to index](#-introduction)
 
 ### 📊 Datasets and Benchmarks
 
@@ -608,7 +622,9 @@ cd llm_kernel_agent_landscape && make svg pptx drawio
 
 ---
 
-### 🛠️ Traditional Kernel Optimization
+[↑ Back to index](#-introduction)
+
+### 🛠 Traditional Kernel Optimization
 
 > Manual kernel optimization techniques, DSLs, and educational resources for understanding GPU programming fundamentals.
 
@@ -632,6 +648,8 @@ cd llm_kernel_agent_landscape && make svg pptx drawio
 | [**CUDA Matrix Multiplication**](https://siboehm.com/articles/22/CUDA-MMM)                                                                                                                           | 2022-06 |                               `Tutorial` `CUDA` `GEMM`                                |
 
 ---
+
+[↑ Back to index](#-introduction)
 
 ## 🌟 Community & Resources
 
@@ -663,6 +681,8 @@ cd llm_kernel_agent_landscape && make svg pptx drawio
 | [GPU Mode Leaderboard](https://www.gpumode.com/)                                          | Ongoing | `AMD` `CUDA` |
 
 ---
+
+[↑ Back to index](#-introduction)
 
 ## 🤝 Contributing
 
@@ -702,7 +722,7 @@ If you find this repository useful for your research, please consider citing:
 
 [![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
 
-This work is licensed under a [Creative Commons Zero v1.0 Universal](LICENSE) license.
+This work is licensed under a [Creative Commons Zero v1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/) license.
 
 ---
 

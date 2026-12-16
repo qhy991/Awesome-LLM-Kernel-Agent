@@ -7,7 +7,7 @@ en:
     GitHub **natively renders Mermaid** in README files. The landscape is maintained in
     [`llm_kernel_agent_landscape/`](llm_kernel_agent_landscape/): **edit YAML → generate Mermaid → sync to README**.
   landscape_cmd_comment: "validate + render + sync README"
-  curated_timeline: "### Curated Timeline"
+  curated_timeline: "Selected milestones"
   full_timeline_summary: "<b>Full timeline (all curated entries + pending items)</b>"
   category_map_summary: "<b>Category map (5-column flowchart)</b>"
   maintenance_heading: "### Maintenance Quick Reference"
@@ -21,19 +21,14 @@ en:
 
 zh:
   lang_link: "[English README](README.md)"
-  subtitle: "LLM 驱动的 GPU 内核生成与优化研究精选合集"
+  subtitle: "用大语言模型生成和优化加速器内核，覆盖 CUDA、Triton、HIP、Metal、NPU 与 TPU。"
   nav:
-    intro: "简介"
     papers: "论文"
     landscape: "全景图"
     benchmarks: "基准"
     tools: "工具"
-    resources: "传统优化"
     contributing: "贡献"
   intro_title: "简介"
-  intro_lead: >-
-    欢迎阅读 **Awesome LLM Kernel Agent** —— 这是一个关于使用大语言模型（LLM）进行 GPU 内核生成与优化的前沿研究精选合集。
-    本仓库追踪 AI 与高性能计算交汇的快速发展方向。
   what_is_title: "什么是基于 LLM 的内核生成？"
   what_is_lead: >-
     GPU 内核编程（CUDA、Triton、HIP 等）需要并行计算、内存层次与硬件架构方面的深厚经验。
@@ -59,7 +54,8 @@ zh:
   landscape_intro: >-
     GitHub 会在 README 中**原生渲染 Mermaid**。全景图由 [`llm_kernel_agent_landscape/`](llm_kernel_agent_landscape/) 维护：**改 YAML → 生成 Mermaid → 同步到 README**。
   landscape_cmd_comment: "校验 + 渲染 + 同步 README"
-  curated_timeline: "### 精选时间线"
+  curated_timeline: "精选时间线"
+  map_maintenance: "图谱维护"
   full_timeline_summary: "<b>完整时间线（全部 curated entries + 待收录项）</b>"
   category_map_summary: "<b>分类全景（5 大类别 flowchart）</b>"
   maintenance_heading: "### 增量维护速查"
@@ -101,7 +97,7 @@ zh:
   citation_title: "引用"
   citation_lead: "若本仓库对你的研究有帮助，欢迎引用："
   license_title: "许可证"
-  license_text: "本项目采用 [Creative Commons Zero v1.0 Universal](LICENSE) 许可证。"
+  license_text: "本项目采用 [Creative Commons Zero v1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/) 许可证。"
   footer_star: "**⭐ 若觉得本仓库有帮助，欢迎 Star！⭐**"
   footer_maintained: "由社区维护"
   footer_updated: "最后更新：2026 年 12 月"

@@ -1,27 +1,27 @@
 <div align="center">
 
-![Awesome LLM Kernel Agent Cover](assets/cover.png)
+# ![Awesome LLM Kernel Agent](assets/banner.svg)
 
-# 🚀 Awesome LLM Kernel Agent
-
-### _LLM 驱动的 GPU 内核生成与优化研究精选合集_
+用大语言模型生成和优化加速器内核，覆盖 CUDA、Triton、HIP、Metal、NPU 与 TPU。
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Last Updated](https://img.shields.io/badge/Last%20Updated-December%202026-blue.svg)](https://github.com/qhy991/Awesome-LLM-Kernel-Agent)
-[![Papers](https://img.shields.io/badge/Papers-134+-green.svg)](#)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![Papers](https://img.shields.io/badge/Papers-134+-green.svg)](#-研究论文)
 
-[English README](README.md)
-
-[📖 简介](#-简介) • [📚 论文](#-研究论文) • [🗺️ 全景图](#-全景图) • [🎯 基准](#-数据集与基准) • [🧰 工具](#-开源工具与框架) • [🛠️ 传统优化](#-传统内核优化) • [🤝 贡献](#-贡献指南)
+**[English README](README.md) · [论文](#-研究论文) · [全景图](#-全景图) · [基准](#-数据集与基准) · [工具](#-开源工具与框架) · [贡献](#-贡献指南)**
 
 </div>
 
----
-
 ## 📖 简介
 
-欢迎阅读 **Awesome LLM Kernel Agent** —— 这是一个关于使用大语言模型（LLM）进行 GPU 内核生成与优化的前沿研究精选合集。 本仓库追踪 AI 与高性能计算交汇的快速发展方向。
+| 目标 | 阅读入口 |
+| :--- | :--- |
+| **生成内核** | [生成方法](#-基于-llm-的内核生成方法) · [智能体技术](#-智能体方法论与技术) |
+| **评估结果** | [数据集与基准](#-数据集与基准) · [竞赛与挑战](#-竞赛与挑战) |
+| **手工调优** | [传统优化](#-传统内核优化) · [开源工具](#-开源工具与框架) · [工程博客](#-行业博客与新闻) |
+
+<details>
+<summary><b>研究背景与收录范围</b></summary>
 
 ### 🎯 什么是基于 LLM 的内核生成？
 
@@ -46,17 +46,14 @@ GPU 内核编程（CUDA、Triton、HIP 等）需要并行计算、内存层次�
 - **覆盖平台**：CUDA、Triton、HIP、Metal、NPU、TPU
 - **主要方法**：Agent、RL、微调、RAG、Prompt Engineering
 
----
+[原版封面](assets/cover.png)
 
-## 🗺️ 全景图
+</details>
 
-GitHub 会在 README 中**原生渲染 Mermaid**。全景图由 [`llm_kernel_agent_landscape/`](llm_kernel_agent_landscape/) 维护：**改 YAML → 生成 Mermaid → 同步到 README**。
+## 🗺 全景图
 
-```bash
-cd llm_kernel_agent_landscape && make all   # 校验 + 渲染 + 同步 README
-```
-
-### 精选时间线
+<details>
+<summary><b>精选时间线</b></summary>
 
 <!-- LANDSCAPE-TIMELINE-REPORT:BEGIN -->
 
@@ -107,6 +104,8 @@ timeline
 ```
 
 <!-- LANDSCAPE-TIMELINE-REPORT:END -->
+
+</details>
 
 <details>
 <summary><b>完整时间线（全部 curated entries + 待收录项）</b></summary>
@@ -418,6 +417,15 @@ flowchart TB
 
 </details>
 
+<details>
+<summary><b>图谱维护</b></summary>
+
+GitHub 会在 README 中**原生渲染 Mermaid**。全景图由 [`llm_kernel_agent_landscape/`](llm_kernel_agent_landscape/) 维护：**改 YAML → 生成 Mermaid → 同步到 README**。
+
+```bash
+cd llm_kernel_agent_landscape && make all   # 校验 + 渲染 + 同步 README
+```
+
 ### 增量维护速查
 
 | 目标 | 编辑文件 |
@@ -433,6 +441,8 @@ flowchart TB
 ```bash
 cd llm_kernel_agent_landscape && make svg pptx drawio
 ```
+
+</details>
 
 </details>
 
@@ -548,6 +558,8 @@ cd llm_kernel_agent_landscape && make svg pptx drawio
 
 ---
 
+[↑ 返回索引](#-简介)
+
 ### 🧠 智能体方法论与技术
 
 > 适用于内核生成与系统优化的通用智能体与推理技术。
@@ -568,6 +580,8 @@ cd llm_kernel_agent_landscape && make svg pptx drawio
 | [**AlphaEvolve: A Coding Agent for Scientific and Algorithmic Discovery**](https://arxiv.org/abs/2506.13131)      | arXiv | 2025-06 |                       -                       | Alexander Novikov |-|                                             -                                             |    `Coding-Agent` `Scientific-Discovery` |
 
 ---
+
+[↑ 返回索引](#-简介)
 
 ### 📊 数据集与基准
 
@@ -609,7 +623,9 @@ cd llm_kernel_agent_landscape && make svg pptx drawio
 
 ---
 
-### 🛠️ 传统内核优化
+[↑ 返回索引](#-简介)
+
+### 🛠 传统内核优化
 
 > 手工内核优化技术、DSL 与 GPU 编程基础资源。
 
@@ -633,6 +649,8 @@ cd llm_kernel_agent_landscape && make svg pptx drawio
 | [**CUDA Matrix Multiplication**](https://siboehm.com/articles/22/CUDA-MMM)                                                                                                                           | 2022-06 |                               `Tutorial` `CUDA` `GEMM`                                |
 
 ---
+
+[↑ 返回索引](#-简介)
 
 ## 🌟 社区与资源
 
@@ -664,6 +682,8 @@ cd llm_kernel_agent_landscape && make svg pptx drawio
 | [GPU Mode Leaderboard](https://www.gpumode.com/)                                          | Ongoing | `AMD` `CUDA` |
 
 ---
+
+[↑ 返回索引](#-简介)
 
 ## 🤝 贡献指南
 
@@ -704,7 +724,7 @@ cd llm_kernel_agent_landscape && make svg pptx drawio
 
 [![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
 
-本项目采用 [Creative Commons Zero v1.0 Universal](LICENSE) 许可证。
+本项目采用 [Creative Commons Zero v1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/) 许可证。
 
 ---
 

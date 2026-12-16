@@ -101,8 +101,8 @@ def translate_papers_block(en_readme: str, zh: dict) -> str:
     )
 
     papers_block = papers_block.replace(
-        "### 🛠️ Traditional Kernel Optimization",
-        f"### 🛠️ {zh['traditional_title']}",
+        "### 🛠 Traditional Kernel Optimization",
+        f"### 🛠 {zh['traditional_title']}",
     )
     papers_block = papers_block.replace(
         "> Manual kernel optimization techniques, DSLs, and educational resources for understanding GPU programming fundamentals.",
@@ -192,7 +192,7 @@ def translate_papers_block(en_readme: str, zh: dict) -> str:
     ):
         papers_block = papers_block.replace(en_line, f"- {zh_line}")
 
-    return papers_block
+    return papers_block.replace("[↑ Back to index](#-introduction)", f"[↑ 返回索引](#-{zh['intro_title']})")
 
 
 def patch_english_landscape(content: str, en_loc: dict) -> str:
@@ -245,8 +245,8 @@ def patch_english_landscape(content: str, en_loc: dict) -> str:
 
 
 def build_chinese_landscape_block(en_readme: str, zh: dict) -> str:
-    block = extract_section(en_readme, "## 🗺️ Landscape Map", "---\n\n## 📚 Research Papers")
-    block = block.replace("## 🗺️ Landscape Map", f"## 🗺️ {zh['landscape_title']}")
+    block = extract_section(en_readme, "## 🗺 Landscape Map", "---\n\n## 📚 Research Papers")
+    block = block.replace("## 🗺 Landscape Map", f"## 🗺 {zh['landscape_title']}")
     block = re.sub(
         r"GitHub \*\*natively renders Mermaid\*\*[^\n]+sync to README\*\*\.",
         zh["landscape_intro"],
@@ -257,7 +257,8 @@ def build_chinese_landscape_block(en_readme: str, zh: dict) -> str:
         "# validate + render + sync README",
         f"# {zh['landscape_cmd_comment']}",
     )
-    block = block.replace("### Curated Timeline", zh["curated_timeline"])
+    block = block.replace("Selected milestones", zh["curated_timeline"])
+    block = block.replace("Map maintenance", zh["map_maintenance"])
     block = block.replace(
         "<summary><b>Full timeline (all curated entries + pending items)</b></summary>",
         f"<summary>{zh['full_timeline_summary']}</summary>",
@@ -295,30 +296,30 @@ def main() -> int:
     nav = zh["nav"]
     landscape_block = build_chinese_landscape_block(en_readme, zh)
 
+    badges = extract_section(en_readme, "[![Awesome]", "\n\n").strip()
+    badges = badges.replace("#-research-papers", f"#-{zh['papers_title']}")
     header = f"""<div align="center">
 
-![Awesome LLM Kernel Agent Cover](assets/cover.png)
+# ![Awesome LLM Kernel Agent](assets/banner.svg)
 
-# 🚀 Awesome LLM Kernel Agent
+{zh['subtitle']}
 
-### _{zh['subtitle']}_
+{badges}
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-December%202026-blue.svg)](https://github.com/qhy991/Awesome-LLM-Kernel-Agent)
-[![Papers](https://img.shields.io/badge/Papers-134+-green.svg)](#)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-
-{zh['lang_link']}
-
-[📖 {nav['intro']}](#-{nav['intro']}) • [📚 {nav['papers']}](#-{zh['papers_title']}) • [🗺️ {nav['landscape']}](#-{zh['landscape_title']}) • [🎯 {nav['benchmarks']}](#-{zh['benchmarks_title']}) • [🧰 {nav['tools']}](#-{zh['tools_title']}) • [🛠️ {nav['resources']}](#-{zh['traditional_title']}) • [🤝 {nav['contributing']}](#-{zh['contributing_title']})
+**{zh['lang_link']} · [{nav['papers']}](#-{zh['papers_title']}) · [{nav['landscape']}](#-{zh['landscape_title']}) · [{nav['benchmarks']}](#-{zh['benchmarks_title']}) · [{nav['tools']}](#-{zh['tools_title']}) · [{nav['contributing']}](#-{zh['contributing_title']})**
 
 </div>
 
----
-
 ## 📖 {zh['intro_title']}
 
-{zh['intro_lead']}
+| 目标 | 阅读入口 |
+| :--- | :--- |
+| **生成内核** | [生成方法](#-{zh['methods_title'].lower().replace(' ', '-')}) · [智能体技术](#-{zh['agent_title']}) |
+| **评估结果** | [数据集与基准](#-{zh['benchmarks_title']}) · [竞赛与挑战](#-{zh['competitions_title']}) |
+| **手工调优** | [传统优化](#-{zh['traditional_title']}) · [开源工具](#-{zh['tools_title']}) · [工程博客](#-{zh['blogs_title']}) |
+
+<details>
+<summary><b>研究背景与收录范围</b></summary>
 
 ### 🎯 {zh['what_is_title']}
 
@@ -343,7 +344,9 @@ def main() -> int:
         header += f"- {stat}\n"
 
     header += """
----
+[原版封面](assets/cover.png)
+
+</details>
 
 """
 
