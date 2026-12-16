@@ -1,0 +1,31 @@
+id	system	level	control	signal	target
+R018	SwizzlePerf	HIP mapping	Prompted remap	Cache counters	MI300X
+R087	Contour	Mapping	Expand knobs	Legality, time	Gemmini
+R086	AsmEvo	AMD ISA	Assembly edits	Replay, time	MI308X
+R021	AI as a Compiler	PTX	Lower Triton	Differential tests	B200
+R024	AI CUDA Engineer	CUDA	Evolution	Lint, counters	H100
+R046	STARK	CUDA	Tree search	Tests, latency	A100
+R076	Kevin	CUDA	Multi-turn RL	Best valid time	H200
+R066	CUDA Agent	CUDA	Staged RL	Threshold reward	H20
+R070	CUDA-L2	HGEMM	Staged RL	Speed, counters	A100
+R044	KForge	CUDA, Metal	Port and refine	MPS traces	M4 Max
+R031	CuTeGen	CuTe	Staged repair	Errors, profiles	RTX 4090
+R058	Geak	Triton	Retrieval, repair	Error traces	MI300X
+R055	KernelBand	Triton	Bandit allocation	Saturation	H20
+S0254	GPU Forecasters	Triton	Surrogate ranking	Speed labels	A100
+R067	Dr. Kernel	Triton	Turn-level RL	Profile reward	H100
+S0464	Kernel-Smith	Triton	Evolution, SFT/RL	Archive scores	H200
+R020	KCert	MLIR	Pass search	Verified rules	GH200
+R093	AccelOpt	NKI	Memory, beam	Profile contrasts	Trainium
+R085	MaxKernel	Pallas	Beam search	XProf timing	TPU v6e
+R090	AscendCraft	Ascend C	DSL lowering	Pass diagnostics	910B2
+R078	MusaCoder	MUSA	Execution RL	Legality, speed	S5000
+S0510	TileCas	TileLang	Cascade	Tests, time	R9700
+R088	Xe-Forge	Fusion	Staged rewrites	Device events	Arc B70
+R064	DRTriton	Fusion	Fragment search	Program time	H100
+R033	CUCo	Collectives	Overlap search	MPI checks	A100
+R027	ForgeMegakernel	Decode	Milestones	State checks	H100
+R005	EngineTailor	Engine	Delegated edits	End-to-end time	Orin
+R003	RSInfer	Live code	Hot updates	Traffic replay	SM100
+R001	FleetRSI	Serving	Pooled trials	Throughput	H20
+R100	DuoDiscover	Runtime	Proxy allocation	Full evaluations	B200

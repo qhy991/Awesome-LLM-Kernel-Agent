@@ -297,6 +297,8 @@ def main() -> int:
 
 </div>
 
+{zh['survey']}
+
 ## 📖 {zh['intro_title']}
 
 | 目标 | 阅读入口 |

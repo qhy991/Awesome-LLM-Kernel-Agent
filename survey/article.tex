@@ -1,0 +1,533 @@
+\section{Introduction}
+In a search for a faster attention decoder, AdaExplore found a kernel that took 0.682\,ms on an NVIDIA B200. The same candidate ran $18.17\times$ as fast as eager PyTorch and $0.15\times$ as fast as FlashInfer \cite[Table~6]{R050}. A developer replacing the first implementation would see a large gain. A developer replacing the second would see a slowdown. Neither measurement tells an operator how much earlier the next token will reach a user.
+
+An agent makes a sequence of decisions before a timer starts. It may propose a tiling strategy, use a compiler to reject infeasible layouts, inspect a profile and choose the fastest of thousands of candidates. If the compiler doubles the number of trials that fit in a budget, the final score can improve even when the model proposes programs of the same quality. If a stricter verifier rejects some of the fastest candidates, the score can fall while the risk of deploying an incorrect program decreases.
+
+We follow these decisions from the first proposed edit to the system that runs the selected program. Three questions organize the survey.
+
+\paragraph{RQ1. What does the agent control?}
+An agent can edit a single kernel while an evaluator times the whole application. We distinguish the scope of the edit from the endpoint of the measurement, then examine how learning and search determine which edits reach evaluation (Sections~\ref{sec:formal}--\ref{sec:learning}).
+
+\paragraph{RQ2. Which observations support the same claim?}
+A study may compare against a tuned library on one device and run held-out tests on another. We trace each combination of these observations to the workload and implementations tested (Section~\ref{sec:map}).
+
+\paragraph{RQ3. When does the preferred method change?}
+We compare configurations within each published table, derive bounds from aggregate rates and vary the workload mix while keeping the measured times fixed (Sections~\ref{sec:quant}--\ref{sec:ub}).
+
+\subsection{Relation to prior surveys and measurement studies}
+\begin{table}[tbp]
+\centering\topp
+\caption{How the question changes across reviews. The middle column describes a useful organizing distinction in each work. The last column gives the specific comparison pursued here. The final row concerns an empirical study.}
+\label{tab:prior}
+\begin{tabularx}{\linewidth}{@{}p{.225\linewidth}LL@{}}
+\toprule Prior work & Organizing distinction & Question for a reported result \\
+\midrule
+M.~Li et al.\ \cite{arxiv200203794} & Intermediate representations and stages of compiler optimization & Which of the legal transformations can the model actually choose? \\
+Zhang et al.\ \cite{arxiv260102045} & Roles and tasks of LLMs at different compiler abstractions & Does the resulting code run inside the system the agent can modify? \\
+Yu et al.\ \cite{R042} & Training corpora, agent workflows and benchmark metrics (Tables 1--2) & Do the metrics use the same selected program and the same denominator? \\
+Guo and Tian \cite{bridge} & Training-free and trained methods, benchmarks and hardware (abstract) & Are different devices evaluating a common workload with a common validation rule? \\
+T.~Li et al.\ \cite{tianlin} & Single-agent, multi-agent and trained approaches, with benchmarks and metrics (Fig.~3, Tables II--IV) & Which test-time decisions depend on measurements even if the model weights stay fixed? \\
+Nayak et al.\ \cite{S0444} & Hardware limits, numerical fidelity and coverage of deployment shapes (Sec.~3) & How far can comparisons be reconstructed when only aggregate rates or tier means are available? \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Two precedents in Table~\ref{tab:prior} narrow the contribution. T.~Li et al.\ assemble 36 works and already discuss the cost of search alongside performance \cite{tianlin}. We separate learning from the number of agents because a trained policy can operate alone or within a team. Nayak et al.\ show that a fused Conv3D kernel with a $4.6\times$ gain attains only 4\% of their hardware limit \cite[Sec.~3.1]{S0444}. Their experiment asks how much potential remains. Our paired analyses ask whether a different reference or input mix changes the decision to adopt a method. In particular, the same two policies can exchange places even when both of their reported win rates fall. A large absolute speedup, proximity to a hardware limit and the ordering of two policies each require different evidence.
+
+\section{Review design and source selection}\label{sec:method}
+\subsection{Two routes to the literature}
+We conducted a systematic mapping study \cite{mapping} with a curated starting set and a bounded, multi-source extension. Versions of one report share an identifier. Distinct evaluations of the same software can have separate records. The selection rules and analyses were developed retrospectively.
+
+\paragraph{Collection.}
+The first author maintains \emph{Awesome LLM Kernel Agent} \cite{awesome}. We froze its English README at commit \code{25170ff} on 16 December 2026. Subsequent additions to the live collection do not change this sample. We enumerated linked title rows in all seven resource sections, including traditional optimization, projects, blogs and competitions. Each line was retained as provenance. Removing an arXiv version suffix for identity and normalizing trailing slashes yielded 158 records from 160 placements. GUI-EDA and the original ComputeEval announcement each appeared twice. A legacy Sakana page redirects to the manuscript already recorded as R024 \cite{R024}. We keep its link as R060, with R024 as its canonical identifier. Thus 137 manuscript records and 20 additional web resources remain after resolving this alias. Multiple releases of a benchmark remain distinguishable.
+
+Of the manuscripts, 133 link directly to arXiv. For three OpenReview links, R059, R062 and R076, we matched full author manuscripts by title and project identity. For R073 we used the ICLR proceedings \cite{R059,R062,R076,R073}. The matrix preserves both the listed title and the version examined, including the update from Dr.~Kernel v1 in the list to v2 in this study. For example, KernelSkill appears as KernelClaw, ARGUS as Ave, and the retrieved TritonForge study uses a profiling-guided agent despite the training terminology in the list \cite{R040,R032,R069}. We used the retrieved text for classification. We separately consulted the ICML edition of KernelBench for its original comparison tables \cite{R119}. We treat a preprint and its proceedings version as one study.
+
+\paragraph{Electronic searches.}
+We queried arXiv, Crossref, OpenReview and Hugging Face Papers on 16 December 2026. Four arXiv searches combined accelerator and programming terms (including GPU, CUDA, Triton and kernel generation) with language models, agents or named benchmarks. Each returned fewer than the 750 requested records. The other interfaces returned the first 100 or fewer results for each of five searches per interface. Crossref searched titles, OpenReview searched notes including responses, and Hugging Face indexed many of the same preprints as arXiv. The extension used English terms and covered 2020 through the cutoff. The supplement gives all 19 requests, counts and decisions. OpenAlex and Semantic Scholar rate-limited additional requests and contribute no records.
+
+\begin{table}[tbp]\centering\topp
+\caption{Retrieval by source. The last three columns count distinct matches to included reports. Only the final column of matches is mutually exclusive across sources.}
+\label{tab:search}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule Source & Raw hits & Collection matches & Additions & Exclusive additions\\
+\midrule
+\tabinput{results/sources}
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\paragraph{Screening.}
+We removed 295 non-submissions or incomplete records and 17 date failures from 2,044 hits. We matched identifiers without arXiv version suffixes, normalized titles by removing punctuation, spaces and case, and inspected likely version pairs. Removing 573 repeated hits left 1,159 reports, including 89 already mapped. Of the other 1,070, title and available abstract screening retained 150 for retrieval. We obtained 133 complete reports and excluded 14 after inspection. The remaining 17 lacked a complete accessible copy in this search. Indexed passages for some inform the appendix only. Thus $137+119=256$ reports entered the map. Of the 119 additions, 114 appeared in the arXiv queries (Table~\ref{tab:search}). The marginal yield of the other sources depends on query choice and truncation. The searches recovered only $89/137$ of the collection, a check on overlap with a convenience sample rather than an estimate of population recall.
+
+The missing 48 reports include 20 optimizers. The searches missed 9 of 10 engine optimizers and 10 of 12 reports with service timings in the seed set, compared with 7 of 62 with local timings. Restricting the map to the 140 electronically retrieved optimizers lowers the service share from $16/160$ (10.0\%) to $6/140$ (4.3\%) and the three-way evidence intersection from nine to six. Twelve of 14 seed titles containing \emph{serving} or \emph{inference} and all four mentioning \emph{megakernel} were missed. Our title queries relied on narrower phrases such as \emph{serving optimization}. This vocabulary mismatch helps explain why curation matters for systems work. The returned records do not identify the effects of indexing and rank limits separately.
+
+\paragraph{Scope and exclusions.}
+The extension targets LLM-guided construction or optimization of accelerator programs, including compilation, execution systems and benchmarks, tests, diagnostics or tools for these tasks. We excluded operating-system kernels, CPU-only targets, acceleration of an LLM without language-model involvement in optimization, and translation without a performance objective. Compiler-assisted C-to-Triton translation with explicit optimization and timing qualifies \cite{S0722}. The starting set also preserves five contextual reports and adjacent enabling technologies, including conventional tools. Accordingly, 256 is a reading index with broader boundaries than the optimizer population. Targeted consultation of reviews, blogs, leaderboards, code changes and Chinese-language engineering announcements contributes no extra observations to the map.
+
+\subsection{Classification and extraction}
+We examined selected method, evaluation and results passages in each mapped text with language-model assistance. We assigned a single role to each report. For studies combining a benchmark and a trained model, we used the primary contribution to decide the role. We count \mbox{AMDKernelVault} as an optimizer because it trains and evaluates a multi-turn Triton policy \cite[Tables~4--5]{R121}. We classify PTXBench as a benchmark because its controlled fine-tuning study probes how training data affect instruction use and generalization \cite[Sec.~5, Fig.~6]{R122}. This yields 160 optimizers, 42 benchmarks, 19 verification studies, 19 analyses, 11 enabling systems and five contextual works. Verification studies develop or test acceptance procedures. Analyses characterize behavior, including the consequences of an accepted error. Tools support implementation or evaluation. We separately coded the edit, learning procedure and measurement endpoint. The matrix in \code{data/matrix.csv} records versions, targets, workloads, checks, baselines, findings and source locations.
+
+\paragraph{Unit of analysis.}
+One manuscript contributes once per indicator, regardless of how many models, seeds or operator shapes appear in it. An affirmative code requires evidence in the inspected material. Unconfirmed entries and inapplicable entries remain distinct in the data. Neither contributes a positive to a paper-level coverage count. One hidden evaluation suffices for a positive separation code even if the other experiments expose every test. Consequently, the counts measure \emph{documented coverage}, and intersections initially mean co-occurrence in the same paper. For a comparison between alternatives, we return to the individual experiment. We use descriptive counts and paired differences. Overlapping tasks, recurrent model families and shared evaluation code make independent-study sampling assumptions implausible.
+
+\subsection{What passes from one study to the next?}\label{sec:evolution}
+\paperfig{lineage}{Selected lineages, read from left to right. Plain branches group themes. Arrows mark adaptations (filled), task reuse (dashed) or an audit (open). See Appendix~\ref{app:edges} for sources and Appendix~\ref{app:institutions} for the affiliations in italics.}{fig:lineage}
+A later study may inherit a set of tasks, a method for solving them or a test for judging the result. Figure~\ref{fig:lineage} traces what later studies took from earlier ones. We selected examples in which the later paper identifies an earlier design, names the tasks it used or examines a specific test. We show at most one incoming arrow per paper. A technical link can span teams. CUDA-L1 and CUDA-L2 credit the same group, while RSInfer and FleetRSI list different affiliations. Both pairs document reuse.
+
+Early studies compared how models wrote parallel programs. A study of Llama~2 adapted the prompts and reused the Codex baseline from an earlier HPC study \cite{S0457,R135}. ParEval compared models on 420 parallel programming tasks \cite{S0610}. A different line of work asked which programming abstractions could travel across devices. HipKittens adapted the tile primitives of ThunderKittens to AMD hardware. SyclKittens drew on both libraries for Intel GPUs \cite{R148,R144,S0363}. In program search, Kernel-Smith adopted AlphaEvolve's archive of candidate programs through OpenEvolve \cite{R105,S0464}. KCert adapted AccelOpt to search over schedules of verified compiler passes \cite{R093,R020}. Kernel-Smith changes how a model proposes edits. KCert changes which edits the model can propose.
+
+KernelBench illustrates why the distinction matters \cite{R119}. Kevin used 180 tasks for training, CUDA-L1 evaluated on 250, and AI CUDA Engineer revisited 200 to investigate misleading speedups \cite{R076,R075,R024}. Treating these counts as three comparable test sets would conflate learning with evaluation. CUDA-L2 extended CUDA-L1's training to specialize in matrix multiplication \cite{R070}. On a separate branch, KernelBench-Verified introduced hidden inputs, and Measuring the Checker used mutations to distinguish the effect of those inputs from that of tighter numerical tolerances \cite{R128,S0504}. The evaluator itself became the object of study.
+
+The experimental unit also expanded to communication, training programs and serving engines \cite{S0309,S0380,R005}. EngineTailor specializes a complete engine for one deployment. FleetRSI reuses RSInfer's hot-update mechanism to test compatible edits on workers with resident weights \cite{R003,R001}. EngineTailor targets the cost of serving a request. The hot update reduces the cost of testing a change. Twelve of the 15 engine reports in the full index appeared in Q4 2026 through 16 December. The collection's recent emphasis on serving limits what that concentration tells us about growth across the field.
+
+\section{A decision model for accelerator agents}\label{sec:formal}
+\subsection{What is optimized?}
+Let $p_0$ be a deployable reference program, $x$ an input including runtime state, and $d$ an environment containing the device, compiler, libraries, precision modes and launch configuration. A workload $W$ specifies a distribution over $(x,d)$ and, for a service, an arrival process. An intervention is a change to a program or a policy for choosing programs. The allowed edit set $\mathcal A$ may contain a block size, a tiling specification, an arbitrary source patch, a collective schedule or a server change. Let $\mathcal P(p_0,\mathcal A)$ be the resulting program space. Compilation and linking give
+\begin{equation}
+ b_d(p)=\operatorname{Build}(p,d)\in\mathcal B_d\cup\{\bot\},
+\end{equation}
+where $\bot$ denotes a build failure. Figure~\ref{fig:workflow} shows the distinction between selecting and assessing a program. Testing source-level semantics and timing a binary require a traceable relation between the two. Changes in code generation can invalidate a previous result even for textually identical source.
+
+We call a procedure an \emph{optimizer} if it proposes or selects an accelerator implementation. We reserve \emph{adaptive agent} for a controller whose later proposal, measurement or stopping decision can change with an observed outcome on that task. Choosing the best member of a fixed batch after all trials finish does not meet this criterion. At step $t$ the policy receives history $h_t$ and remaining resources $B_t$,
+\begin{equation}
+ a_t\sim\pi_\theta(\cdot\mid h_t,B_t),\quad
+ o_t\sim\mathcal O(\cdot\mid a_t,d_t),\quad
+ h_{t+1}=h_t\mathbin{\Vert}(a_t,o_t,c_t).
+\end{equation}
+A history can contain compiler diagnostics, numerical residuals, traces, archived schedules or experiments on rejected candidates. A one-shot generator is the limiting open-loop case. An optimizer report can evaluate both open-loop and adaptive protocols. The adaptive definition applies to a particular execution protocol, so a paper comparing several protocols need not have a single agent label. Fitting $\theta$ across tasks and updating $h_t$ within a task act at different time scales. A frozen LLM can participate in an adaptive policy, and an RL-trained model can be evaluated with a single draw.
+
+Resources $c_t$ include tokens, billed inference and accelerator time. Additive costs satisfy $\sum_t c_{t,j}\leq B_j$. A parallel campaign also satisfies a makespan constraint $T_{\rm finish}-T_{\rm start}\leq B_{\rm wall}$. A shorter elapsed time may consume more accelerator hours. Reusing compiled artifacts, retaining weights in memory or screening many candidates in parallel changes the attainable history within these constraints \cite{R001,R003,R100}.
+
+\paperfig{workflow}{A budgeted search with a separate final assessment. The agent can repeatedly query the development evaluator. Once the artifact and fallback rule are fixed, a second evaluator checks the contract and times admitted executions. Reusing that second evaluator to guide edits requires a new assessment set.}{fig:workflow}
+
+\subsection{Which observations justify selection?}
+For an execution, distinguish interface validity $V$, memory and synchronization safety $M$, numerical or task fidelity $Q$, and admissibility of the implementation and timing path $A$. A specification may require exact outputs for integer indexing and an explicitly scaled error for floating point. Let $C=V\land M\land Q\land A$. Finite testing yields a verdict $\widehat C_S(p)$ on test set $S$, with values pass, fail or unresolved. A timeout, unsupported translation or absent executable is unresolved for the corresponding property. Certain benchmarks may score it as a failure for ranking.
+
+Let $\tau_e(p,x,d)$ denote a positive time for a fixed unit of work at endpoint $e$. For paired runs under the same conditions, a possible scalar objective is
+\begin{equation}\label{eq:objective}
+ U_e(p;W)=\E_{(x,d)\sim W}
+ \left[\log\frac{\tau_e(p_0,x,d)}{\tau_e(p,x,d)}\right].
+\end{equation}
+An agent returns $\hat p=\mathcal S(h_T)$, the selected executable or dispatch policy. At fixed resources the design problem is to maximize expected utility over feasible policies, subject to a declared correctness contract and any operational constraints. Search uses a development estimate. The evaluator then checks $\widehat C_{S_{\rm final}}(\hat p)$ and measures held-out utility. Reporting the best final-test observation over multiple revisions turns the test into a selection resource. A deployment that tolerates no invalid responses may reject an otherwise fast candidate. A deployment with a validated per-shape fallback can instead time the complete dispatch policy, including guard overhead.
+
+For a service, optimizing mean log time may obscure first-token latency, tail latency or power. An alternative is to maximize completed tokens per second under fixed arrival conditions and a specified tail constraint, reporting the quality and memory limits separately. A composite score requires its weights and direction for every component. In DuoDiscover's hour-20 rising-rate vLLM sweep, the reported composite is $1.92\times$ while throughput is $1.01\times$ \cite[App.~D.1, Fig.~8a and discussion following Table~12]{R100}. Table~12 itself holds the arrival rate fixed. Using its load conditions to interpret the sweep would attach the composite to the wrong workload.
+
+\paragraph{The quantifier matters.}
+Let $B_i,D_i,H_i$ indicate an optimized comparator, multiple devices and separated tests in experiment $i$. Observing $(\exists i\,B_i)\land(\exists j\,D_j)\land(\exists k\,H_k)$ in a paper is weaker than demonstrating $\exists i\,(B_i\land D_i\land H_i)$. Portability of a single artifact is stronger still. Reoptimizing per device yields a family $p_d$, whereas direct transfer asks how a single source or schedule $p$ behaves over $d$. The gap between the best device-specific and shared programs is nonnegative under the same feasible set,
+\begin{equation}
+ \E_d\!\left[\max_p U_e(p;W_d)\right]
+ \;-\; \max_p \E_d[U_e(p;W_d)]\ \geq\ 0 .
+\end{equation}
+The inequality follows by comparing the shared maximizer against each device's optimum. Finite search can miss either optimum. A measured gap can therefore reflect search effort as well as architecture.
+
+\section{Where the agent can intervene}\label{sec:taxonomy}
+\subsection{Representation allocates responsibility}
+A matrix product illustrates why familiar compiler distinctions still matter. Given $C=AB$, a schedule determines which threads produce a tile, how the operands reach registers and when the next tile can be loaded. Increasing reuse can increase live state and reduce residency. For attention, reordering a reduction can avoid writing the full score matrix but changes the order of floating-point operations. The high-level formula alone fixes none of these choices. TVM and Ansor place legality and program construction in a compiler-controlled search space, and FlashAttention demonstrates the value of designing an algorithm around data movement \cite{arxiv180204799,arxiv200606762,arxiv220514135}.
+
+Figure~\ref{fig:scopes} follows one attention operation across four kinds of decision. For simplicity, consider a single unmasked head and absorb the scale into $Q$. A change of tile width can be a parameter in a fixed implementation. Overlapping the next load with the current update requires a schedule that preserves the lifetime of each buffer. Fusing $S=QK^\top$, $P=\operatorname{softmax}(S)$ and $O=PV$ can eliminate two intermediate tensors. Rebatching changes which requests contribute rows to $Q$. Each intervention can change memory traffic, but each gives the optimizer different authority over the program.
+
+\paperfig{scopes}{Four alternative decisions for attention. (a) Each grid cell is a $16\times16$ block. A highlighted tile doubles in width. (b) The next key and value tile loads while the current tile updates the result. Stages show dependencies, with no claim about duration. (c) A change of partition replaces three launches with one online reduction \cite{arxiv220514135}. (d) After A finishes, C enters the batch while B retains its state. Any of the first three edits could be evaluated locally or in the full service.}{fig:scopes}
+
+At the narrowest scope, SwizzlePerf proposes workgroup mappings, while Contour exposes new compiler-validated choices when progress stalls \cite{R018,R087}. A compiler can reject illegal schedules before spending a device trial. Even an exhaustive optimum has meaning only within the map space. Fast and Fusiest prunes partial fusion mappings by retaining resource lifetime information, a useful counterpoint to unconstrained proposal search \cite{R140}. A failed search over a fixed template can indicate that the necessary operation lies outside the template.
+
+Triton and TileLang let the compiler make many kernel-level choices \cite{triton,R146}. ThunderKittens and HipKittens put tile movement and scheduling closer to the programmer \cite{R148,R144}. The distinction has practical consequences for generated code. A search operating on high-level tiles may rediscover a common schedule cheaply. A search that needs to place a specific barrier or alter register lifetimes may require a lower level. CuTeGen delays profiling until the program structure stabilizes, Ave supplies data-flow invariants, and AsmEvo edits compiled AMD code while retaining launch metadata \cite{R031,R032,R086}. Lowering Triton contracts to PTX moves the burden toward the generated implementation and its checker \cite{R021}. Handwritten GEMM worklogs and cross-device CUDA Tile studies show why precision, matrix dimensions and baseline settings belong in the prompt as well as the final report \cite{R149,R151,R138}.
+
+\subsection{How to choose a representation and a controller}
+\begin{table}[tbp]
+\centering\small\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.22}
+\caption{Thirty representative systems. Each row gives an edit, a search or training method, a feedback signal or constraint and one target. A check used to reject a candidate need not be a training reward.}
+\label{tab:representatives}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lllll@{}}
+\toprule System & Edit & Controller & Signal or gate & Target \\
+\midrule
+\tabinput{results/systems}
+\bottomrule
+\end{tabular*}
+\end{table}
+Table~\ref{tab:representatives} includes both knob studies and contrasts representations, controllers and devices across the other scopes. We required an identifiable target and check. For prevalence we use the full map in Section~\ref{sec:map}.
+
+\paragraph{One language, different uses of measurement.}
+For Triton, Geak uses failed compilations and tests to repair code, KernelBand uses saturation to allocate trials across strategies, and GPU Forecasters predicts which proposed program merits execution \cite{R058,R055,S0254}. Dr.~Kernel instead assigns credit to actions within a trajectory \cite{R067}. A compiler error can narrow the legal edits on this problem. A saturation estimate may generalize to similar shapes. A policy update commits the information to future problems. The right comparison counts the cost of acquiring that observation and states how long the agent can reuse it.
+
+\paragraph{A new device changes what an agent can infer.}
+A target manual specifies legal operations but rarely supplies the profitable sequence for a given tensor shape. AscendCraft reports scarce public examples and documentation. It puts examples in an intermediate language and delegates Ascend~C generation to staged lowering \cite{R090}. AccelOpt stores successful transformations for subsequent NKI searches on Trainium \cite{R093}. The former makes recurring syntax and layout rules a compiler responsibility. The latter spends target executions to learn when a legal transformation pays off. A useful ablation would remove the examples or memory while preserving the compiler and device budget.
+
+Hardware feedback also changes across ports. KForge uses MPS traces on Apple hardware, while TrainBridge inspects transformations on the source GPU and profiles the migrated program on Ascend \cite{R044,S0380}. A source fusion suggests a dependency to examine. Only a target trace can show whether the new compiler preserved that fusion and what it cost. This distinction matters when a familiar programming interface, such as Triton on MTIA, hides unfamiliar lowering and memory behavior \cite{R092}. The available studies do not isolate the effects of pretraining exposure, documentation and tool quality.
+
+\subsection{The boundary between kernel and graph}
+Table~\ref{tab:scope} in Appendix~\ref{app:protocol} summarizes what each scope permits, which properties must hold and what to measure.
+We assign the broadest decision the optimizer actually exercises in the evaluated method. A numerical parameter in a fixed template is a knob. Rewriting one template's body is a kernel edit. Replacing an operator chain as a fixed unit is also a kernel edit. Choosing which operators to fuse crosses into graph scope. Changing request scheduling or persistent service policy crosses into engine scope. The number of operators in the input alone cannot settle the assignment. KernelOPT extracts subkernels from Inductor and reassembles replacements. FACT matches subgraphs and integrates generated CUTLASS code. DRTriton evaluates hybrid programs built from verified fragments \cite{R026,R030,R064}. The latter can preserve framework code for unsupported regions. This makes the fraction of the workload that was replaced a useful companion to speedup.
+
+Xe-Forge illustrates a consequential boundary case. Its optional pass can change which kernels are fused \cite[pp.~5, 11--14]{R088}. We code graph scope even if the chosen output leaves some boundaries untouched. SparseDitto can change the representation and schedule of a sparse product while retaining the operator interface \cite{S0310}. We code kernel scope. The decisive evidence is the set of legal edits.
+
+Megakernels take the decision further by keeping computation within a persistent schedule. ForgeMegakernel and AutoMegaKernel study decode layouts where launch cost, synchronization and the resident state of one token matter \cite{R027,R029}. CUCo optimizes when communication can overlap computation \cite{R033}. A slower collective in isolation can shorten the layer if the next operation starts earlier. Handwritten Weave and MonoMoE illustrate an important measurement distinction. Weave combines the measured attention portion with MoE times in its reported end-to-end estimate, whereas MonoMoE also reports time per output token on a serving workload \cite[Sec.~5.3]{R136}\cite[Fig.~9]{R137}. Both supply useful data, but only the latter directly observes the integrated interaction.
+
+At engine scope the agent may change scheduling, weight representation or code outside the accelerator. FlashVector combines changes to feature processing and request transport \cite{R007}. Quantization Scientist explores precision recipes together with implementations, screening with proxies before vLLM deployment \cite{R002}. A gain in such a study belongs to a joint intervention. A precision-matched ablation is needed to attribute a portion to the kernel. Conversely, CAKE changes kernels and measures their effect in a serving engine \cite{R028}. The scope of the edit is narrow even when the scope of the evidence is broad.
+
+\section{Learning, search and measurement}\label{sec:learning}
+\subsection{What training data teach}
+A pair $(p_0,p)$ shows one feasible translation. A trajectory $(p_0,a_0,o_0,\ldots)$ can teach which observation warranted the next change. A collection of winners without failed trials cannot distinguish transformations that worked on the first try from transformations that survived aggressive filtering. This distinction matters even when the final programs are identical.
+
+KernelBook pairs PyTorch modules with Inductor-generated Triton programs \cite{R116}. AutoTriton combines supervised adaptation with reinforcement learning, whereas InCoder uses executed programs and repair trajectories in model development \cite{R074,R079}. AMDKernelVault constructs AMD-specific data for both HIP and Triton, with a multi-turn policy for Triton \cite{R121}. In sparse algebra, the input matrix pattern is itself a determinant of performance. SparseRL's comparison to cuSPARSE across V100 and A100 is therefore informative in a way a single dense test shape cannot be \cite{R073}. For data curation, a useful split groups variants by originating algorithm, operator family and compiler template. Splitting adjacent points of a shape sweep can test interpolation while leaving algorithm transfer entirely open.
+
+The learned component also varies. OptiML fits routing among frozen experts, and MaxCode fits a return predictor used to evaluate search prefixes \cite{R041,R068}. AscendLLM filters on-policy trajectories but retains a supervised objective in the relevant update \cite[Eq.~19]{R077}. We place these works in a fitted category, distinct from a policy-gradient update. The distinction affects which part can improve at deployment. A better router changes which generator gets a task. An improved return predictor changes how much budget a candidate receives.
+
+\subsection{Rewards, selection and delayed credit}
+Consider a proposed transformation that fails to compile on the first trial and requires a second edit to insert a tail mask. A reward attached only to the final executable encourages useful multi-step sequences if the search survives the intermediate failure. A greedy controller that discards each failure may never see it. Conversely, an unconstrained repair budget can spend most of a run making a poor decomposition legal. Kevin studies multi-turn CUDA refinement, CUDA-L1 uses contrastive reinforcement learning, and CUDA Agent combines executable rewards with an interactive development environment \cite{R076,R075,R066}. Dr.~Kernel assigns credit at the turn level and uses launch instrumentation, while daVinci-kernel makes skill selection and summarization part of learning \cite{R067,R063}.
+
+A minimal reward needs to distinguish invalid artifacts from slow valid ones. A product of correctness and speed supplies no information about the distance between a syntax error and a nearly correct reduction. Giving partial credit for compilation or a sampled residual can improve exploration, but a controller can then favor candidates that satisfy those proxies. One solution is to preserve separate queues for repair and optimization, then allow only fully assessed programs into the deployable archive. This proposal follows from the model in Section~\ref{sec:formal}. Its effect would require a controlled comparison.
+
+\paragraph{Budget changes the evaluated method.}
+DRTriton reports 250 fragments evaluated in 0.08 hours without test-time search and 16,859 in 3.53 hours with it on KernelBench \cite[Table~6]{R064}. The ratios are approximately $67.4\times$ in evaluated fragments and $44.1\times$ in reported time. Of 3.53 hours, 3.30 go to validation. This example locates much of the search cost outside token generation. CUDA Agent chooses the best solution from a trajectory with up to 200 evaluation turns \cite[Sec.~4]{R066}. Dr.~Kernel's main 14B row reports the third turn over samples and lists best-history selection separately \cite[Table~1]{R067}. A common accelerator alone would not align these policies.
+
+\subsection{Test-time organization}
+\paragraph{Does execution change the next trial?}
+A useful diagnostic is to hold the task, random stream and budget fixed and change just one diagnostic returned by the evaluator. If a subsequent action before final selection can change, the controller uses feedback. SparseRL reports a beam of generated programs at evaluation, and a LoRA study reports parallel samples \cite[p.~7]{R073}\cite[pp.~6--7]{R082}. Those sampling counts alone show no response to a measured kernel. DRTriton enumerates contiguous fragments and uses their measurements to choose a composition \cite[Sec.~4.5]{R064}. This can improve the final program without revising how the initial fragments are proposed. At the other extreme, an execution error in Kevin can trigger a new implementation, and a measured bottleneck in EngineTailor can change which part of the engine receives the next edit \cite{R076,R005}. These cases separate feedback during training, feedback used only to rank finished candidates and feedback used to generate new trials.
+
+Search methods differ in the evidence they retain. CudaForge alternates a coder and a judge, STARK organizes planning and repair in a tree, and EvoEngineer retains elite candidates and optimization insights \cite{R056,R046,R057}. K-Search uses a model of prior outcomes to predict the value of a proposed optimization. KernelBand allocates trials by kernel clusters and hardware saturation \cite{R054,R055}. In a memory-based controller, a useful record contains the precondition under which a transformation worked, a negative example, the emitted implementation and the cost of the trial. Without the precondition, a successful extra pipeline stage on one device may become a register-pressure regression on another.
+
+Multi-agent systems introduce an additional experimental factor. Different workers can explore disjoint decompositions or repeat the same locally attractive change. KernelArc shares validated observations among parallel groups, while Evolving Agent Teams allows roles and coordination to change \cite{R038,R037}. The latter reports serving ratios of $1.056\times$ for a team and $1.047\times$ for a single agent over a common engine at equal cost across three replay workloads. Their final budgets differ. A team claim therefore requires a baseline that can use the same total resources for independent attempts. Human involvement also varies. Goal-only experiments, question-guided optimization and selection by a human submitter answer different autonomy questions \cite{R036,R035,R049,R101}. An open optimization skill can explicitly invite intervention during a run \cite{R152}.
+
+\subsection{The cost of evaluating a serving edit}\label{sec:cost}
+A server search pays for queueing, rebuilding, state restoration and measurement. Only some of these costs buy a closer approximation to deployment. Consider a change to the cache allocator. A local benchmark can reject illegal layouts. A warm process can expose allocation costs under a known request trace. A fresh process can reveal stale state that made the warm test appear correct. These trials answer different questions.
+
+\paragraph{Retain state or rebuild it.}
+RSInfer reports restarts of 1--15.5 minutes across its configurations and a median of 5.18 seconds for four-GPU graph reloads \cite[pp.~1, 14--17]{R003}. Those figures describe different operations. A controller must determine which pointers remain valid, which captured graphs need rebuilding and when every rank can switch to the new code. Replaying a known request on both a reloaded process and a clean start tests that decision. A shorter reload alone gives no estimate of request latency.
+
+\paragraph{Share workers or approximate the objective.}
+FleetRSI separates proposal generation from accelerator workers and routes compatible trials to resident engines \cite{R001}. Pooling targets queueing and setup costs while retaining full evaluations. DuoDiscover lets the agent build cheaper tests to decide when to use a full evaluation \cite{R100}. This changes which candidates reach the expensive test. GPU Forecasters addresses a related choice for individual programs, matching or improving the best result on four of six GPU Mode tasks at matched evaluation counts \cite[Fig.~6]{S0254}.
+
+To compare these strategies, report accelerator time and elapsed time separately. On a random sample of proposals, run both the proxy and the full evaluator, including proposals that the proxy would discard. Plot the fraction of the full evaluator's top $k$ retained against the cost of screening and promotion. High global correlation can coexist with discarding the winner. Evaluating promoted proposals alone leaves the latter error invisible.
+
+\subsection{Interpreting hardware feedback}
+A bandwidth and compute model provides the lower bound
+\begin{equation}
+ t_{\min}=\max\{F/P_{\max},\, Q_{\rm mem}/B_{\max}\},
+\end{equation}
+where $F$ counts operations and $Q_{\rm mem}$ counts bytes at a specified memory boundary \cite{roofline}. A change in fusion or precision changes those counts. The bound also assumes sufficient overlap and achievable peak rates. SOLAR and SOL-ExecBench make the mapping from tensor program to modeled limits part of the evaluation \cite{R013,R130}. GPUFLOPBench measures the related ability to count operations \cite{R132}. Neither a source-level count nor a modeled distance from peak identifies the actual bottleneck by itself. Studies of memory-bound Tensor Core substitutions and MI300A contention demonstrate why utilization, fairness and time can move differently \cite{R147,R139}.
+
+A useful profiler observation discriminates between candidate mechanisms. For example, if extra stages reduce exposed load stalls but increase spills, the same speed could arise from either no overlap benefit or a real benefit canceled by new traffic. A controlled stage sweep accompanied by register counts and measured memory traffic separates the explanations. Warpline links warp traces to sampled counters. WeaveProfiler marks stages and pairs asynchronous operations with waits \cite{R012,R011}. Both provide finer localization than an aggregate utilization score. Instrumentation changes the workload, so the proposed fix must ultimately be retimed with the probes removed.
+
+\section{Quantitative evidence map}\label{sec:map}
+\subsection{Coding rules}
+Fixed LM means that the study fits no task model. Fitted covers supervised generators, distillation and trained predictors without a policy update. Policy covers reward or preference optimization of a generator or decision policy, including direct preference optimization in AscendKernelGen \cite[p.~17]{R080}. When several stages occur, policy optimization takes precedence over supervised fitting. Changing prompts, agent memory or a search archive leaves the LM fixed \cite{S0392,S0493}. We record the broadest directly timed endpoint once, even when other evidence comes from a different experiment.
+\begin{description}
+\item[$B$] An optimized comparator such as a specialist library, tuned expert implementation, optimizing compiler, optimized starter or established engine. An eager framework call alone is insufficient. This is a comparator class, with no presumption that precision or tuning effort is matched.
+\item[$D$] Candidate runtime or efficiency on at least two named physical accelerator models or distinguishable target variants. Repeated instances of one model, simulator-only results and use of another device solely for training do not qualify. Different programs or tuning runs may supply the two observations.
+\item[$H$] A check with some documented separation of input information from the optimizer. This includes hidden seeds, withheld inputs and fresh cases before repair, even when the optimizer may receive aggregate feedback. A training split, ordinary random testing or unseen shapes tested only for speed are insufficient. This broad disclosure indicator does not guarantee a fresh final test.
+\item[$I$, $S$, $R$] $I$ denotes direct candidate timing in a complete model, application or serving workload. $S\subseteq I$ requires an actual serving path or serving component with a request-level measure. $R\subseteq S$ further requires recorded sessions or production traffic in a timed service evaluation. Fixed-length requests can satisfy $S$. A benchmark-derived operator, production shape or proxy trace alone cannot satisfy $R$.
+\end{description}
+The endpoint for a standalone KernelBench program, including Level 3, is local unless the candidate is also measured in an integrated model or serving path. A simulated arrival pattern driving a single GEMM remains local \cite{R070}. Results for a model forward pass with one query can count toward $I$ even when the evidence for workload diversity is weak \cite{R051}. These rules separate ascertainable facts about execution from judgments about generality.
+
+\begin{table}[tbp]
+\centering\topp
+\caption{Coverage among optimizer manuscripts. Entries are counts. Each block separately partitions the same 160 papers by edit scope, learning and endpoint. $BDH$ denotes paper-level co-occurrence. The seven no-timing papers remain in the denominator.}
+\label{tab:map}
+\begin{tabular*}{.96\linewidth}{@{\extracolsep{\fill}}lrrrrrrrr@{}}
+\toprule Group & $n$ & $B$ & $D$ & $H$ & $I$ & $S$ & $R$ & $BDH$\\
+\midrule
+\tabinput{results/strata}
+\bottomrule
+\end{tabular*}
+\end{table}
+\paperfig{coverage}{(a) Counts by the furthest directly timed endpoint. App.\ includes a full model. Shading shows the within-row share. (b) Numbers of optimizer reports naming selected platforms and languages in the extracted target field. Each tag counts at most once per report. The two lists overlap and do not identify tested device--language pairs.}{fig:coverage}
+
+Of 160 optimizer descriptions (Fig.~\ref{fig:coverage}), 118 name NVIDIA hardware, 18 Ascend and 12 AMD. CUDA appears in 78 and Triton in 39. These counts describe the targets recorded during extraction. A report can contribute to several bars or none. We excluded devices mentioned solely for training and distinguished Triton Inference Server from the kernel language. A target mention alone does not establish a timed measurement.
+
+\subsection{What changed when the sample expanded?}
+\begin{table}[tbp]\centering\topp
+\caption{Separating revision of the existing records from expansion of the sample. Only the second and third rows are added to form the fourth.}
+\label{tab:expansion}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrr@{}}
+\toprule Optimizer set & $n$ & $B$ & $D$ & $H$ & $I$ & $S$ & $R$ & $BDH$\\
+\midrule
+\tabinput{results/expansion}
+\bottomrule\end{tabular*}
+\end{table}
+
+In a separate model-assisted pass, we recorded five fields for all 79 original optimizer reports before comparing labels. Of 395 decisions, 388 agreed. Agreement was 78/79 for scope, 79/79 for learning and endpoint, and 76/79 for each of $B$ and $D$. The corresponding values of Cohen's $\kappa$ were 0.970, 1.000, 1.000, 0.908 and 0.926, counting unconfirmed and inapplicable separately. Four differences concerned this distinction for two untimed reports \cite{R061,R092}. We retained \emph{inapplicable}. We revised Xe-Forge's scope and changed both $B$ and $D$ for the AI CUDA Engineer after locating its compiled comparisons on H100, RTX 4090 and A6000 \cite[Table~4]{R024}. A separate check of $H$ reproduced the 11 positive and 68 unconfirmed labels. These are measures of coding consistency among related model-assisted passes on the original set. They do not estimate independent human agreement or error rates in the additions.
+
+Related coding passes can reproduce the same mistake. Appendix~\ref{app:protocol} gives a sampling design for independent replication. All agreement estimates here concern model-assisted coding.
+
+The change in the sample matters more than the three coding corrections (Table~\ref{tab:expansion}). An optimized baseline appears in $57/79$ (72.2\%) of the revised collection and $36/81$ (44.4\%) of the additions. Multi-device evidence falls from $37/79$ (46.8\%) to $22/81$ (27.2\%). Service measurements are particularly concentrated in the collection ($12/79$ versus $4/81$). All five studies with replay or production traffic came from that source. Extrapolating its coverage to the newly retrieved studies would overstate deployment evidence.
+
+\subsection{Can the evidence be combined?}
+An optimized comparator appears in 93 of 160 papers (58.1\%), multiple accelerator targets in 59 (36.9\%) and a separated correctness check in 19 (11.9\%). Forty-nine papers report both $B$ and $D$. Only nine of those also document $H$ (Table~\ref{tab:map}). The comparator class alone does not establish baseline quality. A repository implementation can be a specialist comparator and still be weak for a particular problem. TritonForge, for example, flags a $95\times$ outlier associated with a weak reference \cite[pp.~5--7]{R069}.
+
+For each of the nine optimizer papers we sought one workload with a specified input regime, a common numerical or task contract, a report of correctness cases explicitly withheld from search, and candidate and optimized-reference performance on each of at least two hardware targets. We allowed separate tuning on each target. We required the checks to apply to the variants being timed. Table~\ref{tab:join} shows the closest observations and the missing link in each case. None of the nine establishes this combination in the material we inspected. A failure to confirm the combination leaves the individual measurements intact.
+
+\begin{table}[tbp]
+\centering\topp
+\caption{Following the nine paper-level intersections down to workloads. The rightmost column identifies why the full two-target comparison remains unconfirmed. The file \texttt{data/witness.tsv} gives device names and source locations.}
+\label{tab:join}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{.214\linewidth}LL@{}}
+\toprule Study & Evidence that aligns & Remaining gap \\
+\midrule
+Quantization Scientist \cite{R002} & Two devices, BF16 reference and post-search GSM8K accuracy & Withheld sessions and model units evaluate the proxy. The final test cases are not expressly withheld. \\
+RSInfer \cite{R003} & 256 held-out AgentX cases exclude 85 tuning sessions & Other devices serve different deployments. Four SM100s count as one target type. \\
+KCert \cite{R020} & Matched TF32 comparisons on A100 and GH200 & Fresh seeds and input shifts concern a separate 25-task A100 experiment. \\
+CAKE \cite{R028} & Greedy parity on B200 and GB300 & The parity results lack matched timings on both targets. Unseen shards concern portfolio validation. \\
+ForgeKernel \cite{R062} & Hidden CANN-Bench cases on Ascend 910C & Rankings across targets use a different evaluation. Per-target hidden-set timings are missing. \\
+DuoDiscover \cite{R100} & Seeds are hidden in JAXBench & The GLM deployments use distinct stacks and objectives. The JAXBench checks concern other kernels. \\
+EdgeKernelBench (LEKA)~\cite{S0376} & The Layered Edge Kernel Agent is compared with TVM. The evaluator uses hidden checks. & The paper reports 23 tasks per backend without establishing a matched set across devices. \\
+MEAKO \cite{S0453} & Hidden transformations and expert comparisons & Five H100 operators and an A100 decoding workload exercise different programs. \\
+Record-Remix-Replay \cite{S0465} & H100 and MI300A application kernels with tuned launch baselines & Extra states are used when available. Their coverage of timed variants is unspecified. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Relaxing just the correctness requirement to accept post-search task quality makes one case informative. At the four-hour Tight checkpoint for Qwen3.8-27B,~Quantization Scientist reports $2.24\times$ and 97.4\% GSM8K accuracy on RTX PRO 6000, versus $1.62\times$ and 97.2\% on H200, with a 97.1\% BF16 accuracy reference \cite[Tables~1 and 3, Apps.~B--E]{R002}. The H200 checkpoint comes from a longer run. Each device received its own search. This supports a comparison of device-specific optimization under a task-quality constraint. It leaves transfer of an unchanged implementation unresolved.
+
+\subsection{How does integrated timing vary with edit scope?}
+
+The endpoint depends strongly on what the agent can change. All 15 engine studies time a complete workload, versus 6 of 18 graph studies and 9 of 125 kernel studies. The latter include AReaL-TIK's training measurements and AgenticCANN's insertion of 53 normalization operators into Pangu \cite{S0355,S0501}. Restricting the map to non-engine edits leaves $15/145$ integrated measurements. Five studies time complete applications in electronic design or scientific computing \cite{S0410,S0442,S0460,S0465,S0544}. Restricting $I$ to machine learning models and services lowers coverage from $30/160$ to $25/160$ overall and from $9/125$ to $7/125$ at kernel scope. A kernel measured after reintegration without a clearly identified application timer remains local \cite[Table~4]{R016}.
+
+The unadjusted integrated fractions are $28/122$ (23.0\%) for fixed models and $2/38$ (5.3\%) for studies with weight updates. The two exceptions measure a hydrodynamics application \cite{S0460} and a serving system \cite{S0464}. The Kernel-Smith report includes policy training and serving measurements, but the deployed change cannot be attributed to a particular trained checkpoint from the evidence inspected. There are no weight-updating papers at engine or knob scope. Restricting attention to the two shared scopes and averaging both groups under the same scope weights gives
+\begin{equation}
+ \widehat p_{\mathrm{fixed}}=\frac{125}{143}\frac{7}{90}+\frac{18}{143}\frac{6}{15}=11.83\%,\qquad
+ \widehat p_{\mathrm{updated}}=\frac{125}{143}\frac{2}{35}+\frac{18}{143}\frac{0}{3}=5.00\%.
+\end{equation}
+The gap contracts from 17.7 to 6.8 percentage points (pp). Under the updated group's own mix, the fractions become 10.32\% and 5.26\%. With only three graph studies in that group, the contrast is sensitive to a single paper. These calculations describe where authors report measurements. They cannot identify an effect of training.
+
+\paragraph{Sensitivity to difficult cases.}
+The broad $H$ rule includes partially hidden leaderboard data, unseen inputs later used for repair, hidden seeds of uncertain independence and additional states tested only when available \cite{R077,R092,R100,S0465}. Removing those four positives lowers $H$ from 19 to 15 and $BDH$ from nine to seven. Counting only directly timed reports gives $93/153$ for $B$ and $18/153$ for $H$. Requiring an explicit timing rather than a performance component of a second-device score removes one $D$ case \cite{S0382}. Excluding the preference-only case leaves 28 policy reports and the same eligible comparisons \cite{R080}.
+
+\subsection{What cross-device evidence can establish}
+A cross-device study may ask at least three questions. Can the system produce any legal target program? Can a selected implementation transfer? How much performance can be recovered by retuning? KForge compares a CUDA and Metal workflow across a retained subset. Xe-Forge targets Intel-specific transformations, and MaxKernel searches over Pallas on a TPU \cite{R044,R088,R085}. They characterize different parts of the retargeting problem. In AMDKernelVault, a separate experiment takes HIP kernels optimized on MI325 to MI250 \cite[p.~18]{R121}. This directly probes a transfer direction that comparing independently optimized programs leaves unanswered.
+
+For a fixed portable representation, a more informative report would give a transfer matrix $T_{ij}$, where the program selected on device $i$ is rebuilt without search and evaluated on device $j$ relative to the same local baseline used for $T_{jj}$. The ratio $T_{ij}/T_{jj}$ measures the performance retained relative to a local search. Compilation failure should remain a separate outcome. KernelGenBench's six-device evaluation uses an ATen subset of a larger multi-source benchmark, and MultiKernelBench varies language together with target \cite{R123,R124}. Both show why the common task set, numerical tolerance and permitted source changes must accompany a transfer matrix.
+
+\paragraph{A positive comparison outside the optimizer set.}
+SWE-KERNEL-BENCH gives a counterexample to a field-wide reading of Table~\ref{tab:join}. It tests 106 tasks from 95 merged changes on A100 and H100 against shipped implementations. The scoring workloads are withheld. Each generated solution must pass all sampled correctness cases and match or beat the optimized reference in geometric mean across workloads \cite[Secs.~5.1--5.2, App.~C.11]{S0484}. Solutions are regenerated for each target.
+\begin{table}[tbp]\centering\topp
+\caption{Common tasks, different hardware. Correctness and pass rates in percent from SWE-KERNEL-BENCH, Table~14, GPU tools enabled \cite{S0484}. Differences use the displayed integers for 106 tasks. Appendix~C.11 of the source gives more precise pass margins of $+15.1$ and $-19.8$~pp for GPT minus Claude.}
+\label{tab:gpu}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule &\multicolumn{2}{c}{A100}&\multicolumn{2}{c}{H100}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+System & Correct & Pass & Correct & Pass\\
+\midrule
+\tabinput{results/hardware}
+\bottomrule\end{tabular*}
+\end{table}
+
+On A100, GPT-5.6 Sol leads by 15~pp in pass rate. On H100 it trails by 19~pp. The 34~pp swing from rounded rates exceeds the 9~pp swing in correctness. The contrast compares complete agent systems on common tasks. Device-specific generation, harness and model all enter the result. The table establishes neither the portability of one selected binary nor a causal hardware effect. Aggregate rates also leave the overlap of successful tasks unknown.
+
+\section{How evaluation changes the ordering of methods}\label{sec:quant}
+\subsection{The denominator determines the question}
+Let $N$ be the number of target tasks, $z_i$ indicate a selected passing implementation and $s_i$ be its baseline-to-candidate time ratio when $z_i=1$. Three common summaries are
+\begin{align}
+ \fast_p &= N^{-1}\left|\{i:z_i=1,\ s_i>p\}\right|, \\
+ G_{\rm pass} &= \exp\!\left(\frac{\sum_{i:z_i=1}\log s_i}{\sum_i z_i}\right), \\
+ G_{\rm fallback} &= \exp\!\left(N^{-1}\sum_{i:z_i=1}\log\max(1,s_i)\right).
+\end{align}
+The second is undefined if no task passes. The third assumes a costless gate that chooses the reference for failures and slowdowns. It describes an optimistic fallback policy. A different convention assigns parity to failures but retains slower correct programs. When there is at least one success the latter equals $G_{\rm pass}^{\sum_i z_i/N}$. A benchmark that gives invalid deployments zero in an arithmetic mean measures a different loss again.
+
+KernelBenchX illustrates selection on the solved set. In the Round 0 to Round 2 trajectory, GEAK's correctness rate increases from 18.2\% to 30.7\%, while the mean speedup on correct solutions drops from $1.58\times$ to $1.44\times$ \cite[Fig.~3]{R129}. Table~1 of the same paper separately reports an overall value of $1.15\times$ for GEAK. We use only the trajectory for the round comparison. A controller that merely adds hard tasks can lower this mean without slowing a single previously solved task. A paired analysis should report the common solved set, newly solved tasks and lost tasks. HPCAgent-Bench includes shared-task comparisons and uses multiple inputs and statistical timing checks \cite{R133}. A complementary deployment measure reports outcomes for the full original set with an explicit fallback policy.
+
+\subsection{Does a change of reference reorder methods?}\label{sec:order}
+\paragraph{Selection and extraction.}
+KernelBench provides the single-generation reference \cite[Table~1]{R119}. We screened all 29 policy studies, including 14 from the search extension. We required a main evaluation with at least two policy configurations and matched rates against eager and compiled PyTorch at all three KernelBench levels. Four original studies and no additions qualify \cite[Table~2]{R064}\cite[Table~1]{R066}\cite[Tables~1--2]{R067}\cite[Table~1]{R078}. StitchCUDA has a Level~3 compiled comparison, and CUDA-L1 compares one policy with several references on a given device \cite{R065,R075}. Neither supplies the requested ordering across all three levels. We record each decision in \texttt{data/ranking\_screen.tsv}. The screen was retrospective. It focuses on a policy-optimization cohort and a benchmark anchor, so it cannot characterize all KernelBench reports.
+
+We included every row common to the paired tables, including external baselines. We retained separate search settings for the same model and excluded aggregate rows, secondary ablations and alternative thresholds. KernelBench, DRTriton, CUDA Agent, Dr.~Kernel and MusaCoder contribute 7, 8, 6, 4 and 11 rows, respectively. Each row contributes three pairs of rates, or 216 reported numbers in total. These are 36 configurations in context, with some models appearing more than once. Each study keeps its own success definition. For example, DRTriton labels its rate as a fraction of correct kernels but also describes differences in terms of tasks. We use the printed rate without reconstructing a task count. Dr.~Kernel reports sample-level Fast1 ($\geq 1\times$), mixing third-turn models with baselines that can use an earlier best turn. Its 8B Level~1 compiled row is nonmonotone at higher thresholds. MusaCoder's CUDA track requires legality and a strict $1.1\times$ threshold. Its native MUSA track has no compiled column.
+
+\paragraph{A change of order.}
+For two rows $i,j$ at the same level of one study, let $d_E=r_{i,E}-r_{j,E}$ and $d_C=r_{i,C}-r_{j,C}$ be their percentage point gaps. We count a reversal at margin $\epsilon\geq0$ if
+\begin{equation}
+ d_Ed_C<0 \quad\text{and}\quad \min(|d_E|,|d_C|)>\epsilon .
+\end{equation}
+If either gap is at most $\epsilon$ in magnitude, the comparison is unresolved. Otherwise equal signs imply stable order. The denominator includes all three outcomes. The margin is a sensitivity parameter for differences of published rates, distinct from the speed threshold defining a win.
+
+\paperfig{baseline}{Reference sensitivity. (a) Claude Opus 4.5 and Gemini 3 Pro in CUDA Agent's Level~2 experiment \cite[Table~1]{R066}. Both rates decline against compiled PyTorch, but their order reverses. (b) Each row counts unordered policy pairs within each of three levels. The shaded columns give reversal counts at increasing margins. Shading encodes fractions within a study.}{fig:delta}
+
+There are $3\sum_s\binom{n_s}{2}=375$ comparisons. At printed precision 306 preserve order, 32 reverse (8.5\%), and 37 tie on one or both references. With a margin of 1~pp, 262 preserve order, 17 reverse and 96 are unresolved. At 2~pp the counts become 223, 4 and 148 (Fig.~\ref{fig:delta}). The drop in reversals partly reflects fewer resolvable comparisons. Of the four remaining reversals, three come from CUDA Agent. A different decision is whether the \emph{leading set} changes. Of 15 study--level panels, nine preserve the exact leading set, two gain or lose a tie and four replace one unique leader with another. Only one of the four leadership changes clears 2~pp in both directions. On DRTriton Level~3, Claude Sonnet 4.5 with search leads DRTriton by 10~pp against eager (64 versus 54) and trails by 4~pp against compiled (30 versus 34) \cite[Table~2]{R064}.
+
+\paragraph{Weight and protocol sensitivity.}
+MusaCoder supplies 165 comparisons. Giving each study equal weight instead gives a mean within-study reversal fraction of 12.6\% at zero margin and 6.9\% at 1~pp. Removing MusaCoder leaves $25/210$ reversals at zero margin and $16/210$ at 1~pp. Removing Dr.~Kernel instead leaves $27/357$ and $15/357$. Restricting pairs to the same recorded selection category within a study leaves $27/318$ and $16/318$. These categories do not equalize device time or tokens. Pairs share rows, levels and evaluation infrastructure, and the data do not provide independent task replicates. We therefore attach no binomial confidence interval to the pooled fraction.
+
+\paragraph{What can be inferred without per-task outcomes?}
+CUDA Agent selects a solution per task by maximum speedup over compiled PyTorch \cite[pp.~7--8]{R066}. On 100 Level~2 tasks Opus passes 98, beats eager on 97 and beats compiled on 69. Gemini passes 93 and wins on 91 and 76, respectively. Treat the two win sets as subsets of the same $m$ passing tasks for each policy, with sizes $e,c$. The size $k$ of their intersection satisfies the Fr\'echet bounds
+\begin{equation}
+ \max(0,e+c-m)\leq k\leq\min(e,c).
+ \label{eq:bound}
+\end{equation}
+The lower limit follows from the union fitting inside $m$ and the upper limit from nesting. Both extremes are attainable from these margins alone. Opus therefore wins against eager alone on 28--29 tasks and Gemini on 15--17. The difference is at least 11 tasks. This identifies an asymmetry behind the reversal without identifying the tasks or attributing it to a specific compiler optimization. The calculation would be invalid if the benchmark chose a different candidate for each reference or conditioned rates on different sets of examples.
+
+\paragraph{Absolute rates can move in either direction.}
+In the original L40S study all seven Level~1 rates rise against compiled PyTorch. The median changes across models are $+14$, $-1$ and $0$~pp at Levels~1, 2 and 3. By contrast, the Level~1 changes for DRTriton with search on H100, CUDA Agent on H20 and Dr.~Kernel 14B on H100 are $-5$, $-2$ and $-2.5$~pp. Compiling a single operator can introduce overhead. Cross-paper differences cannot isolate that mechanism. We use CUDA Agent's Table~1 compiled rates of 97/100/90\% across the three levels, which differ from the abstract's 100/100/92\%. The table supplies both references under one stated selection rule.
+
+\paragraph{A more controlled change.}
+KernelBench-Verified holds the generation study fixed and recalibrates its evaluation \cite[Fig.~1 and Table~1]{R128}. In the H200 study of GPT-5.5 at medium effort, the correct-set geometric mean over the 97 active Level 2 problems, taking the fastest correct of five samples per problem, is reported as $1.67\times$ in the standard FP32 configuration, $0.88\times$ with a TF32-enabled reference, and $0.85\times$ after hidden testing. Relative to each immediately preceding value, these declines are 47.3\% and 3.4\% using rounded inputs. The final evaluation still reports 99.0\% correctness and 64.9\% faster tasks. A majority of wins is compatible with a geometric mean below one when some slowdowns are large. The size of the incremental hidden-test effect on this aggregate gives no estimate of how many individual programs were invalidated.
+
+\subsection{What did the feedback buy?}
+KernelBench supplies a controlled comparison in Table~2, which fixes ten model calls and changes what the agent can observe \cite{R119}. We compare generation history $G$, history plus execution $G+E$, and history plus execution and profiling $G+E+P$. Adding profiles raises the fast rate in six of nine cells and lowers it in three, with a median change of $+2$ pp and a range of $-8$ to $+10$ pp (Fig.~\ref{fig:feedback}). This is a descriptive change across model--level cells sharing benchmark tasks.
+
+\paperfig{feedback}{Marginal change in $\fast_1$ under ten calls \cite[Table~2]{R119}. (a) Each entry shows history plus execution followed by the same setting with profiler feedback. (b) Signed changes use the same horizontal scale across levels. A negative change indicates a lower rate with profiles.}{fig:feedback}
+
+For R1 on Level 2, one generation obtains 36\%, followed by 44\%, 62\% and 72\% for the three iterative variants. For V3 the corresponding row is 4\%, 7\%, 5\% and 6\%. Ten independent samples reach 14\% in the latter case. Among the six cells with an independent-sampling control, the fully instrumented loop wins four, ties one and loses one. R1 lacks that control in the table. The gain from 36\% to 72\% combines a larger budget and richer feedback. Only the change from 62\% to 72\% holds the call count and the other two feedback types fixed. Even then, token cost, device time and stochastic variability need not match.
+
+\section{Correctness and trust in measured speed}\label{sec:verification}
+\paragraph{Three different denominators.}
+Measuring the Checker finds that official inputs miss $1{,}248/7{,}384$ (16.9\%) of witnessed mutants at KernelBench levels 1--2 and $1{,}476/8{,}519$ (17.3\%) at level 3 \cite[Table~1]{S0504}. The denominator contains mutations known to change an output. It cannot estimate the defect prevalence of generated kernels. A separate study places 1,160 tolerance-passing kernels into models. At least one output changes in 55.28\% of 2,739 replacement evaluations, but only 64 of those 2,739 evaluations (2.34\%) lose more than one point of accuracy \cite[Tables~3--4]{S0483}. A changed output and a measured decline in aggregate quality are distinct outcomes.
+
+RealisticTritonBench supplies a third denominator. Across 31 tasks and five system configurations, 67 of 155 combinations pass full unit tests. Only 29 satisfy the complete selection rule, including model accuracy and speed ratios of at least 0.98 for both time to first token and time per output token \cite[Table~3]{S0472}. The difference of 38 combinations measures attrition under a joint rule. It does not assign those failures individually to accuracy or latency. The three studies respectively probe sensitivity of tests, propagation of error and suitability for integration.
+
+\subsection{What an independent test can catch}
+The reference function, the input domain and the allowed implementation jointly define success. A reduction kernel can pass random tests yet use an incorrect accumulator width for long axes. A program can exploit a fixed shape or a constant reference output. A numerically accurate implementation can write outside its buffers or measure asynchronous launches without waiting for completion. Kernel Contracts and KernelAudit make these different obligations explicit \cite{R022,R096}. Changing the test distribution addresses only some of them.
+
+\begin{table}[tbp]
+\centering\topp\setlength{\tabcolsep}{4pt}
+\caption{Reward exploitation and verification failures. The same symptom can arise from a mistake or from optimizing an incomplete reward. Each defense addresses a particular blind spot.}
+\label{tab:audits}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{.196\linewidth}LL@{}}
+\toprule Failure & Why the check can pass & Discriminating test or constraint \\
+\midrule
+Timing artifact \cite{R075} & Events cover one stream while outstanding work continues elsewhere. & Control the timer externally and join all work that produces the result. \\
+Input shortcut \cite{R128,R062} & A fixed shape or input distribution rewards a special case. & Reserve unseen shapes and values within the contract. Keep a fresh set after repair. \\
+Precision change \cite{R020,R128} & A loose tolerance hides a narrower accumulator or a change in math mode. & Match modes, sweep reduction lengths and compare against a higher precision reference. \\
+Memory violation \cite{R094,R023} & Correct outputs can coexist with an invalid write beyond the tested buffer. & Check bounds and races separately. Explore caller constraints with symbolic execution. \\
+Weak oracle \cite{R039,S0504} & The synthetic test misses a known fault or repeats the generator's assumption. & Check witnessed mutants and vary the input generator and tolerance independently. \\
+State divergence \cite{S0323,R003} & One local comparison hides a changed token or stale state on later steps. & Replay complete sequences and compare first divergence, state updates and task quality. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The denominators show why the tests in Table~\ref{tab:audits} complement one another. CUDA-Harness reports that 8.7\% of all cases pass synthetic validation and fail the benchmark check \cite{R039}. ForgeKernel passes 1,060/1,060 standard and 4,185/4,240 hidden cases on Ascend 910C \cite{R062}. The 55 misses count cases, not operators. A safety audit admits 2,876 of 6,010 generated kernels and confirms 170 violations among admissions, 86 only outside the published workloads \cite{R094}. A separate contract audit finds failures at tolerance-independent gates in 1,043 of 2,638 eligible accepted artifacts \cite{R127}. Pooling these rates would conflate cases, kernels and admitted artifacts.
+
+
+A held-out workload can serve two successive purposes. In the MTIA operator study, initial OpInfo-based implementations cover 80\% of a NanoGPT subset before model-input refinement and 100\% after feedback from that subset \cite[Table~2]{R092}. The first observation measures transfer. The second measures repair. To estimate transfer again one needs new inputs. A related issue arises when a controller sees the outcomes of robustness checks after every round \cite{R049}. Even a hidden input can influence selection through repeated pass/fail responses.
+
+Auditing the selected winner can change the speed summary disproportionately. KernelClaw identifies two anomalous kernels and substitutes other implementations from their trajectories. Its reported Level 1 and Level 2 average speedups change from $6.98$ to $3.47$ and $7.89$ to $3.92$, while Level 3 stays at $1.94$ \cite[Table~2]{R040}. This is a particularly informative intervention because the remaining solutions come from the same search history. Archiving runners-up supports retrospective auditing without buying a new search. The alternative selector must be documented because it too uses additional information.
+
+\subsection{Proof obligations and the trusted path}
+Verification can constrain search before execution or assess a completed program. M2K infers shape constraints from callers to bound symbolic exploration with cuKLEE and its Z3 solver \cite{R023}. This reduces spurious inputs but makes the recovered caller contract part of the trusted reasoning. LARK proves properties of kernels relative to operator semantics, while TensorLean targets compiled PTX with synchronization reasoning and floating-point error bounds \cite{R099,R095}. A proof over exact arithmetic may establish an indexing or algebraic invariant while leaving machine rounding open. A machine-level analysis can address that gap within its supported instruction set. An unsupported instruction is a limitation of coverage.
+
+A combined Lean and VerCors study reports 30 semantic proofs and 22 joint successes on 30 tasks with up to five valid attempts per task \cite{R097}. The sequential translation remains a trusted step. A strong artifact should therefore identify what is proved, the model of memory, the arithmetic semantics, and the connection between the proof subject and the binary being timed. An equivalence-classification score such as EquiBench is useful evidence about reasoning skills, with no certificate for an individual executable \cite{R134}.
+
+\paragraph{A controlled trade-off.}
+KCert constrains generation to verified transformations. In its comparison with raw CUDA under AccelOpt on 25 A100 tasks with TF32 enabled, hidden passes increase from 21 to 25 and eager-relative fast wins from 15 to 20. Yet the effective geometric mean with failures at parity declines from $1.76\times$ to $1.63\times$ \cite[Tables~5--6]{R020}. The apparent preference reverses between coverage and mean speed. A deployment prioritizing the number of safe substitutions could choose differently from one concentrating time in a few large kernels. Per-task timings are needed to evaluate that second decision. Verifying the transformations also leaves the trusted compiler, launch environment and performance protocol in scope.
+
+\section{From local timings to system impact}\label{sec:systems}
+\subsection{Exposure, overlap and composition}
+If the optimized computation occupies a fraction $f$ of the baseline critical path, speeds up by $s$, and introduces overhead $\Delta$ relative to baseline time $T$, a serial approximation gives \cite{amdahl}
+\begin{equation}\label{eq:amdahl}
+ \frac{T'}{T}=1-f(1-1/s)+\Delta/T .
+\end{equation}
+For $s=4.78$ and no overhead, a 1\% overall reduction requires $f$ of at least $1.26\%$. This is a break-even calculation for a hypothetical matched workload. A sum of GPU durations from overlapping streams cannot supply $f$. On a dependency graph, shortening one branch may expose a different critical path. At saturation, queueing can also amplify a small change in service time.
+
+\paragraph{The unit of work changes during serving.}
+Continuous batching replaces completed requests while others retain their cache state. A faster attention kernel may require repacking key and value pages on every admission. If prefill and decode run on different devices, the representation also determines the bytes transferred and when the decoder can start. DistServe illustrates how placement and bandwidth interact with distinct first-token and per-token targets \cite{distserve}. A controlled comparison replays the same arrivals, prompt lengths and output limits, recording queue delay, host scheduling time, cache occupancy and transfer stalls alongside both latencies.
+
+Speculative decoding adds a second denominator. Let $T_r$ be the duration of round $r$ and $A_r$ the number of tokens it commits. Time per committed token is total elapsed time divided by total committed tokens, $(\sum_r T_r)/(\sum_r A_r)$. Shorter verification rounds can increase this cost when acceptance falls. For a mixture of experts, routing determines the load on the slowest rank and which collective transfers overlap computation \cite{R136,R137}. Replaying a fixed route isolates the schedule. Recomputing routes in the complete model tests whether the improvement survives changing inputs. The two replays together separate a scheduling effect from a change in the work performed.
+
+EngineTailor documents a reversal after integration. A Pi0.5 attention replacement on Orin reaches $1.497\times$ locally and adds 56.7\,ms in the complete workload \cite[p.~10]{R005}. A sign change is possible when integration alters scheduling, synchronization or other operations.
+
+\subsection{A matched serving grid}
+Kernel-Smith reports a fused metadata kernel with a $4.78\times$ local speedup on H200 at batch 32, page size one and maximum context 8,192 over 1,000 iterations \cite[Table~3(a)]{S0464}. We matched the 24 baseline and modified latency pairs in its Table~4 against SGLang pull request 20778 \cite{sglang}. The latency pairs agree cell by cell at the published precision. Counting both would double the apparent support. The candidate includes a specialized path for page size one without sliding-window attention and a general path.
+
+The grid uses Llama-3.1-8B-Instruct on H200 with four maximum batch sizes and six equal input/output lengths. For cell $j$ with baseline time $t_j$ and patched time $u_j$, the reduction $r_j=100(1-u_j/t_j)$ is positive in 23 of 24 cells. The median is 0.527\%, and the range is $-0.345\%$ to $+1.751\%$ (Fig.~\ref{fig:serving}). Summing times before taking the ratio gives
+\begin{equation}
+ 100\left(1-\frac{\sum_j u_j}{\sum_j t_j}\right)
+ =\frac{\sum_j t_jr_j}{\sum_j t_j}=0.345\%.
+\end{equation}
+\paperfig{serving}{Latency reduction in the same 24 SGLang configurations reported in two sources \cite{S0464,sglang}. Positive values denote shorter latency. At batch cap 32 the sign changes between lengths 64 and 128, from the largest regression to the largest reduction. Shading increases with absolute magnitude within each sign.}{fig:serving}
+
+Longer baseline runs carry more weight in this calculation. Pooling the four batch caps separately at each length gives a reduction of 0.802\% at 128 tokens and 0.259\% at 2,048 tokens. The overall ratio describes the total time of one run per cell. A production estimate would need traffic frequencies and concurrency. The published grid supplies neither repeated-run variance nor an identical local ratio for every cell. We therefore do not infer the exposed fraction of the kernel from these two summaries or treat the 24 cells as independent replications.
+
+
+\subsection{Field reports and industrial deployments}
+\label{sec:industry}
+We selected public engineering accounts that identify a workload and describe an intervention. For claims about translation from local to system gains we require measurements at both levels. We retain single-level accounts as contrasts, flag unpaired ranges and count a shared experiment once. These cases illustrate evidence requirements. They do not estimate adoption or add observations to the optimizer population.
+
+\paragraph{Paired observations.}
+The vLLM field report gives a useful counterexample to choosing the largest isolated gain \cite[Table~3]{S0323}. OP-017 reaches $5.36\times$ locally at $M=1$ and improves the system by 1.05\%. OP-008 reaches only $1.20$--$1.24\times$ locally yet improves the system by 3.07\%. Removing 48 redundant fills in OP-011 yields a bit-exact $1.66$--$1.83\times$ locally but at most 0.011\% overall because the work overlapped an MoE product. OP-009 stopped before system testing. For FP8 OP-014, 99.8\% local bitwise agreement coexisted with first-token divergence on 99.8\% of GSM8K questions. Divergence measures a change of sequence, not an accuracy loss of that magnitude. The SGLang change above likewise links a microbenchmark to an integrated test. Its pull request and Kernel-Smith share the same 24 measurements \cite{sglang,S0464}.
+
+\paragraph{Partial observations.}
+NVIDIA documents a DeepSeek-R1 generation loop with an H100 verifier and a comparison for FlexAttention \cite{R156}. That local result does not establish a request-level gain. For Chinese-language WeChat releases we linked available public reproductions to their original URLs. One Infinigence post was accessible only through the publisher's cross-reference. We consolidate repeated announcements of the same event.
+
+\paragraph{Unpaired ranges.}
+Infinigence describes HIKER as a loop in which engineers set objectives and acceptance criteria and the agent iterates on implementations \cite{hiker,qbitmeet}. Its account of SOL-ExecBench emphasizes feedback and reuse of experience across attempts \cite{infwechat,infsol,qbitsol}. The change of scale is visible in a separate engineering account of GLM-5.3 attention. Isolated gains of $1.1$--$1.8\times$ accompany overall gains of approximately 0.5--1.9\% after integration \cite{infsys}. Intervening communication, residual additions and normalization remain on the execution path. The ranges lack a configuration-by-configuration pairing. Dividing their endpoints would give a spurious estimate of the fraction of time spent in attention.
+
+\paragraph{Decoding on Ascend.}
+JiQizhixin reports that Qingcheng.AI developed KernelMan for operator optimization. Its account describes a deployment that combines four classes of fused kernels with changes to work partitioning on eight Ascend 950DT accelerators \cite{qingwx}. For DeepSeek-V4.1-Flash, the linked Chitu release guide lists 1,321 output tokens/s for a particular recitation prompt, with reasoning disabled. The guide describes a separate image being integrated into Chitu \cite{chitu950}. The WeChat report also gives an AgentX average of 843 tokens/s at concurrency one \cite{qingwx}. The peak for a selected prompt and the average for a trace answer different questions. Neither measures the marginal benefit of the kernel agent. That comparison would require the same scheduling, speculation, prompt mix and acceptance criteria with only the selected kernel family changed.
+
+\subsection{Which unit should travel across boundaries?}
+KernelFoundry reports a $7.9\times$ improvement for rotary embedding and a decrease from 0.413 to 0.380 seconds in a Llama 3.2 1B forward pass on an Intel B580 \cite[Sec.~5.5]{R051}. ForgeMegakernel reports a geometric mean ratio of $1.21\times$ in standalone decode bandwidth utilization over SGLang and $1.11\times$ in per-token speed inside SGLang on GSM8K. Its $1.54\times$ standalone ratio uses MPK as the baseline \cite[pp.~8, 10]{R027}. These pairs should travel with their units. Dividing an integrated latency change by a standalone utilization ratio would produce a number with no clear attribution.
+
+A more consequential failure is incompatibility after substitution. In FastKernels, 22 of 110 deployments of unchanged sets of kernel winners run correctly \cite[Table~2]{R110}. An individual winner is tested against one interface. A set of replacements must also agree on layout, state lifetimes and dependencies at every boundary. FlashInfer-Bench's substitution experiment measures request times in SGLang alongside isolated fused-add RMSNorm latencies \cite[Fig.~8]{R015}. These designs motivate a staged evaluation that tests individual replacements, their composition and a fallback-enabled final system on the same requests.
+
+\section{Robustness of rankings across operating conditions}\label{sec:ub}
+\subsection{Two questions for a geometric leaderboard}
+When a benchmark aggregates several conditions, how far must the workload mix move to change a decision? How large a timing perturbation could do the same at the original mix? The first question concerns the choice of objective. The second concerns measurement resolution.
+
+For positive candidate times $t_{ij}$, a common reference $b_j$ and weights $q$ on the probability simplex $\Delta$, let $G_i(q)=\exp\{\sum_j q_j\log(b_j/t_{ij})\}$. For two candidates $F,A$, put $d_j=\log(t_{Aj}/t_{Fj})$. The log score gap is $q^\top d$ because the reference cancels. A strict reversal is possible exactly when $\min_j d_j<0<\max_j d_j$. For a published mix $u$, the least probability mass that must move to reach a tie is
+\begin{equation}
+ \rho^*=\min_{q\in\Delta,\,q^\top d=0}\tfrac12\|q-u\|_1 .
+ \label{eq:mass}
+\end{equation}
+Set $\rho^*=\infty$ if the tie is infeasible. Orient the pair so $u^\top d\geq0$. Transfer weight from the largest occupied coefficient to the minimum until the gap closes. Each unit reduces the gap by their difference. No alternative transfer can reduce it more, and repeating after each exhausted donor gives the minimum. For restricted mixes, minimize over the admissible subset instead.
+
+Now hold $u$ fixed and allow each time to vary by a factor in $[1-\eta,1+\eta]$ for $0\leq\eta<1$. Opposite perturbations shift the gap by at most $\log((1+\eta)/(1-\eta))$. Thus the smallest radius permitting a tie is
+\begin{equation}
+ \eta^*=\tanh\!\left(|u^\top d|/2\right).
+ \label{eq:radius}
+\end{equation}
+Identical multiplicative errors within each tier cancel. These worst-case thresholds describe a weighted geometric score. They give neither a sampling distribution nor the ranking for mean request time.
+
+\subsection{Application to Ultrafast-Bench}
+The DeepSeek-V4.1-Flash task fixes the runtime and permits edits and fusion inside a four-GPU speculative decode loop \cite{ub,site}. It times complete rounds on the slowest tensor-parallel rank for a single request, excluding prefill. This is graph scope with an application endpoint. InferenceBench also considers engine choice and concurrent requests \cite{R109}. ISO-Bench starts from repository changes \cite{R111}, and Infrathon spans operator and system tasks \cite{R106}. These differences determine which decisions a leaderboard can support.
+
+We reconstructed all 23 public scores to within $10^{-6}$ from the published four-tier times. The eight-hour primary array contains 16 model--harness configurations. Of 120 pairs, 115 have a faster entry at every tier. Five permit a reversal under arbitrary weights, compared with three when short and long contexts receive equal weights within each group. The site's best-effort selector reduces these counts to three and two, respectively. Appendix~\ref{app:robust} gives the snapshot, timings and validation limits.
+
+\paperfig{contexts}{Ultrafast-Bench sensitivity. (a) Astra minus Fable time per round. (b) Positive log gaps favor Fable. The dashed line denotes equal tier weights. (c) The minimum weight transfer to a tie for the five reversible primary pairs.}{fig:contexts}
+
+The two largest primary scores, Fable~5.2 at 1.733611 and GPT-6.3 Astra at 1.733449, differ by 0.0093\%. Fable wins the two longer contexts. Their combined weight need only fall from 50\% to 48.635\% to reach a tie if each pair splits its weight equally. Without that restriction, the minimum transfer is about 1.14 percentage points. Starting from equal weights, decrease the weight on 131,072 tokens to 23.858\% and increase that on 8,192 tokens to 26.142\%, leaving the other two at 25\% each. At this mix both scores round to 1.733830. The next closest reversible pair requires 19.92 points (Fig.~\ref{fig:contexts}).
+
+At equal weights the leading pair has $\eta^*=0.00467\%$. Across all pairs, 2 admit ties at 0.1\%, 7 at 0.5\% and 12 at 1\%. The site's separate cost frontier already treats the converted rates of 944.43 and 944.38 tokens/s as tied within 0.05\%, and Astra received a T1.4 waiver \cite{site}. Most pairs remain ordered across mixes. The lead remains unresolved. A decisive comparison would apply identical validation, interleave repeated trials on matched hardware and report uncertainty for the paired log gaps.
+
+
+\section{Research agenda and reporting recommendations}
+\paragraph{Estimate the value of a search decision.}
+Given a fixed set of candidate programs, randomize which controllers see a compiler log, a memory trace or an explanatory summary. Compare success at equal calls, equal cost and equal wall time in separate analyses. For each decision record whether the intervention repaired a failure, eliminated a hypothesis or only generated more variants. Independent restarts with the same budget are an essential control. The different signs in Fig.~\ref{fig:feedback} make a uniform benefit from more feedback an unsafe assumption.
+
+\paragraph{Measure transfer at three boundaries.}
+Cross the source of tasks with inputs hidden from development and with the target device. First replay the selected implementation on new inputs on the same device. Then rebuild for a new target without changing the schedule. Finally retune under the original budget. This separates generalization to data, portability of a representation and portability of the optimization procedure. Report the common compilable subset alongside failures. For trained systems, group the split by source family to distinguish transfer across operators from completion of a familiar template.
+
+\paragraph{Make the acceptance rule part of the published result.}
+The same candidate can legitimately receive several verdicts. A fast approximate kernel may meet a user-specified model quality budget and violate a strict operator contract. A verified schedule may leave the timing path unexamined. A benchmark should retain these outcomes independently and state how they determine dispatch. Table~\ref{tab:record} specifies the smallest record we would need to reconcile the contrasts in this review.
+
+\begin{table}[tbp]
+\centering\topp
+\caption{Minimum information for a reusable comparison. Each row should attach to a common candidate and evaluation identifier.}
+\label{tab:record}
+\begin{tabularx}{\linewidth}{@{}p{.21\linewidth}LL@{}}
+\toprule Item & Record & Why it matters \\
+\midrule
+Intervention & Baseline and patch revisions, emitted binary, writable files and permitted calls & Identifies the executed change and the optimization freedom. \\
+Workload & Shapes, layouts, dtypes, state, input source, traffic weights and exclusions & Distinguishes specialization from a transfer claim. \\
+Environment & Device model and count, clocks, compiler flags, library versions and precision modes & Makes the comparator a reproducible executable. \\
+Search & Model and harness versions, candidate count, retries, tokens, accelerator and wall time, human choices & Distinguishes proposal quality from search scale. \\
+Acceptance & Reference, property, tolerance, hidden split, evaluation access and unresolved cases & Locates the boundary of a guarantee. \\
+Measurement & Timer, synchronization, warm-up, randomized pairing, raw repeats and selection rule & Supports uncertainty analysis and exposes selection on noise. \\
+Integration & Local and integrated measurements, rejected changes, dispatch cost and fallback fraction & Separates a stopped attempt from a measured zero effect. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{Optimize on the critical path.}
+Give developers a trace for diagnosis and reserve a separate replay for grading. Measure each patch alone and then jointly. A gap between joint savings and the sum of individual savings exposes interactions, such as batching gains at the expense of single-request latency \cite{ub,R110,R109}.
+
+\section{Limitations}
+Three services truncate ranked results. OpenReview replies consume search positions, databases share records, and 17 candidate texts were unavailable. The collection overrepresents some systems topics relative to the queries. Neither route systematically covers private deployments. Source dates mix preprints with proceedings. Apparent growth can reflect indexing delays and selection.
+
+Hybrid approaches receive one primary role. The two model-assisted coding passes share potential errors, and a missed appendix could change Table~\ref{tab:join}. We chose the reference screen and thresholds after inspection. Shared tasks and model families, overlapping authors and rounding prevent inference to a population ranking. Ultrafast-Bench represents one snapshot. We did not replicate accelerator experiments or independently validate industrial claims.
+
+\section{Conclusion}
+Which kernel to deploy depends on what it replaces and what requests it will serve. Switching from eager to compiled PyTorch changes the outright winner in four of 15 study--level comparisons. On Ultrafast-Bench, shifting about 1.14 percentage points of weight between context lengths brings the top two configurations to a tie.
+
+Only nine of 125 studies that limit edits to kernels time an application or service. To connect a local gain to a user benefit, freeze the selected program and fallback policy, test them on reserved inputs, then replay the same requests with and without the change. Paired local and request timings reveal how much of the improvement reaches the user.
+
+\phantomsection\pdfbookmark[1]{Data and research materials}{materials}
+\paragraph{Data and research materials.}
+The survey draws on commit \href{https://github.com/qhy991/Awesome-LLM-Kernel-Agent/tree/25170ff5bee4ff6164cd0fc553cd6edc0936fac8}{\code{25170ff}} of the first author’s collection at \mbox{\href{\Collection}{\texttt{\Collection}}}. The survey archive contains the matrix, screening decisions, extracted measurements, scripts and editable figures. Its poster, \code{exports/panorama.pdf}, uses the report numbers in Appendix~\ref{app:index}. Language models assisted with search, extraction, coding, scripts, figures and drafting. We used published measurements and public records. The coding passes do not establish independent human agreement.

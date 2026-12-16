@@ -1,0 +1,257 @@
+number,id,date,short,Role,Edit,Learning,Timer,B,D,H,title,link,date_basis,lane
+001,S0457,2023-06-27,Codex for HPC,Analysis,,,,,,,Evaluation of OpenAI Codex for HPC Parallel Programming Models Kernel Generation,https://arxiv.org/abs/2306.15121v1,arXiv submission,analysis
+002,R135,2023-09-12,Llama 2 vs GPT-3,Bench,,,,,,,Comparing Llama-2 and GPT-3 LLMs for HPC kernels generation,https://arxiv.org/abs/2309.07103v1,arXiv submission,bench
+003,S0610,2024-01-23,ParEval,Bench,,,,,,,Can Large Language Models Write Parallel Code?,https://arxiv.org/abs/2401.12554v3,arXiv submission,bench
+004,R148,2024-10-27,ThunderKittens,Support,,,,,,,"ThunderKittens: Simple, Fast, and Adorable AI Kernels",https://arxiv.org/abs/2410.20399v1,arXiv submission,support
+005,R061,2025-02-04,ML libraries,Opt,Kernel,Fixed,None,NA,NA,NR,Adaptive Self-improvement LLM Agentic System for ML Library Development,https://arxiv.org/abs/2502.02534v2,arXiv submission,fixed
+006,R119,2025-02-14,KernelBench,Bench,,,,,,,KernelBench: Can LLMs Write Efficient GPU Kernels?,https://arxiv.org/abs/2502.10517v1,arXiv submission,bench
+007,R134,2025-02-18,EquiBench,Bench,,,,,,,EquiBench: Benchmarking Large Language Models' Reasoning about Program Semantics via Equivalence Checking,https://arxiv.org/abs/2502.12466v3,arXiv submission,bench
+008,R118,2025-02-20,TritonBench,Bench,,,,,,,TritonBench: Benchmarking Large Language Model Capabilities for Generating Triton Operators,https://arxiv.org/abs/2502.14752v1,arXiv submission,bench
+009,R147,2025-02-24,Memory-bound tiles,Analysis,,,,,,,Can Tensor Cores Benefit Memory-Bound Kernels? (No!),https://arxiv.org/abs/2502.16851v2,arXiv submission,analysis
+010,R146,2025-04-24,TileLang,Support,,,,,,,TileLang: A Composable Tiled Programming Model for AI Systems,https://arxiv.org/abs/2504.17577v2,arXiv submission,support
+011,R048,2025-06-10,CUDA-LLM,Opt,Kernel,Fixed,Local,NR,Y,NR,CUDA-LLM: LLMs Can Write Efficient CUDA Kernels,https://arxiv.org/abs/2506.09092v1,arXiv submission,fixed
+012,R105,2025-06-16,AlphaEvolve,Opt,Kernel,Fixed,Local,Y,NR,NR,AlphaEvolve: A coding agent for scientific and algorithmic discovery,https://arxiv.org/abs/2506.13131v1,arXiv submission,fixed
+013,R019,2025-06-25,Omniwise,Analysis,,,,,,,Omniwise: Predicting GPU Kernels Performance with LLMs,https://arxiv.org/abs/2506.20886v1,arXiv submission,analysis
+014,R059,2025-06-25,GPU Kernel Scientist,Opt,Kernel,Fixed,Local,Y,NR,NR,GPU Kernel Scientist: An LLM-Driven Framework for Iterative Kernel Optimization,https://arxiv.org/abs/2506.20807v2,arXiv submission,fixed
+015,R074,2025-07-08,AutoTriton,Opt,Kernel,Policy,Local,Y,NR,NR,AutoTriton: Automatic Triton Programming with Reinforcement Learning in LLMs,https://arxiv.org/abs/2507.05687v1,arXiv submission,learned
+016,R076,2025-07-16,Kevin,Opt,Kernel,Policy,Local,NR,NR,NR,Kevin: Multi-Turn RL for Generating CUDA Kernels,https://arxiv.org/abs/2507.11948v1,arXiv submission,learned
+017,R075,2025-07-18,CUDA-L1,Opt,Kernel,Policy,Local,Y,Y,NR,CUDA-L1: Improving CUDA Optimization via Contrastive Reinforcement Learning,https://arxiv.org/abs/2507.14111v13,arXiv submission,learned
+018,R125,2025-07-18,NPUEval,Bench,,,,,,,NPUEval: Optimizing NPU Kernels with LLMs and Open Source Compilers,https://arxiv.org/abs/2507.14403v1,arXiv submission,bench
+019,R124,2025-07-20,MultiKernelBench,Bench,,,,,,,MultiKernelBench: A Multi-Platform Benchmark for Kernel Generation,https://arxiv.org/abs/2507.17773v2,arXiv submission,bench
+020,R104,2025-07-25,GEPA,Context,,,,,,,GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning,https://arxiv.org/abs/2507.19457v2,arXiv submission,context
+021,R058,2025-07-31,Geak,Opt,Kernel,Fixed,Local,Y,Y,NR,Geak: Introducing Triton Kernel AI Agent & Evaluation Benchmarks,https://arxiv.org/abs/2507.23194v1,arXiv submission,fixed
+022,R103,2025-08-18,TuneAgent,Context,,,,,,,TuneAgent: Agentic Operating System Kernel Tuning with Reinforcement Learning,https://arxiv.org/abs/2508.12551v2,arXiv submission,context
+023,R018,2025-08-27,SwizzlePerf,Opt,Knob,Fixed,Local,NR,NR,NR,SwizzlePerf: Hardware-Aware LLMs for GPU Kernel Performance Optimization,https://arxiv.org/abs/2508.20258v1,arXiv submission,knob
+024,R047,2025-09-09,Astra,Opt,Kernel,Fixed,Local,Y,NR,Y,Astra: A Multi-Agent System for GPU Kernel Performance Optimization,https://arxiv.org/abs/2509.07506v2,arXiv submission,fixed
+025,R024,2025-09-16,AI CUDA Engineer,Opt,Kernel,Fixed,Local,Y,Y,NR,"Towards Robust Agentic CUDA Kernel Benchmarking, Verification, and Optimization",https://arxiv.org/abs/2509.14279v1,arXiv submission,fixed
+026,S0137,2025-09-30,Gaussian splatting,Opt,Kernel,Fixed,Local,Y,Y,NR,LLM-Powered Code Analysis and Optimization for Gaussian Splatting Kernels,https://arxiv.org/abs/2509.25626v2,arXiv submission,fixed
+027,R057,2025-10-04,EvoEngineer,Opt,Kernel,Fixed,Local,NR,NR,NR,EvoEngineer: Mastering Automated CUDA Kernel Code Evolution with Large Language Models,https://arxiv.org/abs/2510.03760v2,arXiv submission,fixed
+028,R082,2025-10-08,ConCuR,Opt,Kernel,Fitted,Local,NR,NR,NR,ConCuR: Conciseness Makes State-of-the-Art Kernel Generation,https://arxiv.org/abs/2510.07356v1,arXiv submission,learned
+029,R072,2025-10-18,TritonRL,Opt,Kernel,Policy,Local,NR,NR,NR,TritonRL: Training LLMs to Think and Code Triton Without Cheating,https://arxiv.org/abs/2510.17891v2,arXiv submission,learned
+030,R046,2025-10-19,STARK,Opt,Kernel,Fixed,Local,Y,NR,NR,STARK: Strategic Team of Agents for Refining Kernels,https://arxiv.org/abs/2510.16996v1,arXiv submission,fixed
+031,S0140,2025-10-19,CUDA tutoring,Opt,Kernel,Fixed,Local,Y,NR,NR,Tutoring LLM into a Better CUDA Optimizer,https://arxiv.org/abs/2510.16933v1,arXiv submission,fixed
+032,S0460,2025-10-20,Performance tools,Opt,Kernel,Policy,App.,NR,NR,NR,Integrating Performance Tools in Model Reasoning for GPU Kernel Optimization,https://arxiv.org/abs/2510.17158v1,arXiv submission,learned
+033,R081,2025-10-22,From Large to Small,Opt,Kernel,Fixed,Local,NR,NR,NR,From Large to Small: Transferring CUDA Optimization Expertise via Reasoning Graph,https://arxiv.org/abs/2510.19873v1,arXiv submission,fixed
+034,R056,2025-10-23,CudaForge,Opt,Kernel,Fixed,Local,NR,Y,NR,CudaForge: An Agent Framework with Hardware Feedback for CUDA Kernel Optimization,https://arxiv.org/abs/2511.01884v2,arXiv submission,fixed
+035,S0489,2025-10-30,The FM Agent,Opt,Kernel,Fixed,Local,Y,NR,NR,The FM Agent,https://arxiv.org/abs/2510.26144v2,arXiv submission,fixed
+036,S0149,2025-11-09,PRAGMA,Opt,Kernel,Fixed,Local,NR,NR,NR,PRAGMA: A Profiling-Reasoned Multi-Agent Framework for Automatic Kernel Optimization,https://arxiv.org/abs/2511.06345v2,arXiv submission,fixed
+037,R144,2025-11-11,HipKittens,Support,,,,,,,HipKittens: Fast and Furious AMD Kernels,https://arxiv.org/abs/2511.08083v1,arXiv submission,support
+038,R145,2025-11-14,Block attention,Support,,,,,,,Optimizing Mixture of Block Attention,https://arxiv.org/abs/2511.11571v2,arXiv submission,support
+039,S0150,2025-11-15,ProofWright,Verify,,,,,,,ProofWright: Towards Agentic Formal Verification of CUDA,https://arxiv.org/abs/2511.12294v2,arXiv submission,verify
+040,R044,2025-11-17,KForge (2025),Opt,Kernel,Fixed,Local,Y,Y,NR,KForge: Program Synthesis for Diverse AI Hardware Accelerators,https://arxiv.org/abs/2511.13274v1,arXiv submission,fixed
+041,R093,2025-11-19,AccelOpt,Opt,Kernel,Fixed,Local,Y,Y,NR,AccelOpt: A Self-Improving LLM Agentic System for AI Accelerator Kernel Optimization,https://arxiv.org/abs/2511.15915v2,arXiv submission,fixed
+042,S0490,2025-11-21,PIKE,Opt,Kernel,Fixed,Local,Y,NR,NR,Optimizing PyTorch Inference with LLM-Based Multi-Agent Systems,https://arxiv.org/abs/2511.16964v2,arXiv submission,fixed
+043,R055,2025-11-24,KernelBand,Opt,Kernel,Fixed,Local,Y,Y,NR,KernelBand: Steering LLM-based Kernel Optimization via Hardware-Aware Multi-Armed Bandits,https://arxiv.org/abs/2511.18868v2,arXiv submission,fixed
+044,R071,2025-11-25,QiMeng-Kernel,Opt,Kernel,Policy,Local,NR,Y,NR,QiMeng-Kernel: Macro-Thinking Micro-Coding Paradigm for LLM-Based High-Performance GPU Kernel Generation,https://arxiv.org/abs/2511.20100v1,arXiv submission,learned
+045,S0491,2025-11-27,Design search,Opt,Kernel,Fixed,Local,Y,NR,NR,Automated Design Optimization via Strategic Search with Large Language Models,https://arxiv.org/abs/2511.22651v2,arXiv submission,fixed
+046,R070,2025-12-02,CUDA-L2,Opt,Kernel,Policy,Local,Y,NR,NR,CUDA-L2: Surpassing cuBLAS Performance for Matrix Multiplication through Reinforcement Learning,https://arxiv.org/abs/2512.02551v5,arXiv submission,learned
+047,R017,2025-12-03,tritonBLAS,Support,,,,,,,tritonBLAS: Triton-based Analytical Approach for GEMM Kernel Parameter Selection,https://arxiv.org/abs/2512.04226v1,arXiv submission,support
+048,R092,2025-12-03,MTIA operators,Opt,Kernel,Fixed,None,NA,NA,Y,Agentic Operator Generation for ML ASICs,https://arxiv.org/abs/2512.10977v1,arXiv submission,fixed
+049,R132,2025-12-04,Code complexity,Analysis,,,,,,,Counting Without Running: Evaluating LLMs' Reasoning About Code Complexity,https://arxiv.org/abs/2512.04355v1,arXiv submission,analysis
+050,R069,2025-12-09,TritonForge,Opt,Kernel,Fixed,Local,Y,NR,NR,TritonForge: Profiling-Guided Framework for Automated Triton Kernel Optimization,https://arxiv.org/abs/2512.09196v2,arXiv submission,fixed
+051,R102,2025-12-12,GUI for EDA,Context,,,,,,,Using GUI Agent for Electronic Design Automation,https://arxiv.org/abs/2512.11611v1,arXiv submission,context
+052,R016,2025-12-15,Minimal builds,Opt,Kernel,Fixed,Local,NR,NR,NR,GPU Kernel Optimization Beyond Full Builds: An LLM Framework with Minimal Executable Programs,https://arxiv.org/abs/2512.22147v1,arXiv submission,fixed
+053,R034,2025-12-15,Design in Tiles,Support,,,,,,,Design in Tiles: Automating GEMM Deployment on Tile-Based Many-PE Accelerators,https://arxiv.org/abs/2512.13638v2,arXiv submission,support
+054,R091,2025-12-15,Striking the Balance,Analysis,,,,,,,Striking the Balance: GEMM Performance Optimization Across Generations of Ryzen AI NPUs,https://arxiv.org/abs/2512.13282v1,arXiv submission,analysis
+055,R043,2025-12-18,cuPilot,Opt,Kernel,Fixed,Local,NR,NR,NR,cuPilot: A Strategy-Coordinated Multi-agent Framework for CUDA Kernel Evolution,https://arxiv.org/abs/2512.16465v2,arXiv submission,fixed
+056,S0169,2025-12-29,KernelEvolve,Opt,Graph,Fixed,Local,Y,Y,NR,KernelEvolve: Scaling Agentic Kernel Coding for Heterogeneous AI Accelerators at Meta,https://arxiv.org/abs/2512.23236v4,arXiv submission,graph
+057,S0170,2025-12-29,AKG kernel Agent,Opt,Kernel,Fixed,Local,NR,Y,NR,AKG kernel Agent: A Multi-Agent Framework for Cross-Platform Kernel Synthesis,https://arxiv.org/abs/2512.23424v1,arXiv submission,fixed
+058,R015,2026-01-01,FlashInfer-Bench,Bench,,,,,,,FlashInfer-Bench: Building the Virtuous Cycle for AI-driven LLM Systems,https://arxiv.org/abs/2601.00227v1,arXiv submission,bench
+059,R068,2026-01-09,MaxCode,Opt,Kernel,Fitted,Local,NR,NR,NR,MaxCode: A Max-Reward Reinforcement Learning Framework for Automated Code Optimization,https://arxiv.org/abs/2601.05475v1,arXiv submission,learned
+060,R080,2026-01-12,AscendKernelGen,Opt,Kernel,Policy,Local,Y,NR,NR,AscendKernelGen: A Systematic Study of LLM-Based Kernel Generation for Neural Processing Units,https://arxiv.org/abs/2601.07160v2,arXiv submission,learned
+061,S0710,2026-01-15,PACEvolve,Opt,Engine,Fixed,App.,Y,Y,NR,PACEvolve: Enabling Progress-Aware Consistent Evolution,https://arxiv.org/abs/2601.10657v3,arXiv submission,engine
+062,R042,2026-01-22,Yu et al. survey,Context,,,,,,,Towards Automated Kernel Generation in the Era of LLMs,https://arxiv.org/abs/2601.15727v3,arXiv submission,context
+063,R090,2026-01-30,AscendCraft,Opt,Kernel,Fixed,Local,NR,NR,NR,AscendCraft: Automatic Ascend NPU Kernel Generation via DSL-Guided Transcompilation,https://arxiv.org/abs/2601.22760v1,arXiv submission,fixed
+064,R067,2026-02-05,Dr. Kernel,Opt,Kernel,Policy,Local,Y,NR,NR,Dr. Kernel: Reinforcement Learning Done Right for Triton Kernel Generations,https://arxiv.org/abs/2602.05885v2,arXiv submission,learned
+065,S0492,2026-02-07,Surprisal selection,Opt,Kernel,Policy,Local,Y,NR,NR,Surprisal-Guided Selection: Compute-Optimal Test-Time Strategies for Execution-Grounded Code Generation,https://arxiv.org/abs/2602.07670v1,arXiv submission,learned
+066,R089,2026-02-10,KernelCraft,Bench,,,,,,,KernelCraft: Benchmarking for Agentic Close-to-Metal Kernel Generation on Emerging Hardware,https://arxiv.org/abs/2603.08721v2,arXiv submission,bench
+067,R139,2026-02-10,FP8 matrix cores,Analysis,,,,,,,"Execution-Centric Characterization of FP8 Matrix Cores, Asynchronous Execution, and Structured Sparsity on AMD MI300A",https://arxiv.org/abs/2602.10262v1,arXiv submission,analysis
+068,S0461,2026-02-11,GPT-5 tuning,Opt,Kernel,Policy,Local,Y,NR,NR,Fine-Tuning GPT-5 for GPU Kernel Generation,https://arxiv.org/abs/2602.11000v1,arXiv submission,learned
+069,R041,2026-02-12,OptiML,Opt,Kernel,Fitted,Local,NR,NR,NR,OptiML: An End-to-End Framework for Program Synthesis and CUDA Kernel Optimization,https://arxiv.org/abs/2602.12305v1,arXiv submission,learned
+070,R131,2026-02-12,On-device roofline,Analysis,,,,,,,From Throughput to Deployment Decisions: Roofline-Based Diagnosis for On-Device LLM Inference,https://arxiv.org/abs/2602.11506v5,arXiv submission,analysis
+071,S0186,2026-02-12,DICE,Opt,Kernel,Policy,Local,NR,NR,NR,DICE: Diffusion Large Language Models Excel at Generating CUDA Kernels,https://arxiv.org/abs/2602.11715v2,arXiv submission,learned
+072,R115,2026-02-13,CUDABench,Bench,,,,,,,CUDABench: Benchmarking LLMs for Text-to-CUDA Generation,https://arxiv.org/abs/2603.02236v1,arXiv submission,bench
+073,S0493,2026-02-15,KernelBlaster,Opt,Kernel,Fixed,Local,Y,Y,NR,KernelBlaster: Continual Cross-Task CUDA Optimization via Memory-Augmented In-Context Reinforcement Learning,https://arxiv.org/abs/2602.14293v1,arXiv submission,fixed
+074,R140,2026-02-16,Fast and Fusiest,Support,,,,,,,Fast and Fusiest: An Optimal Fusion-Aware Mapper for Accelerator Design,https://arxiv.org/abs/2602.15166v2,arXiv submission,support
+075,R054,2026-02-22,K-Search,Opt,Kernel,Fixed,Local,Y,Y,NR,K-Search: LLM Kernel Generation via Co-Evolving Intrinsic World Model,https://arxiv.org/abs/2602.19128v2,arXiv submission,fixed
+076,R111,2026-02-23,ISO-Bench,Bench,,,,,,,ISO-Bench: Can Coding Agents Optimize Real-World Inference Workloads?,https://arxiv.org/abs/2602.19594v1,arXiv submission,bench
+077,R053,2026-02-25,ArchAgent,Context,,,,,,,ArchAgent: Agentic AI-driven Computer Architecture Discovery,https://arxiv.org/abs/2602.22425v1,arXiv submission,context
+078,R066,2026-02-27,CUDA Agent,Opt,Kernel,Policy,Local,Y,NR,NR,CUDA Agent: Large-Scale Agentic RL for High-Performance CUDA Kernel Generation,https://arxiv.org/abs/2602.24286v1,arXiv submission,learned
+079,R033,2026-03-02,CUCo,Opt,Graph,Fixed,Local,Y,NR,NR,CUCo: An Agentic Framework for Compute and Communication Co-design,https://arxiv.org/abs/2603.02376v2,arXiv submission,graph
+080,R065,2026-03-03,StitchCUDA,Opt,Graph,Policy,Local,Y,Y,NR,StitchCUDA: An Automated Multi-Agents End-to-End GPU Programing Framework with Rubric-based Agentic Reinforcement Learning,https://arxiv.org/abs/2603.02637v2,arXiv submission,graph
+081,R023,2026-03-06,M2K,Verify,,,,,,,M2K: Making the Model-Kernel Interface Explicit for Reliable CUDA Kernel Verification,https://arxiv.org/abs/2603.24595v2,arXiv submission,verify
+082,S0194,2026-03-07,Multi-scenario CUDA,Opt,Kernel,Fixed,Local,Y,NR,NR,Making LLMs Optimize Multi-Scenario CUDA Kernels Like Experts,https://arxiv.org/abs/2603.07169v1,arXiv submission,fixed
+083,R040,2026-03-10,KernelClaw,Opt,Kernel,Fixed,Local,Y,Y,NR,KernelClaw: A Multi-Agent Framework for GPU Kernel Optimization with Dual-Memory Mechanisms,https://arxiv.org/abs/2603.10085v3,arXiv submission,fixed
+084,S0462,2026-03-11,EvoKernel,Opt,Kernel,Fixed,Local,NR,NR,NR,Towards Cold-Start Drafting and Continual Refining: A Value-Driven Memory Approach with Application to NPU Kernel Synthesis,https://arxiv.org/abs/2603.10846v1,arXiv submission,fixed
+085,R051,2026-03-12,KernelFoundry,Opt,Kernel,Fixed,App.,Y,Y,NR,KernelFoundry: Hardware-aware evolutionary GPU kernel optimization,https://arxiv.org/abs/2603.12440v2,arXiv submission,fixed
+086,S0494,2026-03-16,POLCA,Opt,Kernel,Fixed,Local,NR,NR,NR,POLCA: Stochastic Generative Optimization with LLM,https://arxiv.org/abs/2603.14769v1,arXiv submission,fixed
+087,R079,2026-03-17,InCoder-32B,Opt,Kernel,Fitted,Local,NR,NR,NR,InCoder-32B: Code Foundation Model for Industrial Scenarios,https://arxiv.org/abs/2603.16790v3,arXiv submission,learned
+088,R130,2026-03-19,SOL-ExecBench,Bench,,,,,,,SOL-ExecBench: Speed-of-Light Benchmarking for Real-World GPU Kernels Against Hardware Limits,https://arxiv.org/abs/2603.19173v1,arXiv submission,bench
+089,R052,2026-03-22,AutoKernel,Opt,Kernel,Fixed,Local,Y,Y,NR,AutoKernel: Autonomous GPU Kernel Optimization via Iterative Agent-Driven Search,https://arxiv.org/abs/2603.21331v1,arXiv submission,fixed
+090,R064,2026-03-23,DRTriton,Opt,Graph,Policy,Local,Y,NR,NR,DRTriton: Large-Scale Synthetic Data Driven Reinforcement Learning for Triton Kernel Generation,https://arxiv.org/abs/2603.21465v3,arXiv submission,graph
+091,S0207,2026-03-30,Domain tools,Opt,Kernel,Fixed,Local,NR,NR,NR,Improving Efficiency of GPU Kernel Optimization Agents using a Domain-Specific Language and Speed-of-Light Guidance,https://arxiv.org/abs/2603.29010v1,arXiv submission,fixed
+092,S0464,2026-03-30,Kernel-Smith,Opt,Kernel,Policy,Service,Y,NR,NR,Kernel-Smith: A Unified Recipe for Evolutionary Kernel Optimization,https://arxiv.org/abs/2603.28342v2,arXiv submission,learned
+093,R031,2026-04-01,CuTeGen,Opt,Kernel,Fixed,Local,NR,NR,NR,CuTeGen: An LLM-Based Agentic Framework for Generation and Optimization of High-Performance GPU Kernels using CuTe,https://arxiv.org/abs/2604.01489v2,arXiv submission,fixed
+094,S0495,2026-04-03,InCoder-32B-Thinking,Opt,Kernel,Fitted,Local,NR,NR,NR,InCoder-32B-Thinking: Industrial Code World Model for Thinking,https://arxiv.org/abs/2604.03144v1,arXiv submission,learned
+095,S0217,2026-04-12,Thread mapping,Opt,Kernel,Fixed,Local,Y,NR,Y,Leveraging Mathematical Reasoning of LLMs for Efficient GPU Thread Mapping,https://arxiv.org/abs/2604.10387v2,arXiv submission,fixed
+096,S0465,2026-04-13,Record-Remix-Replay,Opt,Kernel,Fixed,App.,Y,Y,Y,Record-Remix-Replay: Hierarchical GPU Kernel Optimization using Evolutionary Search,https://arxiv.org/abs/2604.11109v1,arXiv submission,fixed
+097,R032,2026-04-16,Ave,Opt,Kernel,Fixed,Local,Y,Y,NR,Ave: Guiding Agentic GPU Optimization Using Data-Flow Invariants,https://arxiv.org/abs/2604.18616v2,arXiv submission,fixed
+098,R088,2026-04-16,Xe-Forge,Opt,Graph,Fixed,Local,Y,NR,NR,Xe-Forge: Multi-Stage LLM-Powered Kernel Optimization for Intel GPU,https://arxiv.org/abs/2605.26118v1,arXiv submission,graph
+099,R050,2026-04-17,AdaExplore,Opt,Kernel,Fixed,Local,Y,Y,NR,AdaExplore: Failure-Driven Adaptation and Diversity-Preserving Search for Efficient Kernel Generation,https://arxiv.org/abs/2604.16625v3,arXiv submission,fixed
+100,R022,2026-04-23,Kernel Contracts,Verify,,,,,,,Kernel Contracts: A Specification Language for ML Kernel Correctness Across Heterogeneous Silicon,https://arxiv.org/abs/2604.22032v1,arXiv submission,verify
+101,R138,2026-04-25,CUDA Tile,Analysis,,,,,,,Evaluating CUDA Tile for AI Workloads on Hopper and Blackwell GPUs,https://arxiv.org/abs/2604.23466v2,arXiv submission,analysis
+102,R030,2026-04-29,FACT,Opt,Graph,Fixed,Local,Y,Y,NR,FACT: Compositional Kernel Synthesis with a Three-Stage Agentic Workflow,https://arxiv.org/abs/2604.26666v2,arXiv submission,graph
+103,R014,2026-05-06,KEET,Analysis,,,,,,,KEET: Explaining Performance of GPU Kernels Using LLM Agents,https://arxiv.org/abs/2605.04467v1,arXiv submission,analysis
+104,R129,2026-05-06,KernelBenchX,Bench,,,,,,,KernelBenchX: A Comprehensive Benchmark for Evaluating LLM-Generated GPU Kernels,https://arxiv.org/abs/2605.04956v2,arXiv submission,bench
+105,S0234,2026-05-06,CuBridge,Opt,Kernel,Fixed,Local,Y,Y,NR,CuBridge: An LLM-Based Framework for Understanding and Reconstructing High-Performance Attention Kernels,https://arxiv.org/abs/2605.05023v1,arXiv submission,fixed
+106,S0239,2026-05-08,CUDABeaver,Bench,,,,,,,CUDABeaver: Benchmarking LLM-Based Automated CUDA Debugging,https://arxiv.org/abs/2605.08455v2,arXiv submission,bench
+107,S0240,2026-05-08,CUDAHercules,Bench,,,,,,,CUDAHercules: Benchmarking Hardware-Aware Expert-level CUDA Optimization for LLMs,https://arxiv.org/abs/2605.08467v1,arXiv submission,bench
+108,S0466,2026-05-08,Kernel Foundry,Opt,Kernel,Fixed,Local,NR,NR,NR,Kernel Foundry: A Diagnosis-driven Evolutionary Kernel Optimizer with Multi-Experts,https://arxiv.org/abs/2605.30359v2,arXiv submission,fixed
+109,S0244,2026-05-10,Metal-Sci,Bench,,,,,,,Metal-Sci: A Scientific Compute Benchmark for Evolutionary LLM Kernel Search on Apple Silicon,https://arxiv.org/abs/2605.09708v2,arXiv submission,bench
+110,S0496,2026-05-11,SkillEvolver,Opt,Kernel,Fixed,Local,NR,NR,NR,SkillEvolver: Skill Learning as a Meta-Skill,https://arxiv.org/abs/2605.10500v1,arXiv submission,fixed
+111,S0247,2026-05-16,AgentKernelArena,Bench,,,,,,,AgentKernelArena: Generalization-Aware Benchmarking of GPU Kernel Optimization Agents,https://arxiv.org/abs/2605.16819v1,arXiv submission,bench
+112,S0248,2026-05-19,KernelBrain,Opt,Kernel,Fixed,Local,NR,NR,NR,"KernelBrain: Coarse-to-Fine, Budget-Aware Search for Agentic GPU Kernel Optimization",https://arxiv.org/abs/2608.02611v1,arXiv submission,fixed
+113,S0497,2026-05-19,JAXBench,Bench,,,,,,,JAXBench: Benchmarking Autonomous TPU Kernel Optimization,https://arxiv.org/abs/2607.20466v1,arXiv submission,bench
+114,R109,2026-05-20,InferenceBench,Bench,,,,,,,InferenceBench: A Benchmark for Open-Ended LLM Inference Optimization by AI Agents,https://arxiv.org/abs/2607.20468v1,arXiv submission,bench
+115,R110,2026-05-22,FastKernels,Bench,,,,,,,FastKernels: Benchmarking GPU Kernel Generation in Production,https://arxiv.org/abs/2605.23215v3,arXiv submission,bench
+116,S0251,2026-05-25,Agentic optimization,Opt,Kernel,Fixed,Local,Y,NR,NR,Agentic Kernel Optimization: Generating State-of-the-Art GPU Kernels Without Hand-Written CUDA,https://arxiv.org/abs/2608.14560v1,arXiv submission,fixed
+117,S0252,2026-05-26,Feedback to plan,Analysis,,,,,,,Towards Feedback-to-Plan Decisions for Self-Evolving LLM Agents in CUDA Kernel Generation,https://arxiv.org/abs/2605.26720v1,arXiv submission,analysis
+118,S0467,2026-05-27,KLineage,Opt,Kernel,Fixed,Local,Y,Y,NR,KLineage: Recovering the Missing When of Kernel Optimization by Deoptimizing Experts,https://arxiv.org/abs/2605.28213v2,arXiv submission,fixed
+119,S0498,2026-05-28,HTAM,Opt,Kernel,Fixed,Local,NR,NR,NR,HTAM: Hierarchical Transition-Attended Memory for Operator Optimization,https://arxiv.org/abs/2605.29734v2,arXiv submission,fixed
+120,S0254,2026-05-29,GPU Forecasters,Opt,Kernel,Policy,Local,NR,NR,NR,GPU Forecasters: Language Models as Selective Surrogates for Kernel Runtime Optimization,https://arxiv.org/abs/2605.31464v1,arXiv submission,learned
+121,S0255,2026-06-01,KForge (2026),Opt,Kernel,Fixed,Service,Y,Y,NR,KForge: LLM-Driven Cross-Platform Kernel Generation for AI Accelerators,https://arxiv.org/abs/2606.02963v1,arXiv submission,fixed
+122,S0256,2026-06-02,Kernel Forge,Opt,Kernel,Fixed,Local,NR,NR,NR,Kernel Forge: An Agent Harness for LLM-based Generation and Optimization of CUDA Kernels,https://arxiv.org/abs/2607.24762v1,arXiv submission,fixed
+123,R078,2026-06-03,MusaCoder,Opt,Kernel,Policy,Local,Y,NR,NR,MusaCoder: Native GPU Kernel Generation with Full-Stack Training on Moore Threads GPU,https://arxiv.org/abs/2606.04847v1,arXiv submission,learned
+124,S0257,2026-06-04,AgentCompile,Opt,Graph,Fixed,Service,Y,NR,NR,AgentCompile: An LLM-Guided Compiler for Direct CUDA Inference,https://arxiv.org/abs/2606.07665v3,arXiv submission,graph
+125,S0258,2026-06-04,C++ porting,Opt,Kernel,Fixed,Local,Y,NR,NR,LLM-Based Porting of Optimized C++ to CUDA Through Deoptimization and Reoptimization,https://arxiv.org/abs/2606.06063v1,arXiv submission,fixed
+126,R029,2026-06-08,AutoMegaKernel,Opt,Graph,Fixed,App.,Y,Y,NR,AutoMegaKernel: A Statically-Checked Agent Harness for Self-Retargeting Megakernel Synthesis,https://arxiv.org/abs/2606.09682v1,arXiv submission,graph
+127,S0499,2026-06-08,Verifier hardening,Verify,,,,,,,Hardening Agent Benchmarks with Adversarial Hacker-Fixer Loops,https://arxiv.org/abs/2606.08960v1,arXiv submission,verify
+128,R063,2026-06-15,daVinci-kernel,Opt,Kernel,Policy,Local,NR,NR,NR,"daVinci-kernel: Co-Evolving Skill Selection, Summarization, and Utilization via RL for GPU Kernel Optimization",https://arxiv.org/abs/2606.16497v3,arXiv submission,learned
+129,S0468,2026-06-15,Region tuning,Opt,Kernel,Fitted,None,NR,NR,NR,From Tokens to Regions: CUDA-Sensitive Instruction Tuning for GPU Kernel Generation,https://arxiv.org/abs/2606.16231v1,arXiv submission,learned
+130,S0269,2026-06-16,SpecGen,Opt,Kernel,Fixed,Local,NR,NR,NR,SpecGen: Accelerating Agentic Kernel Optimization with Speculative Generation,https://arxiv.org/abs/2606.17518v1,arXiv submission,fixed
+131,S0271,2026-06-18,Correctness illusion,Verify,,,,,,,The Correctness Illusion in LLM-Generated GPU Kernels,https://arxiv.org/abs/2606.20128v2,arXiv submission,verify
+132,S0274,2026-06-20,MKEvolve,Opt,Graph,Fixed,Local,Y,NR,NR,MKEvolve: A Modular Multi-Agent Framework for Kernel Code Generation,https://arxiv.org/abs/2607.20501v1,arXiv submission,graph
+133,S0546,2026-06-23,Test generation,Verify,,,,,,,Test-Input Generation for Tensor Programs: What Actually Finds Kernel Bugs,https://arxiv.org/abs/2606.27396v2,arXiv submission,verify
+134,S0667,2026-06-23,PTX metrics,Analysis,,,,,,,Static PTX Metrics Track Structural Kernel Regressions but Miss Semantic Ones,https://arxiv.org/abs/2607.02541v2,arXiv submission,analysis
+135,R013,2026-06-24,SOLAR,Analysis,,,,,,,SOLAR: AI-Powered Speed-of-Light Performance Analysis,https://arxiv.org/abs/2606.26383v2,arXiv submission,analysis
+136,S0279,2026-06-24,Micro-profiling,Opt,Kernel,Fixed,Local,Y,Y,NR,Optimizing CUDA like a Human: Micro-Profiling Tools as Expert Surrogates for LLM-Based GPU Kernel Optimization,https://arxiv.org/abs/2606.26453v2,arXiv submission,fixed
+137,S0281,2026-06-25,EGG,Opt,Kernel,Fixed,Local,Y,Y,NR,EGG: An Expert-Guided Agent Framework for Kernel Generation,https://arxiv.org/abs/2606.26758v1,arXiv submission,fixed
+138,R128,2026-06-26,KernelBench-Verified,Bench,,,,,,,KernelBench-Verified: Do LLM-Generated Kernels Actually Beat PyTorch?,https://arxiv.org/abs/2607.16241v1,arXiv submission,bench
+139,S0469,2026-07-02,Hawk,Opt,Kernel,Fixed,Local,NR,NR,NR,Hawk: Harnessing Hardware-Aware Knowledge for High-Performance NPU Kernel Generation,https://arxiv.org/abs/2607.01590v2,arXiv submission,fixed
+140,S0286,2026-07-05,NKI-Agent,Opt,Kernel,Policy,None,NR,NR,NR,NKI-Agent: Domain-Specific Fine-Tuning and Agentic Tool Use for Neuron Kernel Generation,https://arxiv.org/abs/2607.04395v1,arXiv submission,learned
+141,S0500,2026-07-05,Correct but Slow,Analysis,,,,,,,Correct but Slow: An Empirical Study of the GPU Kernel Evaluation Gap in Modern Domain-Specific Languages,https://arxiv.org/abs/2607.04454v3,arXiv submission,analysis
+142,S0722,2026-07-05,C to Triton,Opt,Kernel,Fixed,Local,NR,NR,NR,Augmenting LLM Code Translation with Compiler Analysis for C to Triton Kernel Generation,https://eprints.whiterose.ac.uk/id/eprint/244127/7/Augmenting%20LLM%20Code%20Translation%20with%20Compiler%20Analysis%20for%20C.pdf,Crossref issued,fixed
+143,S0288,2026-07-08,CANN Bench,Bench,,,,,,,CANN Bench: Benchmarking Agent Generated Kernels against Real NPU and Algorithmic Limits,https://arxiv.org/abs/2607.20518v1,arXiv submission,bench
+144,R098,2026-07-16,Production traces,Opt,Kernel,Fixed,Local,Y,NR,NR,Are LLM-Generated GPU Kernels Production-Ready? A Trace-Driven Benchmark and Optimization Agent,https://arxiv.org/abs/2607.14541v1,arXiv submission,fixed
+145,R101,2026-07-20,Harness engineering,Opt,Kernel,Fixed,Local,Y,NR,NR,Harness Engineering for LLM-Driven GPU Kernel Generation,https://arxiv.org/abs/2607.17979v1,arXiv submission,fixed
+146,R123,2026-07-22,KernelGenBench,Bench,,,,,,,KernelGenBench: Can LLMs and Agents Write Efficient Kernels Across Operator Sources and Hardware Platforms?,https://arxiv.org/abs/2607.27231v3,arXiv submission,bench
+147,S0470,2026-07-23,Multi-turn CUDA RL,Opt,Kernel,Policy,Local,NR,NR,NR,Multi-turn RL with Structural and Performance Aware Rewards for CUDA Kernel Generation,https://arxiv.org/abs/2607.20908v1,arXiv submission,learned
+148,S0297,2026-07-25,Triton diagnosis,Opt,Kernel,Fixed,Local,NR,NR,NR,Compiler-Grounded Hierarchical Diagnosis for LLM-Based Triton Kernel Optimization,https://arxiv.org/abs/2607.23089v1,arXiv submission,fixed
+149,S0501,2026-07-29,AgenticCANN,Opt,Kernel,Fixed,App.,NR,NR,NR,AgenticCANN: Automated Ascend C Operator Generation via Knowledge-Augmented Agentic Evolution,https://arxiv.org/abs/2607.26661v3,arXiv submission,fixed
+150,R087,2026-08-01,Contour,Opt,Knob,Fixed,Local,Y,NR,NR,Contour: Extensible Mapping Surfaces for Agentic Accelerator Kernel Generation,https://arxiv.org/abs/2608.00894v4,arXiv submission,knob
+151,S0307,2026-08-03,Kernel repair,Opt,Kernel,Fixed,None,NR,NR,NR,"Don't Regenerate, Debug: A Domain-Specific Agent for Repairing Near-Miss Accelerator Kernels",https://arxiv.org/abs/2608.02712v2,arXiv submission,fixed
+152,S0471,2026-08-03,LEAP,Opt,Kernel,Policy,None,NR,NR,NR,LEAP: Lean Environment-Feedback via Adaptive Pruning for Code RL in GPU Kernel Generation,https://arxiv.org/abs/2608.01804v2,arXiv submission,learned
+153,S0309,2026-08-05,CommBench,Bench,,,,,,,CommBench: Can LLMs Write Correct and Efficient GPU Communication Code?,https://arxiv.org/abs/2608.04450v1,arXiv submission,bench
+154,S0310,2026-08-05,SparseDitto,Opt,Kernel,Fixed,Local,Y,Y,NR,SparseDitto: An Agentic Sparse Compilation Framework through Architecture-Aware Synthesis on GPUs,https://arxiv.org/abs/2608.05033v3,arXiv submission,fixed
+155,R028,2026-08-12,CAKE,Opt,Kernel,Fixed,Service,Y,Y,Y,CAKE: Compiler-Agent Co-Design for Frontier Kernel Evolution,https://arxiv.org/abs/2608.12629v1,arXiv submission,fixed
+156,S0472,2026-08-12,RealisticTritonBench,Bench,,,,,,,RealisticTritonBench: A Benchmark for Triton-Kernel Generation in Real-World AI Frameworks,https://arxiv.org/abs/2608.12004v1,arXiv submission,bench
+157,R127,2026-08-13,Contract verifier,Verify,,,,,,,"A Contract-Grade Verifier for LLM-Generated GPU Kernels, and a Native Blackwell Backward for the Gated-Linear-Recurrence Family",https://arxiv.org/abs/2608.12700v2,arXiv submission,verify
+158,R038,2026-08-17,KernelArc,Opt,Kernel,Fixed,Local,Y,Y,NR,KernelArc: A Multi-Agent Framework for GPU Kernel Optimization,https://arxiv.org/abs/2608.17071v2,arXiv submission,fixed
+159,R122,2026-08-18,PTXBench,Bench,,,,,,,PTXBench: Benchmarking and Adapting LLMs for GPU Kernel Optimization with Architecture-specific PTX,https://arxiv.org/abs/2608.17379v3,arXiv submission,bench
+160,R137,2026-08-19,MonoMoE,Support,,,,,,,MonoMoE: An Efficient Fused Mega-kernel for Quantized MoE Decoding,https://arxiv.org/abs/2609.04244v1,arXiv submission,support
+161,S0323,2026-08-20,AMMO / vLLM,Opt,Engine,Fixed,Service,Y,Y,NR,A Fast Kernel Is Not a Ship: Field Lessons from Agentic Optimization in vLLM,https://arxiv.org/abs/2612.15505v1,arXiv submission,engine
+162,R086,2026-08-21,AsmEvo,Opt,Kernel,Fixed,Local,Y,Y,NR,AsmEvo: Agentic Assembly-Level Optimization of AMD GPU Kernels with Functional Equivalence Verification,https://arxiv.org/abs/2608.20711v1,arXiv submission,fixed
+163,S0473,2026-08-21,HIERA,Opt,Kernel,Fixed,Local,Y,NR,NR,HIERA: Workload-Aware Planning Across Implementation Spaces for GPU Kernel Optimization,https://arxiv.org/abs/2608.21157v1,arXiv submission,fixed
+164,R009,2026-08-22,LLM4LLM,Opt,Graph,Fixed,App.,Y,Y,NR,LLM4LLM: Bridging Kernel Benchmarks and Real Deployment via Closed-Loop Agentic Optimization,https://arxiv.org/abs/2608.21836v1,arXiv submission,graph
+165,S0502,2026-08-24,Prime Agent,Opt,Kernel,Fixed,None,NR,NR,NR,Prime Agent: A Self-Improving RLM Harness,https://arxiv.org/abs/2608.23552v1,arXiv submission,fixed
+166,S0328,2026-08-25,DataKernelBench,Bench,,,,,,,DataKernelBench: Can LLMs Optimize Database Queries on GPUs?,https://arxiv.org/abs/2608.25061v3,arXiv submission,bench
+167,S0329,2026-08-25,FABRICA,Opt,Graph,Fitted,Local,NR,NR,Y,FABRICA: Agentic CUDA-to-CSL Translation and Optimization for Wafer-Scale Systems,https://arxiv.org/abs/2608.25124v1,arXiv submission,graph
+168,S0331,2026-08-26,Beyond Scaling,Opt,Kernel,Fixed,Local,Y,NR,NR,Beyond Scaling: Self-Evolving LLM Agents for Hardware Kernel Optimization via an Experience-Driven Workflow and Experience Graph Memory,https://arxiv.org/abs/2608.25570v1,arXiv submission,fixed
+169,S0503,2026-08-28,iCoder-27B,Opt,Kernel,Policy,Local,Y,NR,NR,iCoder-27B: Recursive AI-Led Development of Frontier Industrial Coding Model,https://arxiv.org/abs/2609.29626v1,arXiv submission,learned
+170,R039,2026-08-30,CUDA-Harness,Opt,Kernel,Fixed,Local,NR,Y,Y,CUDA-Harness: Harnessing Agentic CUDA Kernel Generation and Optimization from Natural Language,https://arxiv.org/abs/2609.00058v1,arXiv submission,fixed
+171,S0504,2026-09-02,Measuring the Checker,Verify,,,,,,,Measuring the Checker: Mutation Analysis for GPU-Kernel Benchmark Oracles,https://arxiv.org/abs/2609.22220v1,arXiv submission,verify
+172,R085,2026-09-03,MaxKernel,Opt,Kernel,Fixed,Local,Y,NR,NR,MaxKernel: Agentic Kernel Generation for TPUs,https://arxiv.org/abs/2609.04523v2,arXiv submission,fixed
+173,R027,2026-09-11,ForgeMegakernel,Opt,Graph,Fixed,Service,Y,NR,NR,ForgeMegakernel: A General Framework for Efficient Auto-Regressive Model Decode Megakernels,https://arxiv.org/abs/2609.12379v1,arXiv submission,graph
+174,R121,2026-09-11,AMDKernelVault,Opt,Kernel,Policy,Local,NR,Y,NR,AMDKernelVault: Large-Scale Datasets and Agentic Training for AMD GPU Kernel Optimization,https://arxiv.org/abs/2609.12471v1,arXiv submission,learned
+175,R108,2026-09-12,SiliconBench,Bench,,,,,,,"SiliconBench: Speed, Memory, and Fidelity for LLM Serving on Unified-Memory Desktops",https://arxiv.org/abs/2609.19169v1,arXiv submission,bench
+176,R007,2026-09-15,FlashVector,Opt,Engine,Fixed,Service,Y,NR,NR,FlashVector: Agent for Hierarchical Model Serving Stack Optimization,https://arxiv.org/abs/2609.17391v1,arXiv submission,engine
+177,S0505,2026-09-16,AutoTuneBench,Bench,,,,,,,AutoTuneBench: Trustworthy Measurement for Agent Auto-Tuning of LLM Serving Engines,https://arxiv.org/abs/2609.18123v1,arXiv submission,bench
+178,S0344,2026-09-17,Workload reach,Analysis,,,,,,,How Much of a Real Workload Can LLM-Generated GPU Kernels Actually Reach?,https://arxiv.org/abs/2609.21058v1,arXiv submission,analysis
+179,R136,2026-09-18,Weave,Support,,,,,,,Weave: Fine-Grained Dynamic SM Scheduling in an MoE Megakernel for Compute-Communication Overlap,https://arxiv.org/abs/2609.21483v3,arXiv submission,support
+180,R008,2026-09-22,SWE-Serve,Bench,,,,,,,SWE-Serve: Benchmarking Agentic Engineering For Production Inference Serving,https://arxiv.org/abs/2609.26777v1,arXiv submission,bench
+181,S0506,2026-09-22,CliffCompaction,Opt,Kernel,Fixed,Local,NR,Y,NR,CliffCompaction: Cost-Efficient Compaction for Long-Horizon Coding Agents,https://arxiv.org/abs/2609.26779v1,arXiv submission,fixed
+182,R026,2026-09-24,KernelOPT,Opt,Graph,Fixed,Local,Y,NR,NR,KernelOPT: Dispatch-Aware Agentic Search for GPU Kernel Optimization,https://arxiv.org/abs/2609.30059v3,arXiv submission,graph
+183,S0474,2026-09-27,KernelZero,Opt,Kernel,Policy,Local,NR,NR,NR,KernelZero: Co-Evolving Proposer and Coder for Continuously Improved GPU Kernel Generation,https://arxiv.org/abs/2609.33074v2,arXiv submission,learned
+184,S0355,2026-09-28,AReaL-TIK,Opt,Kernel,Fixed,App.,Y,Y,NR,AReaL-TIK: Stateful Agentic Optimization of Unified RL Kernels through an Optimization IR,https://arxiv.org/abs/2609.35140v1,arXiv submission,fixed
+185,S0357,2026-09-28,GPUPhysBench,Bench,,,,,,,GPUPhysBench: Benchmarking Coding Agents for Correct and Efficient GPU Physics Simulation,https://arxiv.org/abs/2609.35639v1,arXiv submission,bench
+186,S0475,2026-09-28,Memory adoption,Opt,Kernel,Fixed,Local,NR,NR,NR,From Experience to Expertise: Adoption-Aware Memory Learning for Data-Scarce NPU Kernel Synthesis,https://arxiv.org/abs/2609.35568v1,arXiv submission,fixed
+187,R021,2026-09-29,AI as a Compiler,Opt,Kernel,Fixed,Local,Y,Y,NR,AI as a Compiler: Compiling Triton kernels without the Triton compiler,https://arxiv.org/abs/2609.36800v1,arXiv submission,fixed
+188,R114,2026-10-02,D2K-Bench,Bench,,,,,,,D2K-Bench: Can LLM Agents Turn Expert Designs into Efficient GPU Kernels?,https://arxiv.org/abs/2610.03226v1,arXiv submission,bench
+189,S0544,2026-10-02,Variational method,Opt,Graph,Fixed,App.,NR,Y,NR,AI-Assisted GPU optimization of the Stochastic Variational Method for Few-Body Boson System,https://arxiv.org/abs/2610.02745v1,arXiv submission,graph
+190,R006,2026-10-03,SEIS,Opt,Engine,Fixed,Service,Y,NR,Y,SEIS: Self-Evolving Inference Systems,https://arxiv.org/abs/2610.04646v1,arXiv submission,engine
+191,S0363,2026-10-03,SyclKittens,Support,,,,,,,SyclKittens: A Tile Programming Model for Programmers and Coding Agents on Intel GPUs,https://arxiv.org/abs/2610.04277v2,arXiv submission,support
+192,R113,2026-10-04,MetaKernelBench,Bench,,,,,,,MetaKernelBench: Measuring GPU Kernel Knowledge Transfer Beyond Code,https://arxiv.org/abs/2610.05014v1,arXiv submission,bench
+193,S0508,2026-10-05,RESOLVE,Verify,,,,,,,"RESOLVE: Language-Agnostic Validation of GPU Kernels Through Testing, Reduction, and Proof",https://arxiv.org/abs/2610.05683v1,arXiv submission,verify
+194,S0476,2026-10-09,Ascend RL,Opt,Kernel,Policy,Local,NR,NR,NR,Compaction-Aware Reinforcement Learning For Ascend Triton Kernel Generation,https://arxiv.org/abs/2610.23950v1,arXiv submission,learned
+195,S0510,2026-10-10,TileCas,Opt,Kernel,Fixed,Local,NR,Y,NR,TileCas: Cascading Kernel Development Across Programming Abstractions,https://arxiv.org/abs/2610.14740v2,arXiv submission,fixed
+196,S0511,2026-10-11,Weak-to-strong,Verify,,,,,,,Scalable Weak-to-Strong Verifier Hardening for Agent Environments,https://arxiv.org/abs/2610.15924v1,arXiv submission,verify
+197,R100,2026-10-12,DuoDiscover,Opt,Engine,Fixed,Service,Y,Y,Y,DuoDiscover: Scaling Autonomous Discovery Beyond the Evaluation Bottleneck,https://arxiv.org/abs/2610.17184v1,arXiv submission,engine
+198,S0512,2026-10-13,AReaL-RSI,Opt,Kernel,Fixed,Local,NR,NR,NR,AReaL-RSI: Adaptive Scaling and Coordination of Recursive Self-Improvement,https://arxiv.org/abs/2610.18083v1,arXiv submission,fixed
+199,R133,2026-10-14,HPCAgent-Bench,Bench,,,,,,,"HPCAgent-Bench: A Framework for Sound Benchmarking of Code-Optimizing Agents, Harnesses, and Skills",https://arxiv.org/abs/2610.20673v2,arXiv submission,bench
+200,S0373,2026-10-14,TVM schedules,Opt,Kernel,Policy,Local,Y,NR,NR,How to Train Your Little Dragon: Teaching a Small Language Model to Construct and Refine GPU Optimization Scripts,https://arxiv.org/abs/2610.20980v1,arXiv submission,learned
+201,R097,2026-10-17,FP verification,Verify,,,,,,,Proving LLM-Generated GPU Kernels Correct and Safe: Floating-Point Verification in Lean and VerCors,https://arxiv.org/abs/2610.24548v1,arXiv submission,verify
+202,S0376,2026-10-17,EdgeKernelBench (LEKA),Opt,Graph,Fixed,Local,Y,Y,Y,EdgeKernelBench: Unified LLM-Driven Kernel Generation for Edge Backends,https://arxiv.org/abs/2610.24648v1,arXiv submission,graph
+203,S0513,2026-10-17,Organon,Opt,Kernel,Fixed,Local,NR,NR,NR,Organon : From Evolutionary Search to Recursive Self-Improving Agents for Scientific Discovery,https://arxiv.org/abs/2610.33046v1,arXiv submission,fixed
+204,S0477,2026-10-20,Beyond Experience,Opt,Kernel,Fixed,Local,NR,NR,NR,Beyond Experience: Knowledge-Guided Evolution for NPU Kernel Generation,https://arxiv.org/abs/2610.27588v1,arXiv submission,fixed
+205,S0380,2026-10-21,TrainBridge,Opt,Engine,Fixed,App.,NR,NR,NR,TrainBridge: Agentic NPU Training Optimization Guided by GPU Compilation Evidence,https://arxiv.org/abs/2610.29171v1,arXiv submission,engine
+206,S0382,2026-10-22,CANNBot-CAKE,Opt,Graph,Fixed,Local,NR,Y,Y,CANNBot-CAKE: Collaborative Agentic Kernel Evolution for Ascend NPU,https://arxiv.org/abs/2610.31034v1,arXiv submission,graph
+207,R036,2026-10-27,JustGoal,Opt,Kernel,Fixed,Local,Y,NR,NR,"JustGoal: With Only a Goal, the AI Baseline Is Above the Expert Kernels",https://arxiv.org/abs/2610.36434v1,arXiv submission,fixed
+208,R037,2026-10-27,Evolving Agent Teams,Opt,Engine,Fixed,Service,Y,Y,NR,Evolving Agent Teams,https://arxiv.org/abs/2610.36848v1,arXiv submission,engine
+209,S0385,2026-10-27,Batch invariance,Verify,,,,,,,God Does Not Play Dice: Enforcing Batch Invariance in Agentic Kernel Generation,https://arxiv.org/abs/2610.36623v1,arXiv submission,verify
+210,S0478,2026-10-27,Less is more,Opt,Kernel,Fixed,Local,NR,NR,NR,Less is more: learning what to profile for GPU kernel optimization,https://arxiv.org/abs/2610.36576v1,arXiv submission,fixed
+211,S0387,2026-10-28,New accelerators,Opt,Kernel,Fixed,Local,NR,NR,NR,A Case Study of a Multi-Agent Kernel-Optimization Loop That Learns a New AI Accelerator,https://arxiv.org/abs/2610.38329v1,arXiv submission,fixed
+212,R099,2026-11-01,LARK,Verify,,,,,,,LARK: Lean-Assisted Reasoning for LLM-Generated GPU Kernels,https://arxiv.org/abs/2611.02028v1,arXiv submission,verify
+213,R035,2026-11-02,"Ask, Don't Equip",Opt,Kernel,Fixed,Local,Y,Y,NR,"Ask, Don't Equip: Question-Driven Coding Agents for Deep Kernel Optimization",https://arxiv.org/abs/2611.03517v1,arXiv submission,fixed
+214,R012,2026-11-03,Warpline,Analysis,,,,,,,Warpline: Binary-Level Tracing and Unified Evidence for Agentic GPU Kernel Optimization,https://arxiv.org/abs/2611.04331v2,arXiv submission,analysis
+215,R062,2026-11-03,ForgeKernel,Opt,Kernel,Fixed,Local,Y,Y,Y,ForgeKernel: Self-Evolving Kernels Catching and Surpassing Experts and Agents,https://arxiv.org/abs/2611.04998v1,arXiv submission,fixed
+216,S0392,2026-11-03,ModelBlaster,Opt,Graph,Fixed,Local,Y,Y,NR,"ModelBlaster: Closing the Performance Gap through Learning-Augmented Agents Across Models, Kernels and Hardware Backends",https://arxiv.org/abs/2611.04104v1,arXiv submission,graph
+217,R106,2026-11-09,Infrathon,Bench,,,,,,,"Infrathon: Benchmarking Language Agents for Real-World, Long-Horizon AI Infra Optimization",https://arxiv.org/abs/2611.11995v2,arXiv submission,bench
+218,S0479,2026-11-09,Local 7B models,Opt,Kernel,Fixed,Local,NR,NR,NR,"Correct First, Fast Second: What a Local 7B Code Model Can and Cannot Do for GPU Kernel Optimization",https://arxiv.org/abs/2611.12079v2,arXiv submission,fixed
+219,R025,2026-11-10,Together Compiler,Opt,Engine,Fixed,Service,Y,Y,NR,Together Compiler: Continual Compilation for AI Inference,https://arxiv.org/abs/2611.14681v1,arXiv submission,engine
+220,S0399,2026-11-10,KernelMosaic,Opt,Kernel,Fitted,Local,NR,NR,Y,KernelMosaic: An Open Dataset and Agentic Framework for CUDA Kernel Generation,https://arxiv.org/abs/2611.14604v1,arXiv submission,learned
+221,S0515,2026-11-10,AutoScaffold,Opt,Kernel,Policy,Local,NR,NR,NR,AutoScaffold: AI-Guided Scaffolding for Reinforcement Learning of Language Models,https://arxiv.org/abs/2611.14515v1,arXiv submission,learned
+222,R096,2026-11-11,KernelAudit,Verify,,,,,,,KernelAudit: Contract-Aware Auditing of Validators for LLM-Generated GPU Kernels,https://arxiv.org/abs/2611.15506v1,arXiv submission,verify
+223,S0401,2026-11-11,KernelArmor,Verify,,,,,,,KernelArmor: End-to-End Agentic System for Establishing Memory and Thread Safety for CUDA,https://arxiv.org/abs/2611.18754v2,arXiv submission,verify
+224,S0405,2026-11-12,Metal Sandbox,Support,,,,,,,Metal Sandbox: Isolated Execution and Command Scheduling for GPU Coding Agents on Apple Silicon,https://arxiv.org/abs/2611.17294v1,arXiv submission,support
+225,R120,2026-11-13,AscendGYM,Bench,,,,,,,AscendGYM: A Cost-Aware Kernel Optimization Benchmark for Real-World Workloads on Ascend NPUs,https://arxiv.org/abs/2611.17621v2,arXiv submission,bench
+226,R049,2026-11-14,CompoundingKernel,Opt,Kernel,Fixed,Local,Y,NR,NR,CompoundingKernel: Self-Improving from Zero to First,https://arxiv.org/abs/2611.19230v2,arXiv submission,fixed
+227,S0410,2026-11-20,EDAGoat,Opt,Engine,Fixed,App.,Y,NR,Y,EDAGoat: An EDA-Aware Agent for Project-Level GPU Optimization,https://arxiv.org/abs/2611.27196v1,arXiv submission,engine
+228,S0516,2026-11-20,Research harness,Opt,Kernel,Fixed,Local,NR,NR,NR,Demystifying the Autoresearch Harness: How Context and Skills Shape Self-Evolving Agents,https://arxiv.org/abs/2611.28244v1,arXiv submission,fixed
+229,R005,2026-11-27,EngineTailor,Opt,Engine,Fixed,Service,Y,Y,NR,EngineTailor: Minimal Complete Inference Engines for Agent-Driven Optimization,https://arxiv.org/abs/2611.37129v1,arXiv submission,engine
+230,S0422,2026-11-27,Reward auditing,Verify,,,,,,,Red-Teaming the Reward: A Verifier and Benchmark for Triton Kernel Optimization Agents,https://arxiv.org/abs/2611.38125v1,arXiv submission,verify
+231,S0423,2026-11-29,Omokage,Analysis,,,,,,,Omokage: Understanding How Agents Develop and Optimize HPC Kernels on GPUs,https://arxiv.org/abs/2611.39217v2,arXiv submission,analysis
+232,S0426,2026-11-30,SWE-GPU-Bench,Bench,,,,,,,SWE-GPU-Bench: Can Language Models Solve Real-World GPU Software Engineering Tasks?,https://arxiv.org/abs/2611.41278v1,arXiv submission,bench
+233,S0483,2026-11-30,Tolerance effects,Analysis,,,,,,,Understanding the Impact of Tolerance Threshold in Automated GPU Kernel Optimization,https://arxiv.org/abs/2611.40607v1,arXiv submission,analysis
+234,R004,2026-12-01,μSmith,Opt,Engine,Fixed,Service,Y,Y,NR,μSmith: An Agentic Factory for the Fastest Specialized LLM Serving Engines,https://arxiv.org/abs/2612.02898v1,arXiv submission,engine
+235,R003,2026-12-03,RSInfer,Opt,Engine,Fixed,Service,Y,Y,Y,RSInfer: Rethinking Inference Infrastructure When AI Agents Become the Systems Engineers,https://arxiv.org/abs/2612.05815v3,arXiv submission,engine
+236,R095,2026-12-03,TensorLean,Verify,,,,,,,TensorLean: Formal Verification of Production GPU Kernels,https://arxiv.org/abs/2612.05654v1,arXiv submission,verify
+237,R112,2026-12-03,KACoBench,Bench,,,,,,,KACoBench: Kernel-Algorithm Co-Optimization for Neural Network Inference,https://arxiv.org/abs/2612.05286v2,arXiv submission,bench
+238,S0431,2026-12-03,Trainium memory,Opt,Kernel,Fixed,Local,NR,NR,NR,Agent Memory Scaling Laws for Verified Trainium Kernel Generation,https://arxiv.org/abs/2612.04978v1,arXiv submission,fixed
+239,R011,2026-12-04,WeaveProfiler,Analysis,,,,,,,WeaveProfiler: Automated Intra-Kernel GPU Profiling for Modern AI Workloads,https://arxiv.org/abs/2612.06990v1,arXiv submission,analysis
+240,R094,2026-12-04,Correct but Unsafe,Verify,,,,,,,Correct but Unsafe: Memory- and Thread-Safety Violations in LLM-Generated CUDA Kernels,https://arxiv.org/abs/2612.06798v1,arXiv submission,verify
+241,S0518,2026-12-04,SKS,Opt,Kernel,Fixed,Local,NR,NR,NR,SKS: Speculative Kernel Search with Budget-Aware Backup Valuation,https://arxiv.org/abs/2612.07459v1,arXiv submission,fixed
+242,R077,2026-12-06,AscendLLM,Opt,Kernel,Fitted,Local,NR,NR,Y,AscendLLM: Agentic Post-Training for Ascend Kernel Generation and Optimization,https://arxiv.org/abs/2612.09625v1,arXiv submission,learned
+243,R002,2026-12-08,Quantization Scientist,Opt,Engine,Fixed,Service,Y,Y,Y,Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving,https://arxiv.org/abs/2612.12957v1,arXiv submission,engine
+244,S0442,2026-12-09,ACEMD Engine,Opt,Engine,Fixed,App.,Y,NR,NR,AI agents write the fastest GPU molecular dynamics engine,https://arxiv.org/abs/2612.15283v1,arXiv submission,engine
+245,S0444,2026-12-09,Beyond Speedups,Analysis,,,,,,,"Beyond Speedups: Capability, Correctness, and Coverage in Agentic Kernel Generation",https://arxiv.org/abs/2612.15895v1,arXiv submission,analysis
+246,R001,2026-12-10,FleetRSI,Opt,Engine,Fixed,Service,Y,NR,NR,FleetRSI: Scaling Recursive Self-Improvement for LLM Serving via Agent-GPU Disaggregation,https://arxiv.org/abs/2612.16214v1,arXiv submission,engine
+247,R010,2026-12-11,QiMeng-KernelAgent,Opt,Kernel,Fixed,Local,Y,Y,NR,QiMeng-KernelAgent: Closing the Feedback-Action Loop for High-Performance Kernel Generation,https://arxiv.org/abs/2612.18369v1,arXiv submission,fixed
+248,R020,2026-12-11,KCert,Opt,Kernel,Fixed,Local,Y,Y,Y,KCert: A Verified Optimizing Compiler for GPU Kernels,https://arxiv.org/abs/2612.18795v1,arXiv submission,fixed
+249,S0450,2026-12-13,Dragstrip,Bench,,,,,,,Dragstrip: Measuring GPU Optimization by Coding Agents as Pass Rates Approach Saturation,https://arxiv.org/abs/2612.21036v1,arXiv submission,bench
+250,S0451,2026-12-14,KernelFuser,Opt,Graph,Fixed,App.,Y,Y,NR,KernelFuser: Automating Kernel Fusion with LLM Agents,https://arxiv.org/abs/2612.21258v1,arXiv submission,graph
+251,S0452,2026-12-14,VitaKernels,Bench,,,,,,,VitaKernels: Unlocking Hidden Speedups in Scientific AI via Agentic GPU Kernel Optimization,https://arxiv.org/abs/2612.22237v1,arXiv submission,bench
+252,S0453,2026-12-14,MEAKO,Opt,Kernel,Fixed,App.,Y,Y,Y,"Bundle Within, Hand Off Across: Decision Ownership for LLM Kernel Optimization",https://arxiv.org/abs/2612.23217v1,arXiv submission,fixed
+253,S0484,2026-12-14,SWE-KERNEL-BENCH,Bench,,,,,,,SWE-KERNEL-BENCH: A Live Benchmark for GPU Kernel Generation,https://arxiv.org/abs/2612.21630v1,arXiv submission,bench
+254,S0454,2026-12-15,VeriTile,Verify,,,,,,,VeriTile: Machine-Checked Verification of Triton Kernels with LLM Agents,https://arxiv.org/abs/2612.23724v1,arXiv submission,verify
+255,S0455,2026-12-15,KernelRank,Bench,,,,,,,"KernelRank: Benchmarking LLM Kernel Optimization for RSI Infrastructure across GPU, PPU, and NPU",https://arxiv.org/abs/2612.24105v1,arXiv submission,bench
+256,R073,2026,SparseRL,Opt,Kernel,Policy,Local,Y,Y,NR,Mastering Sparse CUDA Generation through Pretrained Models and Deep Reinforcement Learning,https://proceedings.iclr.cc/paper_files/paper/2026/file/32400dbdd8b99abe47a49e43dcb1fcf5-Paper-Conference.pdf,proceedings year,learned

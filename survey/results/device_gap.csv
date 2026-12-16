@@ -1,0 +1,4 @@
+gpu,correct_pp,pass_pp
+A100,6,15
+H100,-3,-19
+H100_minus_A100,-9,-34

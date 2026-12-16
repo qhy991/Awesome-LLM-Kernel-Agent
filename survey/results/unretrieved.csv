@@ -1,0 +1,18 @@
+id,source,title,url
+S0711,Crossref,AlphaCu: A Transformation-Driven Synthesis Framework for LLM-Based GPU Kernel Generation,https://doi.org/10.1145/3832783.3837433
+S0716,Crossref,Structure over Scale: Validated GPU Kernel Generation from Small Language Models,https://doi.org/10.1007/978-3-032-44179-9_37
+S1067,OpenReview,Tatva: Formally Verifying AI-Generated GPU Kernels,https://openreview.net/forum?id=cEh56JC9TB
+S1068,OpenReview,LLM agents for kernel development in science,https://openreview.net/forum?id=FAz5XxIfP3
+S1070,OpenReview,TritonTune: LLM-Guided Multi-Agent Optimization of GPU Kernel Configurations,https://openreview.net/forum?id=0JiQIE135s
+S1076,OpenReview,Evok: Evidence-Centric Multi-Agent Framework for GPU Kernel Generation,https://openreview.net/forum?id=1iwOWSLQDb
+S1080,OpenReview,QKernelBench: Benchmarking LLMs for Quantized GPU Kernel Generation,https://openreview.net/forum?id=TwxNTmH7Fu
+S1081,OpenReview,ProcessKernel: Calibrated Process Supervision for GPU Kernel Generation,https://openreview.net/forum?id=gO1SLMPGbi
+S1082,OpenReview,Scheduling Kernel-Generating Agents at Scale in Decoupled Agent–Worker Systems,https://openreview.net/forum?id=EzGKx5xVsL
+S1083,OpenReview,"SynKer: Synthesize, Kernelize, Reinforce - Teaching GPU Kernel Generation to Small Language Models",https://openreview.net/forum?id=oqktWVZOiq
+S1084,OpenReview,Hawkeye: Hardware-Aware GPU Kernel Optimization with Minimal Supervision,https://openreview.net/forum?id=99gxreT4sW
+S1087,OpenReview,What Language Should LLMs Write GPU Kernels In? Disentangling Abstraction Level from Resource Level,https://openreview.net/forum?id=9Ppcp9PK8i
+S1088,OpenReview,KernelMaster: Agentic GPU Kernel Optimization from Semantics to Execution,https://openreview.net/forum?id=rIc8lSAsw0
+S1095,OpenReview,ParallelKernelBench: Can LLMs Write Fast Multi-GPU Kernels?,https://openreview.net/forum?id=nQ2uJYyc4s
+S1096,OpenReview,VibeKernel: Long-Horizon GPU Kernel Optimization with General-Purpose Coding Agents,https://openreview.net/forum?id=WIihTnl976
+S1105,OpenReview,CUDACoach: Guiding CUDA Kernel Optimization with Diverse Strategies Learned from Verified Code,https://openreview.net/forum?id=QiCosML9uw
+S1116,OpenReview,ARTISAN: Unlocking LLM Kernel Optimization on Unfamiliar Hardware,https://openreview.net/forum?id=f5EFsSJVUz

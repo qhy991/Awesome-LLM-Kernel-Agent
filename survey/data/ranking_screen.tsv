@@ -1,0 +1,30 @@
+id	eligible	inspection	decision
+R063	no	pp. 7–8 Table 1	Rates by level against a PyTorch reference without the second set of rate columns.
+R064	yes	p. 9 Table 2	All eight rows. A search flag differentiates runs of the same model.
+R065	no	pp. 6–7 Table 1 and text	Additional compiled-reference contrast for Level 3. No full three-level rate pair.
+R066	yes	pp. 7–8 Table 1	All six trajectory rows. Overall rates excluded.
+R067	yes	pp. 10 and 12 Tables 1 and 2	Four overlapping rows. Only Fast1. No substitution between turns.
+R070	no	pp. 3–6 Table 1	HGEMM shapes and library baselines instead of three-level KernelBench.
+R071	no	pp. 5–7 Tables 2–4	No compiled PyTorch rate series matched to eager at all levels.
+R072	no	pp. 6–7 Table 1	KernelBench Levels 1 and 2. No three-level comparison.
+R073	no	pp. 7–9 Figs. 3–4	Sparse matrix tasks and library references.
+R074	no	pp. 5–8 Tables 1–4	Accuracy and speed summaries do not give two complete rate series.
+R075	no	pp. 11–12 Table 3 and p. 14 Table 5	One CUDA-L1 policy compared to multiple references on each device. No second policy to order.
+R076	no	pp. 4–7 Table 1	Held-out KernelBench tasks with a single reference.
+R078	yes	pp. 23–24 Table 1 and p. 31 Table 4	Eleven CUDA rows with both references. Omit native MUSA without the compiled column.
+R080	no	pp. 15–19 Table 7	NPUKernelBench and expert references.
+R121	no	pp. 6–9 Tables 2–5	HIP and Triton benchmarks without complete three-level rates for two references.
+S0186	no	See decision	PDF pp. 6-7 Tables 1-3 report fast1 and fast2 thresholds versus one PyTorch reference, not paired eager and compiled rates.
+S0254	no	See decision	Forecasting policies are compared on six GPU Mode tasks, with only a separate KernelBench level 3 mutation study. No three-level eager and compiled rate table (pp. 6-10, 20).
+S0286	no	See decision	PDF pp. 3-5 Tables 1-3 report compile-and-correct pass rates for NKIGen-Bench on Trn1. No matched eager and compiled KernelBench win rates.
+S0373	no	See decision	TVM schedule construction and refinement, with rates over default or parent schedules. No paired eager and compiled KernelBench levels (pp. 6-9, Table 1).
+S0460	no	See decision	PDF p. 7 Fig. 1 and p. 10 Table II report HPC workloads, without the KernelBench comparison.
+S0461	no	See decision	pp. 10, 16, 19, Sec. 3.2 and Table 2. Aggregate TorchInductor rates on the expanded suite, without a matching eager series by level.
+S0464	no	See decision	pp. 5, 8-9 Tables 1-2. KernelBench supplies only eager rates by level. The MACA experiment uses a separate operator suite.
+S0470	no	See decision	PDF p. 7 Table 1 and p. 15 Table 4 provide aggregate performance and correctness without per-level win rates against both references.
+S0471	no	See decision	PDF p. 8 Tables 1-2 report pass rates by turn and training costs, without paired speed thresholds.
+S0474	no	See decision	PDF pp. 8-9 Table 1 and Fig. 5 cover Levels 1-2 with eager PyTorch, without the full paired grid.
+S0476	no	See decision	PDF p. 8 Table 1 reports KernelBench per-level rates only against eager PyTorch.
+S0492	no	See decision	PDF pp. 4-8 cover smaller subsets and an expanded 20-task Level 1 experiment. No paired eager and compiled win rates across three levels.
+S0503	no	See decision	PDF pp. 18-19 and 29 report a compilation success rate and one fast threshold of 1.05x for each KernelBench level. The compiled column measures build success. Separate archive baselines on pp. 22 and 30 are per operator.
+S0515	no	See decision	PDF p. 12 Table 7 and p. 25 report pass@3 correctness and fast1 over a single PyTorch reference across all three levels. No second compiled reference rate.

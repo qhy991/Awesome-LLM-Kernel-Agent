@@ -1,0 +1,80 @@
+id	scope	learning	endpoint	multi	strong	pages	evidence
+R001	engine	frozen	service	NR	Y	3,8–9	FleetRSI coordinates serving edits and times its shared trunk against SGLang on H20. Table 1 varies devices only for serial motivational runs.
+R002	engine	frozen	service	Y	Y	5,7–9	Quantization and kernel recipes change inference quality on vLLM. Tables 1 and 3 compare batch-one task latency to BF16 on RTX PRO 6000 and H200.
+R003	engine	frozen	service	Y	Y	5,14–16,22,24–25	Live engine modifications are timed against DeepInfer and frozen SGLang on SM100 and SM103 deployments.
+R004	engine	frozen	service	Y	Y	6,8–10,18	Serving-engine synthesis targets AgentX session replay with stock runtime comparisons including SGLang on GB300 and other deployments on H100 and A100.
+R005	engine	frozen	service	Y	Y	3,6–7,10	A manager changes a whole engine. Table 4 reports SGLang throughput or latency comparisons and timings on SM100, Orin and RTX 5070.
+R006	engine	frozen	service	NR	Y	3,6–7	Inherited engines evolve in chains and serve natural-length requests against tuned SGLang and vLLM on H100.
+R007	engine	frozen	service	NR	Y	3,6,8	Joint feature and inference-stack optimization measures production request loads including an AOTInductor deployment on RTX PRO 6000.
+R009	graph	frozen	model	Y	Y	3–7	Phase-specific module patches and fusion are timed inside language models on A100 and H100. Compiled and expert references apply separately to module or benchmark tasks.
+R010	kernel	frozen	local	Y	Y	4–6	PlanDSL describes implementation choices for kernels. A800 and H100 timing includes FlashInfer as a reference.
+R016	kernel	frozen	local	NR	NR	6,8–10	Minimal kernel programs are reinserted for timing. RTX 2080 Ti is specified, but only the DCU class is named. Extent of the whole-application timer is unclear.
+R018	knob	frozen	local	NR	NR	3–6	Only workgroup mapping changes. MI300X kernel time is relative to unswizzled code. The expert swizzle serves as a pattern example.
+R020	kernel	frozen	local	Y	Y	9–11	An agent composes verified compiler passes on KernelBench problems. Table 3 times A100 and GH200 against torch.compile.
+R021	kernel	frozen	local	Y	Y	6–8	PTX implementations are optimized against autotuned Triton on B200, H100 and L40S.
+R024	kernel	frozen	local	Y	Y	5–7,25–26	The verifier prompts and search target CUDA forward and backward kernels. Appendix Table 4 compares native and compiled PyTorch on H100, RTX 4090 and A6000.
+R025	engine	frozen	service	Y	Y	5–6,11–12,22	Runtime compilation changes serving decisions using tiered measurements. H100 and B200 results include vLLM and SGLang comparisons.
+R026	graph	frozen	local	NR	Y	1–3,6–9	Fusions and replacements within an Inductor artifact are composed for H200 KernelBench tasks against torch.compile.
+R027	graph	frozen	service	NR	Y	3,6,9–10	A fixed model is compiled into a persistent decode schedule. GSM8K requests are timed in SGLang on H100 with stock engine references.
+R028	kernel	frozen	service	Y	Y	7–11	Agent-evolved schedules optimize kernels on B200 and GB200. FlashInfer is a reference and separate SGLang results report output throughput.
+R029	graph	frozen	model	Y	Y	6–7,12–14	Persistent megakernel scheduling targets full decode on SmolLM2 with H100 and A100 vLLM references. Comparing to an engine alone does not make it a service deployment.
+R030	graph	frozen	local	Y	Y	5–8	Subgraph matching and replacement affect transformer blocks. A100 and H100 CUTLASS tuning and Inductor comparisons stop at modules.
+R031	kernel	frozen	local	NR	NR	7–9	GPT-5 generates CuTe kernels for KernelBench on RTX 4090. The PyTorch reference may call vendor libraries, but no separate optimized reference is established.
+R032	kernel	frozen	local	Y	Y	9–12	Invariant-guided kernel revisions target MI300X and H200 and include AITER and cuBLASLt comparisons.
+R033	graph	frozen	local	NR	Y	5,7–8	CUCo evolves overlap of communication and computation on A100s. DeepEP is a reference for an MoE layer.
+R035	kernel	frozen	local	Y	Y	6–8	Human questioning steers attention kernel development against FA3 and FA4 on H200 and B200, with additional library references.
+R036	kernel	frozen	local	NR	Y	4–6	General agents optimize individual operators against FlashAttention-4 and FlashInfer on B200.
+R037	engine	frozen	service	Y	Y	6–10,16	Evolving teams edit serving code and kernels. H100 and B200 kernel cases include production references, and a separate workload replays sessions.
+R038	kernel	frozen	local	Y	Y	4,6–7	Parallel agents optimize H100 and B200 GEMM kernels with cuBLAS as a benchmark.
+R039	kernel	frozen	local	Y	NR	8–10	Correctness-first revision generates CUDA from natural language. Table 3 evaluates performance on A40, GTX 1660 SUPER and AGX Orin against a baseline harness.
+R040	kernel	frozen	local	Y	Y	13–17,49	Kernel refinements run on KernelBench. The report includes compiled PyTorch timing and a separate A40 and RTX 4090 comparison.
+R041	kernel	fit	local	NR	NR	3–4,6–8	Router training leaves code experts frozen. A100 results measure kernels and compare LLM-derived alternatives.
+R043	kernel	frozen	local	NR	NR	3–5	Strategy evolution improves kernels against PyTorch and AI CUDA Engineer on A100. Neither comparison establishes a dedicated tuned implementation.
+R044	kernel	frozen	local	Y	Y	3,5–6	Execution-based refinements target M4 Max and H100 kernel tasks, with a compiled PyTorch reference on CUDA.
+R046	kernel	frozen	local	NR	Y	6,8–9,12	Agent histories inform CUDA revisions on A100, with compilation-mode baselines for KernelBench.
+R047	kernel	frozen	local	NR	Y	4–6	Testing, profiling, planning and code agents revise isolated SGLang kernels against the original implementations on H100.
+R048	kernel	frozen	local	Y	NR	4–5,7–8	Prompt search evaluates CUDA kernels on GTX 1660 SUPER and RTX 3090 Ti. Main comparison is to input kernels.
+R049	kernel	frozen	local	NR	Y	4,6,24,32	A search archive supports individual SOL-ExecBench kernels. B200 measurements include a local torch.compile comparison.
+R050	kernel	frozen	local	Y	Y	4,6,8,14	Search with failure-derived memory is timed on A6000 and B200, including comparison to expert FlashInfer implementations.
+R051	kernel	frozen	model	Y	Y	6–9	Kernel synthesis targets A6000 and B580, including oneDNN comparisons. Rotary embedding replacement changes Llama forward time.
+R052	kernel	frozen	local	Y	Y	7–8	Triton starters are evaluated on H100 with a maximum-autotuning compiler reference. A separate B200 time comes from a community result.
+R054	kernel	frozen	local	Y	Y	7–8	Search reallocates branches for FlashInfer kernels. Figure 3 compares to FlashInfer on H100 and B200.
+R055	kernel	frozen	local	Y	Y	5–6,15–16	Bandit search targets TritonBench kernels on RTX 4090, H20 and A100 and includes torch.compile and maximum autotuning.
+R056	kernel	frozen	local	Y	NR	4–5,10–12,15	Coder and judge use execution feedback for KernelBench against PyTorch. Timings include RTX 6000, RTX 4090 and A100.
+R057	kernel	frozen	local	NR	NR	8–10	Evolution selects CUDA kernels against default PyTorch implementations on RTX 4090.
+R058	kernel	frozen	local	Y	Y	4–7	One-shot examples and iterative refinement generate Triton kernels. MI250 and MI300 results include speedup over expert repository kernels.
+R059	kernel	frozen	local	NR	Y	3–4	Evolution competes on MI300 HIP kernels. The leaderboard supplies timed human competition references but identical hardware access is uncertain.
+R061	kernel	frozen	none	NR	NR	4,6–7,18	Demonstration selection and affine checks improve pass rates on library synthesis tasks. GPT-4o supervised tuning is a comparison, not the adaptive method. No clear candidate time.
+R062	kernel	frozen	local	Y	Y	6–8,14–15	Milestone-driven generation targets operators including H100 and B200 tasks, with published kernel comparisons such as FlashInfer.
+R063	kernel	rl	local	NR	NR	5–7	Skill selection and summary agents are trained with reinforcement learning. KernelBench Fast scores use the PyTorch reference.
+R064	graph	rl	local	NR	Y	6–9	DRPO training and search over contiguous fragments change fusion decisions, with per-level timing against compiled PyTorch.
+R065	graph	rl	local	Y	Y	4–7	A GRPO-trained coder supports orchestration of host and GPU work on RTX PRO 6000 and H200. A compiled reference is tested at Level 3.
+R066	kernel	rl	local	NR	Y	7–8	PPO updates a trajectory policy on kernels. H20 KernelBench timing includes both compiled and eager references.
+R067	kernel	rl	local	NR	Y	8–12	Turn-level credit updates a kernel policy. Table 2 includes compiled PyTorch.
+R068	kernel	fit	local	NR	NR	5–7	Search uses a trained reward-to-go predictor. KernelBench timing compares candidate search algorithms.
+R069	kernel	frozen	local	NR	Y	5–7	Profile-driven revisions are compared against supplied TritonBench repository kernels, some acknowledged to be weak.
+R070	kernel	rl	local	NR	Y	5–6	Contrastive GRPO specializes a kernel policy for HGEMM. The evaluation includes autotuned cuBLASLt.
+R071	kernel	rl	local	Y	NR	4–6	PPO selects semantic kernel actions. Table 3 spans V100, A100 and H100 with PyTorch eager as the reported reference.
+R072	kernel	rl	local	NR	NR	6–7,13–14	Planning and coding rewards train a Triton policy. KernelBench timing uses L40S against PyTorch. H200 and A100 are training devices.
+R073	kernel	rl	local	Y	Y	5–8	Sparse CUDA generation uses policy learning on SpMV and SpMM, with cuSPARSE performance on V100 and A100.
+R074	kernel	rl	local	NR	Y	5–7	The policy generates operator implementations. The GitHub-sourced track times against reference Triton kernels.
+R075	kernel	rl	local	Y	Y	9,11–14	Contrastive GRPO targets KernelBench. Table 5 compares compiled PyTorch configurations on A100 and H100 among other devices.
+R076	kernel	rl	local	NR	NR	4–7	Multi-turn RL generates and repairs CUDA code. Evaluation selects per-trajectory speed against PyTorch eager.
+R077	kernel	fit	local	NR	NR	6–7,16–19	Filtered trajectories continue supervised updates. Ascend A3 operator timing is relative to a benchmark reference of unclear optimization status.
+R078	kernel	rl	local	NR	Y	21–24,30–31	GRPO trains the kernel policy. The CUDA track includes torch.compile, but CUDA and MUSA tracks do not identify two measured device models.
+R079	kernel	fit	local	NR	NR	3,10–12	Industrial pretraining and SFT include kernel programming. KernelBench rates use PyTorch. The gcc -O3 comparison concerns a distinct non-GPU task.
+R080	kernel	rl	local	NR	Y	17–19	The authors call the post-SFT DPO stage reinforcement learning. The operator benchmark compares speed to expert implementations.
+R081	kernel	frozen	local	NR	NR	6–8,17	Graph search over optimization ideas generates CUDA on A100. RTX 4090 is suggested as a possibility, not established as a second measured device.
+R082	kernel	fit	local	NR	NR	6–7	LoRA updates from filtered samples are evaluated on RTX 5090 kernel tasks against PyTorch. A100 is used for training.
+R085	kernel	frozen	local	NR	Y	5–8	Separate planning and implementation roles target TPU v6e kernels against XLA.
+R086	kernel	frozen	local	Y	Y	5–7	AsmEvo modifies assembly for KernelBench on MI308X and compares to original AITer and JIT production binaries on MI300X.
+R087	knob	frozen	local	NR	Y	7–9	Extensible mapping knobs are compared to the Gemmini library and AutoTVM configurations. Simulator results provide no physical-device pair.
+R088	graph	frozen	local	NR	Y	5,10–14	The pipeline explicitly selects whether to merge separate kernels and reports fused reductions on Arc Pro B70 versus compiled and eager PyTorch.
+R090	kernel	frozen	local	NR	NR	4,7–8	Ascend DSL code lowers to individual operators compared against PyTorch eager.
+R092	kernel	frozen	none	NR	NR	6–8	MTIA kernels and wrappers are graded by operator coverage and model-input testing without a clear candidate timing comparison.
+R093	kernel	frozen	local	Y	Y	4,7–8	A beam and reusable memory improve NKI kernels on Trainium 1 and Trainium 2 with human expert comparisons.
+R098	kernel	frozen	local	NR	Y	4,8–11	Traces inform operator weights. Candidate performance on XPU-A uses deployed and compiled baselines. H20 appears as a trace source.
+R100	engine	frozen	service	Y	Y	7,18,24–25	The controller optimizes runtime code and benchmarks vLLM on B200, with TPU v6e XLA kernel comparisons in another experiment.
+R101	kernel	frozen	local	NR	Y	4–6	Human-guided search generates FlashInfer contest kernels measured on B200 against the supplied baseline.
+R105	kernel	frozen	local	NR	Y	15–17	Evolution targets tiling heuristics and compiler IR surrounding a FlashAttention kernel. It compares against expert code. A training-time attribution is reported without an explicit full-step timer.
+R121	kernel	rl	local	Y	NR	7–9,18	A multi-turn policy optimizes Triton. HIP transfer includes MI325 and MI250. The PyTorch or input-kernel comparator lacks a confirmed optimization class.

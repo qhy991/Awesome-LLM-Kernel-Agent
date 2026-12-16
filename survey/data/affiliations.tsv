@@ -1,0 +1,23 @@
+id	label	affiliations	additional
+S0457	ORNL	Oak Ridge National Laboratory	
+R135	ORNL · TAMIU	Oak Ridge National Laboratory | Texas A&M International University	
+R148	Stanford	Stanford University	
+R144	Stanford · AMD · UCSD	Stanford University | Advanced Micro Devices, Inc. | University of California, San Diego	
+S0363	MIT · Intel · Stanford · Caltech	Massachusetts Institute of Technology | Intel Corporation | Stanford University | California Institute of Technology	
+R105	Google DeepMind	Google DeepMind	
+S0464	Shanghai AI Lab · MetaX · Fudan	Shanghai AI Laboratory | MetaX | Fudan University	
+R093	Stanford · AWS · U. Toronto	Department of Computer Science, Stanford University | Amazon Web Services | Department of Computer Science, University of Toronto	
+R020	UT Austin	University of Texas at Austin	
+R119	Stanford · Princeton	Stanford University | Princeton University	
+R076	Stanford · Cognition AI	Stanford University | Cognition AI	
+R075	Ornith Team	Ornith Team	
+R070	Ornith Team	Ornith Team	
+R024	Sakana AI	Sakana AI	
+R128	Meta (incl. FAIR) · Stanford	Meta | FAIR at Meta SuperIntelligence Lab | Stanford University	
+S0504	NUS · NTU · VinUni	National University of Singapore | Nanyang Technological University | CAIR, VinUniversity	
+R137	Amazon AGI	Amazon AGI	
+R027	Tsinghua · UCAS · ModelBest	Tsinghua University | University of Chinese Academy of Sciences | ModelBest Inc.	
+R136	SJTU · NUS · Fudan · Alibaba	Shanghai Jiao Tong University | National University of Singapore | Fudan University | Alibaba Group	
+R005	Beihang · Fudan · Infinigence AI · SJTU · Tsinghua	Beihang University | Fudan University | Infinigence AI | Shanghai Jiao Tong University | Tsinghua University	Jingjinji National Center of Technology Innovation | Shanghai Innovation Institute | Infinigence AI
+R003	HKUST · Alibaba	The Hong Kong University of Science and Technology | Alibaba Group	
+R001	Xiaohongshu · SJTU · PKU	Xiaohongshu Inc. | Shanghai Jiao Tong University | Peking University	

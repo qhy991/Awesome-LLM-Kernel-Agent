@@ -1,0 +1,10 @@
+model,level,one_shot_pct,independent_10_pct,history_pct,history_execution_pct,history_execution_profiler_pct
+Llama 3.1 70B,1,3,5,9,5,7
+Llama 3.1 70B,2,0,3,0,5,4
+Llama 3.1 70B,3,0,1,0,8,2
+DeepSeek-V3,1,6,11,9,13,19
+DeepSeek-V3,2,4,14,7,5,6
+DeepSeek-V3,3,8,14,14,22,14
+DeepSeek-R1,1,12,,18,41,43
+DeepSeek-R1,2,36,,44,62,72
+DeepSeek-R1,3,2,,4,12,18

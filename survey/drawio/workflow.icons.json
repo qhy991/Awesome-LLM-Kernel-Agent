@@ -1,0 +1,81 @@
+{
+  "figure": "workflow.drawio",
+  "spec": "workflow.json",
+  "paper_icons_skill": "paper-icons",
+  "path_policy": "portable basenames and paper-icons catalog URIs",
+  "icon_family_policy": "one coherent family unless the spec documents an exception",
+  "paper_palette": {
+    "path": "palette.json",
+    "palette_id": "academic-paper-default-v1",
+    "schema_version": 1,
+    "status": "frozen",
+    "sha256": "f5780d3950c241abcf8cade403cd48b3124925a4f6e2b42db19962728b991db1"
+  },
+  "icons": [
+    {
+      "node_id": "propose",
+      "icon_id": "lucide-code-xml",
+      "family": "lucide",
+      "name": "Code Xml",
+      "source": "ml-paper-icons (MIT)",
+      "source_svg": "paper-icons://library/lucide/code-xml.svg",
+      "catalog_svg": "library/lucide/code-xml.svg",
+      "recolorable": true,
+      "embedded": true,
+      "payload_sha256": "8cca0bcd4ddd595cd15a1d2257e6be4f1e63a7ef599c09b9203f8d3d80afbabf",
+      "applied_color": "#2563EB"
+    },
+    {
+      "node_id": "run",
+      "icon_id": "lucide-cpu",
+      "family": "lucide",
+      "name": "Cpu",
+      "source": "ml-paper-icons (MIT)",
+      "source_svg": "paper-icons://library/lucide/cpu.svg",
+      "catalog_svg": "library/lucide/cpu.svg",
+      "recolorable": true,
+      "embedded": true,
+      "payload_sha256": "eea2ab86dca4c798f4e8a0d19cfd5b5900e0bbba19342352c39bf1e5407e59d0",
+      "applied_color": "#2563EB"
+    },
+    {
+      "node_id": "freeze",
+      "icon_id": "lucide-lock",
+      "family": "lucide",
+      "name": "Lock",
+      "source": "ml-paper-icons (MIT)",
+      "source_svg": "paper-icons://library/lucide/lock.svg",
+      "catalog_svg": "library/lucide/lock.svg",
+      "recolorable": true,
+      "embedded": true,
+      "payload_sha256": "3bd1f8def823e208b807e9a8161e565a0247f06c6e3f71fb380037c2280ea31a",
+      "applied_color": "#64748B"
+    },
+    {
+      "node_id": "check",
+      "icon_id": "lucide-circle-check",
+      "family": "lucide",
+      "name": "Circle Check",
+      "source": "ml-paper-icons (MIT)",
+      "source_svg": "paper-icons://library/lucide/circle-check.svg",
+      "catalog_svg": "library/lucide/circle-check.svg",
+      "recolorable": true,
+      "embedded": true,
+      "payload_sha256": "d1a93322cee64475cc8167e19ab2225bdff8b90c555da9889e91d19148815f3a",
+      "applied_color": "#7C3AED"
+    },
+    {
+      "node_id": "time",
+      "icon_id": "lucide-timer",
+      "family": "lucide",
+      "name": "Timer",
+      "source": "ml-paper-icons (MIT)",
+      "source_svg": "paper-icons://library/lucide/timer.svg",
+      "catalog_svg": "library/lucide/timer.svg",
+      "recolorable": true,
+      "embedded": true,
+      "payload_sha256": "d1df012df00cb9b35811017cf432022c612d4f7daed314e94434aeaff16691e3",
+      "applied_color": "#7C3AED"
+    }
+  ]
+}

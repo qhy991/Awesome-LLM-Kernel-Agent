@@ -1,0 +1,5 @@
+id	paper	model	harness	mode	gpu	tasks	correct_pct	pass_pct	gold_relative_geomean_correct_only	pdf_locator
+S0484	SWE-KERNEL-BENCH	Claude Opus 5	Claude Code	gpu-tools	A100	106	91	48	1.00	p. 31 Table 14
+S0484	SWE-KERNEL-BENCH	Claude Opus 5	Claude Code	gpu-tools	H100	106	95	58	1.07	p. 31 Table 14
+S0484	SWE-KERNEL-BENCH	GPT-5.6 Sol	Codex	gpu-tools	A100	106	97	63	0.99	p. 31 Table 14
+S0484	SWE-KERNEL-BENCH	GPT-5.6 Sol	Codex	gpu-tools	H100	106	92	39	0.79	p. 31 Table 14

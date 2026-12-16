@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="26.0.0" type="device" data-title="Search and evaluation" data-description="Open-loop or adaptive search followed by independent validation and measurement." data-claim="Only development results may influence the selected artifact." data-column="double" data-width-mm="178.0" data-academic-style-version="3" data-minimum-text-pt="7" data-semantic-colors="#2563EB,#7C3AED" data-semantic-color-count="2" data-paper-palette-bound="1" data-paper-palette-schema="1" data-paper-palette-id="academic-paper-default-v1" data-paper-palette-sha256="f5780d3950c241abcf8cade403cd48b3124925a4f6e2b42db19962728b991db1" data-paper-palette-status="frozen" data-paper-id="kernel-agents-survey" data-icon-families="lucide" data-icon-family-count="1">
+  <diagram id="figure-cd7b09f2416a" name="Search and evaluation">
+    <mxGraphModel dx="1000" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="328" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="canvas-bounds" value="" style="rect;html=1;fillColor=#FFFFFF;strokeColor=none;pointerEvents=0;movable=0;resizable=0;connectable=0;" vertex="1" connectable="0" parent="1" data-canvas-boundary="1">
+          <mxGeometry as="geometry" x="0.0" y="0.0" width="1000.0" height="328.0" />
+        </mxCell>
+        <mxCell id="edge-1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748B;strokeWidth=2.7;endArrow=block;endFill=1;startArrow=none;fontFamily=Arial;fontSize=18;fontColor=#5B6472;labelBackgroundColor=#FFFFFF;exitX=1.000;exitY=0.500;exitDx=0;exitDy=0;entryX=0.000;entryY=0.500;entryDx=0;entryDy=0;" edge="1" parent="1" source="node-propose" target="node-run" data-relation="candidate">
+          <mxGeometry as="geometry" relative="1" x="0" y="-12" />
+        </mxCell>
+        <mxCell id="edge-2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748B;strokeWidth=2.7;endArrow=block;endFill=1;startArrow=none;fontFamily=Arial;fontSize=18;fontColor=#5B6472;labelBackgroundColor=#FFFFFF;exitX=1.000;exitY=0.500;exitDx=0;exitDy=0;entryX=0.000;entryY=0.500;entryDx=0;entryDy=0;" edge="1" parent="1" source="node-run" target="node-freeze" data-relation="selection">
+          <mxGeometry as="geometry" relative="1" x="0" y="-12" />
+        </mxCell>
+        <mxCell id="edge-3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748B;strokeWidth=2.7;endArrow=block;endFill=1;startArrow=none;fontFamily=Arial;fontSize=18;fontColor=#5B6472;labelBackgroundColor=#FFFFFF;exitX=1.000;exitY=0.500;exitDx=0;exitDy=0;entryX=0.000;entryY=0.500;entryDx=0;entryDy=0;" edge="1" parent="1" source="node-freeze" target="node-check" data-relation="submission">
+          <mxGeometry as="geometry" relative="1" x="0" y="-12" />
+        </mxCell>
+        <mxCell id="edge-4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748B;strokeWidth=2.7;endArrow=block;endFill=1;startArrow=none;fontFamily=Arial;fontSize=18;fontColor=#5B6472;labelBackgroundColor=#FFFFFF;exitX=1.000;exitY=0.500;exitDx=0;exitDy=0;entryX=0.000;entryY=0.500;entryDx=0;entryDy=0;" edge="1" parent="1" source="node-check" target="node-time" data-relation="admission">
+          <mxGeometry as="geometry" relative="1" x="0" y="-12" />
+        </mxCell>
+        <mxCell id="edge-5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2563EB;strokeWidth=2.7;endArrow=block;endFill=1;startArrow=none;dashed=1;dashPattern=6 4;fontFamily=Arial;fontSize=18;fontColor=#5B6472;labelBackgroundColor=#FFFFFF;exitX=0.500;exitY=1.000;exitDx=0;exitDy=0;entryX=0.500;entryY=1.000;entryDx=0;entryDy=0;" edge="1" parent="1" source="node-run" target="node-propose" data-relation="feedback">
+          <mxGeometry as="geometry" relative="1" x="0" y="-12">
+            <Array as="points">
+              <mxPoint x="308.0" y="262.0" />
+              <mxPoint x="92.0" y="262.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="node-propose" value="" style="rounded=0;whiteSpace=wrap;html=1;container=1;recursiveResize=0;collapsible=0;shadow=0;glass=0;fillColor=#EBF1FD;strokeColor=#2563EB;strokeWidth=1.78;fontColor=#172033;fontFamily=Arial;fontSize=20;align=center;verticalAlign=middle;" vertex="1" parent="1" data-node="1" data-kind="entity" data-icon="lucide-code-xml">
+          <mxGeometry as="geometry" x="8.0" y="77.0" width="168.0" height="140.0" />
+        </mxCell>
+        <mxCell id="icon-propose" value="" style="shape=image;html=1;imageAspect=0;aspect=fixed;strokeColor=none;fillColor=none;connectable=0;image=data:image/svg+xml,%3C%21--%20%40license%20lucide-static%20v1.24.0%20-%20ISC%20--%3E%0A%3Csvg%0A%20%20class%3D%22lucide%20lucide-code-xml%22%0A%20%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%0A%20%20width%3D%2224%22%0A%20%20height%3D%2224%22%0A%20%20viewBox%3D%220%200%2024%2024%22%0A%20%20fill%3D%22none%22%0A%20%20stroke%3D%22%232563EB%22%0A%20%20stroke-width%3D%222%22%0A%20%20stroke-linecap%3D%22round%22%0A%20%20stroke-linejoin%3D%22round%22%0A%3E%0A%20%20%3Cpath%20d%3D%22m18%2016%204-4-4-4%22%20%2F%3E%0A%20%20%3Cpath%20d%3D%22m6%208-4%204%204%204%22%20%2F%3E%0A%20%20%3Cpath%20d%3D%22m14.5%204-5%2016%22%20%2F%3E%0A%3C%2Fsvg%3E;" vertex="1" connectable="0" parent="node-propose" data-icon-id="lucide-code-xml" data-icon-family="lucide">
+          <mxGeometry as="geometry" x="65.8" y="12.0" width="36.4" height="36.4" />
+        </mxCell>
+        <mxCell id="label-propose" value="&lt;b&gt;Propose&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#5B6472&quot; style=&quot;font-size:18px&quot;&gt;Edit or tune&lt;/font&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=top;spacing=0;connectable=0;fontColor=#172033;fontFamily=Arial;fontSize=20;" vertex="1" connectable="0" parent="node-propose">
+          <mxGeometry as="geometry" x="12.0" y="56.4" width="144.0" height="73.6" />
+        </mxCell>
+        <mxCell id="node-run" value="" style="rounded=0;whiteSpace=wrap;html=1;container=1;recursiveResize=0;collapsible=0;shadow=0;glass=0;fillColor=#EBF1FD;strokeColor=#2563EB;strokeWidth=1.78;fontColor=#172033;fontFamily=Arial;fontSize=20;align=center;verticalAlign=middle;" vertex="1" parent="1" data-node="1" data-kind="entity" data-icon="lucide-cpu">
+          <mxGeometry as="geometry" x="223.0" y="77.0" width="170.0" height="140.0" />
+        </mxCell>
+        <mxCell id="icon-run" value="" style="shape=image;html=1;imageAspect=0;aspect=fixed;strokeColor=none;fillColor=none;connectable=0;image=data:image/svg+xml,%3C%21--%20%40license%20lucide-static%20v1.24.0%20-%20ISC%20--%3E%0A%3Csvg%0A%20%20class%3D%22lucide%20lucide-cpu%22%0A%20%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%0A%20%20width%3D%2224%22%0A%20%20height%3D%2224%22%0A%20%20viewBox%3D%220%200%2024%2024%22%0A%20%20fill%3D%22none%22%0A%20%20stroke%3D%22%232563EB%22%0A%20%20stroke-width%3D%222%22%0A%20%20stroke-linecap%3D%22round%22%0A%20%20stroke-linejoin%3D%22round%22%0A%3E%0A%20%20%3Cpath%20d%3D%22M12%2020v2%22%20%2F%3E%0A%20%20%3Cpath%20d%3D%22M12%202v2%22%20%2F%3E%0A%20%20%3Cpath%20d%3D%22M17%2020v2%22%20%2F%3E%0A%20%20%3Cpath%20d%3D%22M17%202v2%22%20%2F%3E%0A%20%20%3Cpath%20d%3D%22M2%2012h2%22%20%2F%3E%0A%20%20%3Cpath%20d%3D%22M2%2017h2%22%20%2F%3E%0A%20%20%3Cpath%20d%3D%22M2%207h2%22%20%2F%3E%0A%20%20%3Cpath%20d%3D%22M20%2012h2%22%20%2F%3E%0A%20%20%3Cpath%20d%3D%22M20%2017h2%22%20%2F%3E%0A%20%20%3Cpath%20d%3D%22M20%207h2%22%20%2F%3E%0A%20%20%3Cpath%20d%3D%22M7%2020v2%22%20%2F%3E%0A%20%20%3Cpath%20d%3D%22M7%202v2%22%20%2F%3E%0A%20%20%3Crect%20x%3D%224%22%20y%3D%224%22%20width%3D%2216%22%20height%3D%2216%22%20rx%3D%222%22%20%2F%3E%0A%20%20%3Crect%20x%3D%228%22%20y%3D%228%22%20width%3D%228%22%20height%3D%228%22%20rx%3D%221%22%20%2F%3E%0A%3C%2Fsvg%3E;" vertex="1" connectable="0" parent="node-run" data-icon-id="lucide-cpu" data-icon-family="lucide">
+          <mxGeometry as="geometry" x="66.8" y="12.0" width="36.4" height="36.4" />
+        </mxCell>
+        <mxCell id="label-run" value="&lt;b&gt;Run&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#5B6472&quot; style=&quot;font-size:18px&quot;&gt;Test and profile&lt;/font&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=top;spacing=0;connectable=0;fontColor=#172033;fontFamily=Arial;fontSize=20;" vertex="1" connectable="0" parent="node-run">
+          <mxGeometry as="geometry" x="12.0" y="56.4" width="146.0" height="73.6" />
+        </mxCell>
+        <mxCell id="node-freeze" value="" style="rounded=0;whiteSpace=wrap;html=1;container=1;recursiveResize=0;collapsible=0;shadow=0;glass=0;fillColor=#F1F2F5;strokeColor=#64748B;strokeWidth=1.78;fontColor=#172033;fontFamily=Arial;fontSize=20;align=center;verticalAlign=middle;" vertex="1" parent="1" data-node="1" data-kind="entity" data-icon="lucide-lock">
+          <mxGeometry as="geometry" x="432.0" y="77.0" width="142.0" height="140.0" />
+        </mxCell>
+        <mxCell id="icon-freeze" value="" style="shape=image;html=1;imageAspect=0;aspect=fixed;strokeColor=none;fillColor=none;connectable=0;image=data:image/svg+xml,%3C%21--%20%40license%20lucide-static%20v1.24.0%20-%20ISC%20--%3E%0A%3Csvg%0A%20%20class%3D%22lucide%20lucide-lock%22%0A%20%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%0A%20%20width%3D%2224%22%0A%20%20height%3D%2224%22%0A%20%20viewBox%3D%220%200%2024%2024%22%0A%20%20fill%3D%22none%22%0A%20%20stroke%3D%22%2364748B%22%0A%20%20stroke-width%3D%222%22%0A%20%20stroke-linecap%3D%22round%22%0A%20%20stroke-linejoin%3D%22round%22%0A%3E%0A%20%20%3Crect%20width%3D%2218%22%20height%3D%2211%22%20x%3D%223%22%20y%3D%2211%22%20rx%3D%222%22%20ry%3D%222%22%20%2F%3E%0A%20%20%3Cpath%20d%3D%22M7%2011V7a5%205%200%200%201%2010%200v4%22%20%2F%3E%0A%3C%2Fsvg%3E;" vertex="1" connectable="0" parent="node-freeze" data-icon-id="lucide-lock" data-icon-family="lucide">
+          <mxGeometry as="geometry" x="52.8" y="12.0" width="36.4" height="36.4" />
+        </mxCell>
+        <mxCell id="label-freeze" value="&lt;b&gt;Freeze&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#5B6472&quot; style=&quot;font-size:18px&quot;&gt;Select once&lt;/font&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=top;spacing=0;connectable=0;fontColor=#172033;fontFamily=Arial;fontSize=20;" vertex="1" connectable="0" parent="node-freeze">
+          <mxGeometry as="geometry" x="12.0" y="56.4" width="118.0" height="73.6" />
+        </mxCell>
+        <mxCell id="node-check" value="" style="rounded=0;whiteSpace=wrap;html=1;container=1;recursiveResize=0;collapsible=0;shadow=0;glass=0;fillColor=#F3EDFD;strokeColor=#7C3AED;strokeWidth=1.78;fontColor=#172033;fontFamily=Arial;fontSize=20;align=center;verticalAlign=middle;" vertex="1" parent="1" data-node="1" data-kind="entity" data-icon="lucide-circle-check">
+          <mxGeometry as="geometry" x="617.0" y="77.0" width="171.0" height="140.0" />
+        </mxCell>
+        <mxCell id="icon-check" value="" style="shape=image;html=1;imageAspect=0;aspect=fixed;strokeColor=none;fillColor=none;connectable=0;image=data:image/svg+xml,%3C%21--%20%40license%20lucide-static%20v1.24.0%20-%20ISC%20--%3E%0A%3Csvg%0A%20%20class%3D%22lucide%20lucide-circle-check%22%0A%20%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%0A%20%20width%3D%2224%22%0A%20%20height%3D%2224%22%0A%20%20viewBox%3D%220%200%2024%2024%22%0A%20%20fill%3D%22none%22%0A%20%20stroke%3D%22%237C3AED%22%0A%20%20stroke-width%3D%222%22%0A%20%20stroke-linecap%3D%22round%22%0A%20%20stroke-linejoin%3D%22round%22%0A%3E%0A%20%20%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%2210%22%20%2F%3E%0A%20%20%3Cpath%20d%3D%22m9%2012%202%202%204-4%22%20%2F%3E%0A%3C%2Fsvg%3E;" vertex="1" connectable="0" parent="node-check" data-icon-id="lucide-circle-check" data-icon-family="lucide">
+          <mxGeometry as="geometry" x="67.3" y="12.0" width="36.4" height="36.4" />
+        </mxCell>
+        <mxCell id="label-check" value="&lt;b&gt;Validate&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#5B6472&quot; style=&quot;font-size:18px&quot;&gt;Unseen cases&lt;/font&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=top;spacing=0;connectable=0;fontColor=#172033;fontFamily=Arial;fontSize=20;" vertex="1" connectable="0" parent="node-check">
+          <mxGeometry as="geometry" x="12.0" y="56.4" width="147.0" height="73.6" />
+        </mxCell>
+        <mxCell id="node-time" value="" style="rounded=0;whiteSpace=wrap;html=1;container=1;recursiveResize=0;collapsible=0;shadow=0;glass=0;fillColor=#F3EDFD;strokeColor=#7C3AED;strokeWidth=1.78;fontColor=#172033;fontFamily=Arial;fontSize=20;align=center;verticalAlign=middle;" vertex="1" parent="1" data-node="1" data-kind="entity" data-icon="lucide-timer">
+          <mxGeometry as="geometry" x="831.0" y="77.0" width="158.0" height="140.0" />
+        </mxCell>
+        <mxCell id="icon-time" value="" style="shape=image;html=1;imageAspect=0;aspect=fixed;strokeColor=none;fillColor=none;connectable=0;image=data:image/svg+xml,%3C%21--%20%40license%20lucide-static%20v1.24.0%20-%20ISC%20--%3E%0A%3Csvg%0A%20%20class%3D%22lucide%20lucide-timer%22%0A%20%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%0A%20%20width%3D%2224%22%0A%20%20height%3D%2224%22%0A%20%20viewBox%3D%220%200%2024%2024%22%0A%20%20fill%3D%22none%22%0A%20%20stroke%3D%22%237C3AED%22%0A%20%20stroke-width%3D%222%22%0A%20%20stroke-linecap%3D%22round%22%0A%20%20stroke-linejoin%3D%22round%22%0A%3E%0A%20%20%3Cline%20x1%3D%2210%22%20x2%3D%2214%22%20y1%3D%222%22%20y2%3D%222%22%20%2F%3E%0A%20%20%3Cline%20x1%3D%2212%22%20x2%3D%2215%22%20y1%3D%2214%22%20y2%3D%2211%22%20%2F%3E%0A%20%20%3Ccircle%20cx%3D%2212%22%20cy%3D%2214%22%20r%3D%228%22%20%2F%3E%0A%3C%2Fsvg%3E;" vertex="1" connectable="0" parent="node-time" data-icon-id="lucide-timer" data-icon-family="lucide">
+          <mxGeometry as="geometry" x="60.8" y="12.0" width="36.4" height="36.4" />
+        </mxCell>
+        <mxCell id="label-time" value="&lt;b&gt;Time&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#5B6472&quot; style=&quot;font-size:18px&quot;&gt;Paired runs&lt;/font&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=top;spacing=0;connectable=0;fontColor=#172033;fontFamily=Arial;fontSize=20;" vertex="1" connectable="0" parent="node-time">
+          <mxGeometry as="geometry" x="12.0" y="56.4" width="134.0" height="73.6" />
+        </mxCell>
+        <mxCell id="workflow-23" value="Development" style="text;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#2563EB;fontSize=23;fontStyle=1;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="9" y="10" width="382" height="30" />
+        </mxCell>
+        <mxCell id="workflow-24" value="" style="rect;strokeColor=none;fillColor=#2563EB;fillOpacity=100;rotation=0.00000;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="9.0" y="47.5" width="385.0" height="3" />
+        </mxCell>
+        <mxCell id="workflow-25" value="Selection" style="text;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#5B6472;fontSize=23;fontStyle=1;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="422" y="10" width="162" height="30" />
+        </mxCell>
+        <mxCell id="workflow-26" value="" style="rect;strokeColor=none;fillColor=#64748B;fillOpacity=100;rotation=0.00000;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="432.0" y="47.5" width="142.0" height="3" />
+        </mxCell>
+        <mxCell id="workflow-27" value="Independent assessment" style="text;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#7C3AED;fontSize=23;fontStyle=1;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="617" y="10" width="372" height="30" />
+        </mxCell>
+        <mxCell id="workflow-28" value="" style="rect;strokeColor=none;fillColor=#7C3AED;fillOpacity=100;rotation=0.00000;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="617.0" y="47.5" width="373.0" height="3" />
+        </mxCell>
+        <mxCell id="workflow-29" value="Errors, tests and timing within budget" style="text;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#2563EB;fontSize=18;fontStyle=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1" y="279" width="399" height="30" />
+        </mxCell>
+        <mxCell id="workflow-30" value="Reject failures before timing" style="text;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#172033;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="610" y="249" width="385" height="30" />
+        </mxCell>
+        <mxCell id="workflow-31" value="No feedback to the search policy" style="text;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#5B6472;fontSize=18;fontStyle=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="610" y="280" width="385" height="30" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

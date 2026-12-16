@@ -1,0 +1,121 @@
+\section{Finding a result}\label{app:guide}
+In the \hyperref[app:index]{chronological index}, click a title to open the version examined or a bracketed number to reach its reference. The same three-digit numbers appear in \texttt{exports/panorama.pdf} and \texttt{results/atlas.csv}. The R and S keys identify rows in \texttt{data/matrix.csv}. For example, row S0504 (entry 171) points to the table of witnessed mutants. Dates are arXiv submission dates except for S0722 (Crossref issue) and R073 (proceedings year).
+
+\paragraph{Reading the index.}
+Role distinguishes optimizers, benchmarks, verification, analysis, supporting tools and context. Only optimizers have entries in the remaining columns. Edit gives the broadest decision the agent makes. Timer records the furthest endpoint measured. App.\ covers complete applications, including model training and decoding. Service requires request-level timing. Fixed indicates no weight fitting, Fitted includes non-policy learning and Policy covers reward or preference optimization. The matrix codes App.\ as \texttt{model} and Policy as \texttt{rl}.
+
+\paragraph{From report to experiment.}
+The file \texttt{data/witness.tsv} traces the nine optimizers with three positive flags and the benchmark S0484. The four rows in \texttt{data/hardware.tsv} compare independent generations and cannot identify which tasks failed. Of the 29 policy studies in \texttt{data/ranking\_screen.tsv}, four qualify. With KernelBench they contribute 36 configurations at three levels against two references, giving 216 rates. The rates alone cannot recover task-level uncertainty.
+
+\section{Selection and version control}
+\paragraph{Electronic retrieval.}
+The file \texttt{data/queries.tsv} records URLs, caps and counts for 16 December 2026. Four arXiv queries returned 518, 96, 105 and 39 records. Crossref and Hugging Face used the same five strings. OpenReview queries included benchmark names and generation or optimization terms. The ledger \texttt{data/retrieval.tsv} retains 2,044 hits. The first match records the decision. Duplicates share the report key. The analysis uses this ledger because rankings and metadata can change.
+
+\paragraph{Exclusion decisions.}
+After the metadata screen, 14 full texts failed selection. Individual reasons and page pointers accompany their identifiers. The 17 reports in \texttt{results/unretrieved.csv} comprise two DOI records and 15 OpenReview submissions. Access to the complete report, including methods and results, was required for inclusion. Search-index passages revealed relevant work on communication in \href{https://openreview.net/pdf/b1f965d99dc4c0341f70248f27b0e3dc29ce4f51.pdf}{ParallelKernelBench} (S1095, Fig.~1 and pp.~6--7), architecture-specific guidance in \href{https://openreview.net/pdf/b635c08f50c0b6b899b8847fd4078ce6d74699ec.pdf}{Hawkeye} (S1084, Tables~2--3) and synthetic tasks for training in \href{https://openreview.net/pdf/531aefb04667f0f9d96ef29ad7f36d91029b8c6c.pdf}{SynKer} (S1083, overview and Table~4). These are priorities for a future retrieval update. No policy, benchmark score or study count was inferred from the fragments.
+
+\paragraph{Coding.}
+For five fields we computed agreement $(p_o-p_e)/(1-p_e)$ before adjudication. Here $p_o$ is observed agreement and $p_e$ sums the products of the two marginal shares for each category. The two recoding files, seven discrepancies, separate input check (\texttt{data/holdout.tsv}) and \texttt{results/recoding.csv} concern only the original 79 optimizers. The application rule includes LULESH, record-replay tuning and stochastic variational calculations (S0460, S0465, S0544). Restricting endpoints to machine learning excludes five timings while retaining the denominator.
+
+\paragraph{Engineering sources.}
+The file \texttt{data/industry.tsv} preserves Chinese titles, WeChat links, accessible copies and limitations. We identify a publisher's retrospective when the original was inaccessible. Reposts use the dated copy and contribute no independent measurements. The script \texttt{verify\_snapshots.py} checks collection and Ultrafast-Bench data against pinned revisions.
+
+\clearpage
+\section{Evidence for the arrows in Figure~1}\label{app:edges}
+Each row links two papers and specifies what the later one used or examined. The page numbers link to the cited passage in the version recorded in the study matrix. The source file \texttt{data/lineage.tsv} identifies the same papers by their persistent record keys.
+
+\begingroup\small
+\renewcommand{\arraystretch}{1.12}
+\noindent\begin{tabularx}{\linewidth}{@{}p{.31\linewidth} >{\raggedright\arraybackslash}X@{}}
+\toprule
+Earlier and later work & What the later paper reports \\ \midrule
+\tabinput{results/lineage}
+\bottomrule
+\end{tabularx}\par
+\endgroup
+
+\paragraph{Why some branches have no arrow.}
+EngineTailor \cite{R005} and RSInfer \cite{R003} both change the serving engine. The former designs a small engine for a specific deployment. The latter changes code in a running engine. Their shared branch identifies a common scope. It leaves open whether one informed the other. The tree omits cross-links such as the direct contribution of ThunderKittens to SyclKittens, which the third row records.
+
+\clearpage
+\section{Affiliations of the works in Figure~1}\label{app:institutions}
+Each title links to the first page of the version used. We list institutions or teams in byline order, with author footnotes recorded separately. The two CUDA reports credit the Ornith Team. The figure groups FAIR with Meta. Funding and acknowledgments do not count as affiliations.
+
+\begingroup\small
+\renewcommand{\arraystretch}{1.04}
+\noindent\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{.33\linewidth} >{\raggedright\arraybackslash}X@{}}
+\toprule
+Work and record key & Author affiliations or team \\ \midrule
+\tabinput{results/affiliations}
+\bottomrule
+\end{tabularx}\par
+\endgroup
+
+\clearpage
+\section{Scope definitions, replication and time coverage}\label{app:protocol}
+\begin{table}[h]
+\centering\small
+\caption{Intervention scopes and the failure modes they expose. Scope follows what the optimizer can change. Timing endpoints are assigned separately.}
+\label{tab:scope}
+\begin{tabularx}{\linewidth}{@{}p{.14\linewidth}*{3}{>{\raggedright\arraybackslash}X}@{}}
+\toprule Scope & Decision delegated & Invariant to preserve & Useful observation \\
+\midrule
+Knobs & Tile, swizzle or policy for a fixed template & Resource limits and legal layout & Compiled schedule, cache behavior and shape sweep \\
+Kernel & Source, tile program, assembly or an isolated operator chain & Numerical contract, masks, aliasing, launch interface & Reference outputs and counters for the emitted binary \\
+Graph & Fusion boundaries, lifetimes, inter-kernel communication & Global dependencies, collective order and shape propagation & Timeline with waits and exposed communication \\
+Engine & Runtime state, batching, precision policy or code across the stack & Request semantics, memory limits and service quality & Full requests at specified load, traffic and latency targets \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+
+\paragraph{Independent replication.}
+The packet supplies titles and versioned links under random case codes. It withholds the existing labels, selection reasons, strata and evidence locations. Readers record the broadest legal edit and the furthest measured endpoint separately and cite the evidence for each judgment.
+
+\paragraph{Sampling and estimation.}
+In the 39-paper packet we allocate one place to each occupied scope by endpoint cell in the 81 additions. The remaining places up to 27 follow cell size after that allocation, using largest remainders. Draws within cells are uniform without replacement. We also include all nine joint positives and four boundary cases concerning fusion, sparse layouts and untimed programs. Each report appears once. For the 27 probability cases, a report in cell $h$ has weight $N_h/n_h$. Weighted agreement and Cohen's $\kappa$ use the resulting estimated joint distribution. Targeted additions receive no weight. The initial judgments must be retained before adjudication. No human ratings enter the results reported here. Agreement measures reproducibility under this codebook.
+\begin{table}[h]
+\centering\small
+\caption{Optimizer reports by first source date. Each group of four columns sums to $n$ independently. The last quarter ends on 16 December 2026. Only a proceedings year is available for R073.}
+\label{tab:quarters}
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.08}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lr*{8}{r}@{}}
+\toprule
+& & \multicolumn{4}{c}{Edit scope} & \multicolumn{4}{c}{Timing endpoint} \\
+\cmidrule(lr){3-6}\cmidrule(l){7-10}
+Period & $n$ & Knobs & Kernel & Graph & Engine & None & Local & App. & Service\\ \midrule
+\tabinput{results/quarters}
+\bottomrule
+\end{tabular*}
+\end{table}
+\clearpage
+\section{Retrieval diagnostics and sensitivity calculations}\label{app:robust}
+\paragraph{Which vocabulary was missed?}
+We joined every seed report to the unfiltered query ledger by record key. Of the 48 unmatched reports, one has a proceedings record only. Among the remaining 47, a literal screen of the first arXiv title query found the model or agent terms alone in 21 titles, the kernel or hardware terms alone in 12, and neither group in 14. The query required both groups. We used whole words, ignoring case. A separate search for the string \emph{megakernel} accepted a space or hyphen between its parts. All five seed titles containing the whole words Ascend, Metal or TPU (including plurals) were recovered. These tests describe the titles. They do not reconstruct database ranking or stemming. The files \texttt{results/seed\_overlap.csv} and \texttt{results/retrieval\_sensitivity.csv} give the matches and the restricted map.
+
+\paragraph{Ultrafast-Bench snapshot.}
+The task revision \texttt{386cc82} and site revision \texttt{511f554} fix the public run definitions. The starter times in milliseconds below define $b_j$. Each of the four tiers has weight $1/4$. The public geometric score is $G=(\prod_j b_j/t_j)^{1/4}$. The site's separate conversion $\widetilde V=(1/4)\sum_j 3500/t_j$ assumes 3.5 accepted tokens per round. It is not a direct count of tokens. The site includes 16 primary records and seven additional effort settings. The display selector retains the highest eligible score for each model and harness, changing Opus 5.5 from 1.496 to 1.541. We excluded the separate 24-hour runs and the client-timed human comparison.
+
+\begin{table}[h]
+\centering\small
+\caption{Selected primary records in Ultrafast-Bench. Four tier times in milliseconds per round. $G$ and equivalent tokens/s use unrounded inputs. The site discloses a T1.4 waiver for the eight-hour Astra result marked with an asterisk.}
+\label{tab:ub}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+& \multicolumn{4}{c}{Time per round (ms) by context length (tokens)} & \multicolumn{2}{c}{Derived metrics} \\
+\cmidrule(lr){2-5}\cmidrule(l){6-7}
+Candidate & 1,242 & 8,192 & 32,768 & 131,072 & Score $G$ & Equiv.\ tokens/s $\widetilde{V}$ \\
+\midrule
+\tabinput{results/tiers}
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\paragraph{Validation boundary.}
+The four-way tensor-parallel runtime uses five draft rows and six verification rows. Tests include block error, cache updates, teacher-forced distribution checks and a T1.4 comparison between production and eager token commitments. The site marks the eight-hour Astra run with a T1.4 waiver. When a hidden report is present, public arithmetic cannot establish hidden acceptance or reward. See the pinned versions and \texttt{verify\_snapshots.py} in the archive.
+
+\paragraph{Grouped weights.}
+Write $d_s,d_\ell$ for the mean log time ratios within the short and long pairs. The score gap is $(1-w)d_s+w d_\ell$. Opposite signs give the crossover $w=d_s/(d_s-d_\ell)$. The primary values for Astra relative to Fable are $-0.003327$ and $0.003514$. The other two crossings are Opus 5.5 versus Kimi K3.1 Pro at 0.864 and versus Hy4 at 0.920. Under unrestricted weights the two additional reversible pairs appear in the article's final figure.
+
+\input{results/catalogue}

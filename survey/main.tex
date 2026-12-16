@@ -1,0 +1,34 @@
+\documentclass[10pt,letterpaper]{article}
+\input{preprint}
+\hypersetup{pdftitle={\SurveyTitle: \SurveySubtitle}}
+\newcommand{\fast}{\mathrm{fast}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\code}[1]{\texttt{#1}}
+\newcommand{\paperfig}[3]{\begin{figure}[tbp]\centering\BeginAccSupp{method=pdfstringdef,unicode,Alt={\csname desc#1\endcsname}}%
+\includegraphics[width=\linewidth]{figures/#1.pdf}\EndAccSupp{}\caption{#2}\label{#3}\end{figure}}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcommand{\topp}{\small\renewcommand{\arraystretch}{1.12}}
+\newcommand{\descworkflow}{A controller proposes and evaluates programs using a development loop. After selection, a separate evaluation checks and times the chosen program.}
+\newcommand{\descscopes}{Four attention examples illustrate tile width, a pipeline overlapping loads and updates, fusion of three operations, and replacement of a completed request in a batch.}
+\newcommand{\desccoverage}{A matrix crosses the scope of the edit with the furthest measured endpoint. The largest group edits kernels and reports local timings. Separate bars count platform and language mentions. Of 160 reports, 118 name NVIDIA hardware and 78 mention CUDA.}
+\newcommand{\descbaseline}{The rates for Opus and Gemini fall from 97 and 91 percent to 69 and 76 percent, respectively. The order reverses. A table counts all such changes by study and margin.}
+\newcommand{\descfeedback}{Nine paired comparisons of history and execution with and without profiling. The extra feedback increases six reported rates and reduces three.}
+\newcommand{\descserving}{A four by six matrix of signed request latency reductions. The only slowdown occurs at batch cap 32 and length 64. The largest reduction is at that same cap and length 128.}
+\newcommand{\desccontexts}{Astra wins both short tiers and Fable both long tiers. The order changes near equal weights. Only five of the 120 primary pairs admit a reversal with arbitrary context weights.}
+\newcommand{\desclineage}{A tree shows HPC comparisons, tile libraries, program search, shared benchmarks, megakernels and serving engines. Italic labels give affiliations. CUDA-L1 and CUDA-L2 both credit the Ornith Team. RSInfer lists HKUST and Alibaba, while FleetRSI lists Xiaohongshu, Shanghai Jiao Tong and Peking University. Three dashed arrows connect KernelBench tasks to Kevin, CUDA-L1 and AI CUDA Engineer. CUDA-L2 adapts CUDA-L1. KernelBench-Verified changes the tests, which Measuring the Checker audits. In serving, FleetRSI adopts live updates from RSInfer.}
+\begin{document}
+\titleblock{\SurveyTitle}{\SurveySubtitle}
+\input{abstract}
+\begin{center}\small\sffamily
+\href{\Collection}{Paper collection}\quad$\cdot$\quad
+\hyperref[fig:lineage]{Research lineages}\quad$\cdot$\quad
+\hyperref[tab:representatives]{30 systems}\quad$\cdot$\quad
+\hyperref[app:index]{Index of 256 reports}\quad$\cdot$\quad
+\hyperref[sec:ub]{Ultrafast-Bench}
+\end{center}
+\input{article}
+\clearpage
+\appendix
+\input{evidence}
+\referencessection
+\end{document}

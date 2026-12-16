@@ -1,0 +1,37 @@
+id,policy,L1_pp,L2_pp,L3_pp
+R119,GPT-4o,14.0,-1.0,4.0
+R119,OpenAI o1,18.0,-5.0,-8.0
+R119,DeepSeek V3,14.0,-2.0,-6.0
+R119,DeepSeek R1,26.0,1.0,0.0
+R119,Claude 3.5 Sonnet,19.0,-5.0,0.0
+R119,Llama 3.1 70B,8.0,0.0,0.0
+R119,Llama 3.1 405B,13.0,0.0,-2.0
+R064,AutoTriton,-6.0,-2.0,-8.0
+R064,GPT-5.2,0.0,-12.0,-8.0
+R064,Claude-Sonnet-4.5,0.0,-7.0,0.0
+R064,DeepSeek-R1,-1.0,-7.0,0.0
+R064,Qwen-3-Coder-480B,-4.0,-13.0,0.0
+R064,AutoTriton (search),-6.0,-13.0,-28.0
+R064,Claude-Sonnet-4.5 (search),-11.0,-26.0,-34.0
+R064,DRTriton,-5.0,-36.0,-20.0
+R066,Seed1.6,-12.0,-24.0,-10.0
+R066,GLM 4.6,-25.0,-32.0,-14.0
+R066,Kimi K2,-17.0,-25.0,-6.0
+R066,Gemini 3 Pro,-18.0,-15.0,-24.0
+R066,Claude Opus 4.5,-16.0,-28.0,-32.0
+R066,CUDA Agent,-2.0,0.0,-4.0
+R067,GPT-5,-0.9,-24.6,-7.0
+R067,Claude-4.5-Sonnet,-5.5,-29.5,-9.0
+R067,Dr. Kernel 8B,0.1,-25.4,-3.6
+R067,Dr. Kernel 14B,-2.5,-25.7,0.4
+R078,Kimi K2.6,-4.5,-0.1,-0.2
+R078,GLM-5.1,-8.3,-0.2,-1.0
+R078,DeepSeek-V4-Pro,-5.5,-0.2,0.0
+R078,DeepSeek-V4-ProMax,-6.6,0.0,-0.2
+R078,Claude Opus 4.7,-10.5,-0.1,-0.5
+R078,Qwen3.5-9B,-0.9,-0.2,0.0
+R078,Qwen3.6-27B,-4.7,0.0,0.0
+R078,MusaCoder 9B-SFT,-0.9,-0.2,0.0
+R078,MusaCoder 9B-RL,-4.8,-0.4,-0.3
+R078,MusaCoder 27B-SFT,-4.5,-0.8,-0.3
+R078,MusaCoder 27B-RL,-12.9,-1.5,-0.2

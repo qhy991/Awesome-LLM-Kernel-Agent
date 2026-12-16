@@ -1,0 +1,59 @@
+% Shared typesetting and publication metadata
+\usepackage[letterpaper,textwidth=456pt,textheight=662pt,headheight=14pt,headsep=18pt,footskip=24pt,centering]{geometry}
+\usepackage{amsmath,amssymb,unicode-math}
+\setmathfont[Scale=MatchUppercase]{LibertinusMath-Regular.otf}
+\setmathfont{latinmodern-math.otf}[range={cal}]
+\usepackage[tt=false]{libertine}
+\setmonofont[StylisticSet=3,BoldFont=Inconsolatazi4-Bold.otf]{Inconsolatazi4-Regular.otf}
+\usepackage{graphicx,booktabs,tabularx,xcolor,fancyhdr,caption}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[unicode,colorlinks,bookmarksnumbered]{hyperref}
+\usepackage{accsupp}
+\definecolor{ink}{HTML}{16233A}
+\definecolor{link}{HTML}{155793}
+\definecolor{muted}{HTML}{44566B}
+\newcommand{\SurveyTitle}{From Kernel Synthesis to Serving Performance}
+\newcommand{\SurveySubtitle}{A Survey of LLM Kernel Agents and Their Evaluation}
+\newcommand{\FirstAuthor}{Haiyan Qin}
+\newcommand{\SecondAuthor}{Wang Kang}
+\newcommand{\SurveyAuthors}{\FirstAuthor{} and \SecondAuthor}
+\newcommand{\SurveyInstitution}{Beihang University}
+\newcommand{\Collection}{https://github.com/qhy991/Awesome-LLM-Kernel-Agent}
+\hypersetup{pdfauthor={\SurveyAuthors},pdfsubject={LLM kernel agents, accelerator optimization and inference serving},
+ pdfkeywords={kernel generation, GPU, program synthesis, large language models, inference serving},
+ linkcolor=link,citecolor=link,urlcolor=link,pdfstartview=FitH}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{muted}\SurveyTitle}
+\fancyhead[R]{\small\sffamily\color{muted}\SurveyAuthors}
+\fancyfoot[C]{\small\sffamily\thepage}
+\renewcommand{\headrulewidth}{.3pt}
+\newcommand{\byline}{\par\vspace{11pt}{\large\FirstAuthor\qquad\SecondAuthor\par}
+ \vspace{3pt}\SurveyInstitution\par}
+\newcommand{\titleblock}[2]{%
+  \thispagestyle{plain}
+  \begin{center}
+   {\sffamily\bfseries\color{ink}\fontsize{21}{25}\selectfont #1\par}
+   \vspace{4pt}{\sffamily\color{ink}\fontsize{15}{19}\selectfont #2\par}
+   \byline
+  \end{center}}
+\captionsetup{font=small,labelfont=bf,labelsep=period}
+\captionsetup[table]{position=top}
+\renewcommand{\figurename}{Fig.}
+\setlength{\bibsep}{3pt plus .4pt}
+\renewcommand{\bibfont}{\small\raggedright}
+\setcounter{tocdepth}{2}
+\setlength{\emergencystretch}{1.5em}
+\setlength{\parindent}{1.2em}
+\setlength{\textfloatsep}{14pt plus 2pt minus 2pt}
+\raggedbottom
+\makeatletter
+\newcommand{\tabinput}[1]{\@@input #1.tex }
+\makeatother
+\newcommand{\referencessection}{%
+ \clearpage\phantomsection\pdfbookmark[1]{References}{bibliography}
+ \bibliographystyle{ACM-Reference-Format}\bibliography{references}}
+
+\newcommand{\indexlegend}{\noindent\footnotesize
+\hyperref[app:guide]{Reading the index}\quad
+$B$ optimized comparator\quad $D$ multiple hardware targets\quad $H$ separate correctness inputs\\
+Y documented\quad -- unconfirmed\quad $\cdot$ inapplicable\qquad Titles link to sources. Brackets link to references.\par}

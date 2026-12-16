@@ -1,0 +1,4 @@
+reference,tests,geomean_speedup
+FP32,standard,1.67
+TF32,standard,0.88
+TF32,hidden,0.85

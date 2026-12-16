@@ -1,0 +1,13 @@
+group,n,comparator,device,holdout,integrated,service,replay,BDH
+All,160,93,59,19,30,16,5,9
+Knobs,2,1,0,0,0,0,0,0
+Kernel,125,63,40,11,9,3,0,5
+Graph,18,15,10,3,6,2,0,1
+Engine,15,14,9,5,15,11,5,3
+Fixed LM,122,78,54,16,28,15,5,9
+Fitted,9,0,0,3,0,0,0,0
+Policy,29,15,5,0,2,1,0,0
+No timing,7,0,0,1,0,0,0,0
+Local,123,67,40,10,0,0,0,3
+Application,14,10,9,3,14,0,0,2
+Service,16,16,10,5,16,16,5,4

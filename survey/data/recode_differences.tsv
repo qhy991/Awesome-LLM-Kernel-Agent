@@ -1,0 +1,8 @@
+id	field	original	recoded	recommended	pages	rationale
+R024	multi	NR	Y	Y	p. 25 Table 4	The appendix reports generated forward and backward kernels on H100, RTX 4090, and A6000.
+R024	strong	NR	Y	Y	p. 25 Table 4	Torch Compile is timed separately from Torch Native, including RMSNorm forward on three devices.
+R061	multi	NA	NR	NA	pp. 6-7, 18	The supervised ablation reports correctness without a candidate runtime. Device replication is inapplicable.
+R061	strong	NA	NR	NA	pp. 6-7, 18	The supervised ablation reports correctness without a candidate runtime. Runtime comparators are inapplicable.
+R088	scope	kernel	graph	graph	pp. 5, 11-14	Xe-Forge can choose a separate fusion pass combining distinct kernels. Its Arc Pro B70 example merges a post-BMM reduction chain.
+R092	multi	NA	NR	NA	pp. 6-7	The reported correctness and coverage results lack candidate timing. Device replication is inapplicable.
+R092	strong	NA	NR	NA	pp. 6-7	The reported correctness and coverage results lack candidate timing. Runtime comparators are inapplicable.

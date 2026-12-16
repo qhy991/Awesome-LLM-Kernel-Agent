@@ -6,11 +6,21 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Last Updated](https://img.shields.io/badge/Last%20Updated-December%202026-blue.svg)](https://github.com/qhy991/Awesome-LLM-Kernel-Agent)
+[![Survey PDF](https://img.shields.io/badge/Survey-PDF-155793.svg)](survey/main.pdf)
 [![Papers](https://img.shields.io/badge/Papers-134+-green.svg)](#-研究论文)
 
 **[English README](README.md) · [论文](#-研究论文) · [全景图](#-全景图) · [基准](#-数据集与基准) · [工具](#-开源工具与框架) · [贡献](#-贡献指南)**
 
 </div>
+
+## 📘 [综述预印本｜从内核生成到推理服务性能](survey/main.pdf)
+
+**From Kernel Synthesis to Serving Performance · A Survey of LLM Kernel Agents and Their Evaluation**<br>
+Haiyan Qin、Wang Kang · 北京航空航天大学 · 2026 年 12 月 16 日
+
+内核跑得更快，用户能更早收到响应吗？我们在本合集基础上补充检索了四个文献来源，梳理了 **256 篇研究**，横向比较了 **30 个代表系统**。在 125 篇只修改内核的研究中，仅有 9 篇测量了完整应用或服务的性能。
+
+**[阅读英文 PDF](survey/main.pdf) · [浏览 256 篇索引](survey/results/atlas.csv) · [离线筛选器（ZIP）](https://github.com/qhy991/Awesome-LLM-Kernel-Agent/raw/refs/heads/main/survey/exports/study-index.zip) · [技术演进树](survey/figures/lineage.pdf) · [全景海报](survey/exports/panorama.pdf) · [数据与复现代码](survey/)**
 
 ## 📖 简介
 
@@ -778,7 +788,7 @@ cd llm_kernel_agent_landscape && make svg pptx drawio
 
 ## 📄 引用
 
-若本仓库对你的研究有帮助，欢迎引用：
+引用预印本或研究数据时，请使用[综述的 BibTeX 条目](survey/README.md#cite-the-survey)。引用论文合集时，请使用以下条目。
 
 ```bibtex
 @misc{awesome-llm-kernel-agent,
@@ -796,7 +806,7 @@ cd llm_kernel_agent_landscape && make svg pptx drawio
 
 [![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
 
-本项目采用 [Creative Commons Zero v1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/) 许可证。
+本论文合集采用 [Creative Commons Zero v1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/) 许可证。
 
 ---
 

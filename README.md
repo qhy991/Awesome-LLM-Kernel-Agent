@@ -6,11 +6,21 @@ Research on **LLM-generated accelerator kernels** for CUDA, Triton, HIP, Metal, 
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Last Updated](https://img.shields.io/badge/Last%20Updated-December%202026-blue.svg)](https://github.com/qhy991/Awesome-LLM-Kernel-Agent)
+[![Survey PDF](https://img.shields.io/badge/Survey-PDF-155793.svg)](survey/main.pdf)
 [![Papers](https://img.shields.io/badge/Papers-134+-green.svg)](#-research-papers)
 
 **[中文 README](README.zh-CN.md) · [Papers](#-research-papers) · [Maps](#-landscape-map) · [Benchmarks](#-datasets-and-benchmarks) · [Tools](#-open-source-tools--frameworks) · [Contribute](#-contributing)**
 
 </div>
+
+## 📘 [From Kernel Synthesis to Serving Performance](survey/main.pdf)
+
+**A Survey of LLM Kernel Agents and Their Evaluation**<br>
+Haiyan Qin and Wang Kang · Beihang University · Preprint · 16 December 2026
+
+When does a faster kernel help users get a response sooner? We extended this collection with searches across four sources to study **256 reports** and compare **30 representative systems**. Of 125 studies that restrict edits to kernels, only nine measure a full application or service.
+
+**[Read the PDF](survey/main.pdf) · [Browse 256 studies](survey/results/atlas.csv) · [Offline explorer (ZIP)](https://github.com/qhy991/Awesome-LLM-Kernel-Agent/raw/refs/heads/main/survey/exports/study-index.zip) · [Research tree](survey/figures/lineage.pdf) · [Timeline poster](survey/exports/panorama.pdf) · [Data and code](survey/)**
 
 ## 📖 Introduction
 
@@ -776,7 +786,7 @@ We welcome contributions! If you know of a paper, tool, or resource that should 
 
 ## 📄 Citation
 
-If you find this repository useful for your research, please consider citing:
+For the preprint and study data, use the [survey citation](survey/README.md#cite-the-survey). For the curated collection, use the following entry.
 
 ```bibtex
 @misc{awesome-llm-kernel-agent,
@@ -784,7 +794,7 @@ If you find this repository useful for your research, please consider citing:
   title = {Awesome LLM Kernel Agent: A Curated Collection of LLM-Driven GPU Kernel Generation Research},
   year = {2025},
   publisher = {GitHub},
-  url = {https://github.com/qhy991/Awsome-LLM-Kernel-Agent}
+  url = {https://github.com/qhy991/Awesome-LLM-Kernel-Agent}
 }
 ```
 
@@ -794,7 +804,7 @@ If you find this repository useful for your research, please consider citing:
 
 [![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
 
-This work is licensed under a [Creative Commons Zero v1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/) license.
+The curated list is licensed under a [Creative Commons Zero v1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/) license.
 
 ---
 

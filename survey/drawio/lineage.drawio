@@ -1,0 +1,648 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="26.0.0" type="device" data-title="Lineages of LLM kernel research" data-description="Branches separate research themes, technical reuse and evaluation on common tasks." data-claim="Evaluation tasks travel across methods. Only some branches describe technical inheritance." data-column="double" data-width-mm="178.0" data-academic-style-version="3" data-minimum-text-pt="7" data-semantic-colors="#2563EB,#7C3AED,#B45309,#15803D" data-semantic-color-count="4" data-paper-palette-bound="1" data-paper-palette-schema="1" data-paper-palette-id="academic-paper-default-v1" data-paper-palette-sha256="f5780d3950c241abcf8cade403cd48b3124925a4f6e2b42db19962728b991db1" data-paper-palette-status="frozen" data-paper-id="kernel-agents-survey" data-icon-families="" data-icon-family-count="0">
+  <diagram id="lineage-1" name="Technical lineages">
+    <mxGraphModel dx="1000" dy="1185" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="1185" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="canvas-bounds" value="" style="rect;html=1;fillColor=#FFFFFF;strokeColor=none;pointerEvents=0;movable=0;resizable=0;connectable=0;" vertex="1" connectable="0" parent="1" data-canvas-boundary="1">
+          <mxGeometry as="geometry" x="0.0" y="0.0" width="1000.0" height="1185" />
+        </mxCell>
+        <mxCell id="root-upper" value="" style="edgeStyle=none;html=0;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=none;endSize=4.0;endFill=1;startArrow=none;strokeColor=#172033;strokeWidth=3;exitX=0.5;exitY=0;exitPerimeter=1;entryX=0.5;entryY=1;entryPerimeter=1;" edge="1" parent="1" source="root" target="upper" data-relation="theme">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="upper-top" value="" style="edgeStyle=none;html=0;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=none;endSize=4.0;endFill=1;startArrow=none;strokeColor=#172033;strokeWidth=3;exitX=0.5;exitY=0;exitPerimeter=1;entryX=0.5;entryY=1;entryPerimeter=1;" edge="1" parent="1" source="upper" target="top" data-relation="theme">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="top-tiles" value="" style="edgeStyle=none;html=0;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=none;endSize=4.0;endFill=1;startArrow=none;strokeColor=#2563EB;strokeWidth=3;exitX=1;exitY=0.5;exitPerimeter=1;entryX=0;entryY=0.5;entryPerimeter=1;" edge="1" parent="1" source="top" target="tiles" data-relation="theme">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="top-hpc" value="" style="edgeStyle=none;html=0;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=none;endSize=4.0;endFill=1;startArrow=none;strokeColor=#172033;strokeWidth=3;exitX=0.5;exitY=0;exitPerimeter=1;entryX=0;entryY=0.5;entryPerimeter=1;" edge="1" parent="1" source="top" target="hpc" data-relation="theme">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="132" y="101.11" />
+              <mxPoint x="132" y="49.14" />
+              <mxPoint x="178" y="49.14" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hpc-S0457" value="" style="edgeStyle=none;html=0;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=none;endSize=4.0;endFill=1;startArrow=none;strokeColor=#172033;strokeWidth=2.7;exitX=1;exitY=0.5;exitPerimeter=1;entryX=0;entryY=0.5;entryPerimeter=1;" edge="1" parent="1" source="hpc" target="S0457" data-relation="theme">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="S0457-R135" value="" style="edgeStyle=none;html=0;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=block;endSize=4.0;endFill=1;startArrow=none;strokeColor=#172033;strokeWidth=2.7;exitX=1;exitY=0.5;exitPerimeter=1;entryX=0;entryY=0.5;entryPerimeter=1;" edge="1" parent="1" source="S0457" target="R135" data-relation="adaptation">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="upper-search" value="" style="edgeStyle=none;html=0;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=none;endSize=4.0;endFill=1;startArrow=none;strokeColor=#B45309;strokeWidth=3;exitX=1;exitY=0.5;exitPerimeter=1;entryX=0;entryY=0.5;entryPerimeter=1;" edge="1" parent="1" source="upper" target="search" data-relation="theme">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="root-lower" value="" style="edgeStyle=none;html=0;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=none;endSize=4.0;endFill=1;startArrow=none;strokeColor=#172033;strokeWidth=3;exitX=0.5;exitY=1;exitPerimeter=1;entryX=0.5;entryY=0;entryPerimeter=1;" edge="1" parent="1" source="root" target="lower" data-relation="theme">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="lower-service" value="" style="edgeStyle=none;html=0;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=none;endSize=4.0;endFill=1;startArrow=none;strokeColor=#2563EB;strokeWidth=3;exitX=0.5;exitY=1;exitPerimeter=1;entryX=0;entryY=0.5;entryPerimeter=1;" edge="1" parent="1" source="lower" target="service" data-relation="theme">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="132" y="976.18" />
+              <mxPoint x="132" y="1024.38" />
+              <mxPoint x="188" y="1024.38" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lower-mega" value="" style="edgeStyle=none;html=0;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=none;endSize=4.0;endFill=1;startArrow=none;strokeColor=#7C3AED;strokeWidth=3;exitX=1;exitY=0.5;exitPerimeter=1;entryX=0;entryY=0.5;entryPerimeter=1;" edge="1" parent="1" source="lower" target="mega" data-relation="theme">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="mega-R137" value="" style="edgeStyle=none;html=0;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=none;endSize=4.0;endFill=1;startArrow=none;strokeColor=#7C3AED;strokeWidth=2.7;exitX=1;exitY=0.5;exitPerimeter=1;entryX=0;entryY=0.5;entryPerimeter=1;" edge="1" parent="1" source="mega" target="R137" data-relation="theme">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="302" y="836.32" />
+              <mxPoint x="333" y="836.32" />
+              <mxPoint x="376" y="762.62" />
+              <mxPoint x="409" y="762.62" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mega-R027" value="" style="edgeStyle=none;html=0;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=none;endSize=4.0;endFill=1;startArrow=none;strokeColor=#7C3AED;strokeWidth=2.7;exitX=1;exitY=0.5;exitPerimeter=1;entryX=0;entryY=0.5;entryPerimeter=1;" edge="1" parent="1" source="mega" target="R027" data-relation="theme">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="302" y="836.32" />
+              <mxPoint x="333" y="836.32" />
+              <mxPoint x="376" y="836.32" />
+              <mxPoint x="409" y="836.32" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mega-R136" value="" style="edgeStyle=none;html=0;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=none;endSize=4.0;endFill=1;startArrow=none;strokeColor=#7C3AED;strokeWidth=2.7;exitX=1;exitY=0.5;exitPerimeter=1;entryX=0;entryY=0.5;entryPerimeter=1;" edge="1" parent="1" source="mega" target="R136" data-relation="theme">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="302" y="836.32" />
+              <mxPoint x="333" y="836.32" />
+              <mxPoint x="376" y="910.03" />
+              <mxPoint x="409" y="910.03" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tiles-R148" value="" style="edgeStyle=none;html=0;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=none;endSize=4.0;endFill=1;startArrow=none;strokeColor=#2563EB;strokeWidth=2.7;exitX=1;exitY=0.5;exitPerimeter=1;entryX=0;entryY=0.5;entryPerimeter=1;" edge="1" parent="1" source="tiles" target="R148" data-relation="theme">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="R148-R144" value="" style="edgeStyle=none;html=0;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=block;endSize=4.0;endFill=1;startArrow=none;strokeColor=#2563EB;strokeWidth=2.7;exitX=1;exitY=0.5;exitPerimeter=1;entryX=0;entryY=0.5;entryPerimeter=1;" edge="1" parent="1" source="R148" target="R144" data-relation="adaptation">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="R144-S0363" value="" style="edgeStyle=none;html=0;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=block;endSize=4.0;endFill=1;startArrow=none;strokeColor=#2563EB;strokeWidth=2.7;exitX=1;exitY=0.5;exitPerimeter=1;entryX=0;entryY=0.5;entryPerimeter=1;" edge="1" parent="1" source="R144" target="S0363" data-relation="adaptation">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="search-R105" value="" style="edgeStyle=none;html=0;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=none;endSize=4.0;endFill=1;startArrow=none;strokeColor=#B45309;strokeWidth=2.7;exitX=1;exitY=0.5;exitPerimeter=1;entryX=0;entryY=0.5;entryPerimeter=1;" edge="1" parent="1" source="search" target="R105" data-relation="theme">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="295" y="281.61" />
+              <mxPoint x="321" y="281.61" />
+              <mxPoint x="358" y="234.36" />
+              <mxPoint x="393" y="234.36" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="search-R093" value="" style="edgeStyle=none;html=0;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=none;endSize=4.0;endFill=1;startArrow=none;strokeColor=#B45309;strokeWidth=2.7;exitX=1;exitY=0.5;exitPerimeter=1;entryX=0;entryY=0.5;entryPerimeter=1;" edge="1" parent="1" source="search" target="R093" data-relation="theme">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="295" y="281.61" />
+              <mxPoint x="321" y="281.61" />
+              <mxPoint x="358" y="328.86" />
+              <mxPoint x="393" y="328.86" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R105-S0464" value="" style="edgeStyle=none;html=0;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=block;endSize=4.0;endFill=1;startArrow=none;strokeColor=#B45309;strokeWidth=2.7;exitX=1;exitY=0.5;exitPerimeter=1;entryX=0;entryY=0.5;entryPerimeter=1;" edge="1" parent="1" source="R105" target="S0464" data-relation="adaptation">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="574" y="234.36" />
+              <mxPoint x="624" y="234.36" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R093-R020" value="" style="edgeStyle=none;html=0;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=block;endSize=4.0;endFill=1;startArrow=none;strokeColor=#B45309;strokeWidth=2.7;exitX=1;exitY=0.5;exitPerimeter=1;entryX=0;entryY=0.5;entryPerimeter=1;" edge="1" parent="1" source="R093" target="R020" data-relation="adaptation">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="root-R119" value="" style="edgeStyle=none;html=0;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=none;endSize=4.0;endFill=1;startArrow=none;strokeColor=#172033;strokeWidth=2.7;exitX=1;exitY=0.5;exitPerimeter=1;entryX=0;entryY=0.5;entryPerimeter=1;" edge="1" parent="1" source="root" target="R119" data-relation="theme">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="R119-R076" value="" style="edgeStyle=none;html=0;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=block;endSize=4.0;endFill=1;startArrow=none;strokeColor=#7C3AED;strokeWidth=2.7;exitX=1;exitY=0.5;exitPerimeter=1;entryX=0;entryY=0.5;entryPerimeter=1;dashed=1;dashPattern=3.3 2.4;fixDash=0;" edge="1" parent="1" source="R119" target="R076" data-relation="tasks">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="329" y="509.35" />
+              <mxPoint x="359" y="408.24" />
+              <mxPoint x="402" y="408.24" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R119-R075" value="" style="edgeStyle=none;html=0;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=block;endSize=4.0;endFill=1;startArrow=none;strokeColor=#7C3AED;strokeWidth=2.7;exitX=1;exitY=0.5;exitPerimeter=1;entryX=0;entryY=0.5;entryPerimeter=1;dashed=1;dashPattern=3.3 2.4;fixDash=0;" edge="1" parent="1" source="R119" target="R075" data-relation="tasks">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="321" y="509.35" />
+              <mxPoint x="355" y="496.12" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R119-R024" value="" style="edgeStyle=none;html=0;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=block;endSize=4.0;endFill=1;startArrow=none;strokeColor=#B45309;strokeWidth=2.7;exitX=1;exitY=0.5;exitPerimeter=1;entryX=0;entryY=0.5;entryPerimeter=1;dashed=1;dashPattern=3.3 2.4;fixDash=0;" edge="1" parent="1" source="R119" target="R024" data-relation="tasks">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="359" y="509.35" />
+              <mxPoint x="377" y="581.17" />
+              <mxPoint x="414" y="581.17" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R119-R128" value="" style="edgeStyle=none;html=0;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=block;endSize=4.0;endFill=1;startArrow=none;strokeColor=#15803D;strokeWidth=2.7;exitX=1;exitY=0.5;exitPerimeter=1;entryX=0;entryY=0.5;entryPerimeter=1;" edge="1" parent="1" source="R119" target="R128" data-relation="adaptation">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="337" y="509.35" />
+              <mxPoint x="337" y="578.34" />
+              <mxPoint x="337" y="670.95" />
+              <mxPoint x="408" y="670.95" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R075-R070" value="" style="edgeStyle=none;html=0;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=block;endSize=4.0;endFill=1;startArrow=none;strokeColor=#7C3AED;strokeWidth=2.7;exitX=1;exitY=0.5;exitPerimeter=1;entryX=0;entryY=0.5;entryPerimeter=1;" edge="1" parent="1" source="R075" target="R070" data-relation="adaptation">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="620" y="496.12" />
+              <mxPoint x="668" y="496.12" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R128-S0504" value="" style="edgeStyle=none;html=0;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=block;endSize=10;endFill=0;startArrow=none;strokeColor=#15803D;strokeWidth=2.7;exitX=1;exitY=0.5;exitPerimeter=1;entryX=0;entryY=0.5;entryPerimeter=1;" edge="1" parent="1" source="R128" target="S0504" data-relation="audit">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="602" y="670.95" />
+              <mxPoint x="649" y="670.95" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="service-R005" value="" style="edgeStyle=none;html=0;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=none;endSize=4.0;endFill=1;startArrow=none;strokeColor=#2563EB;strokeWidth=2.7;exitX=1;exitY=0.5;exitPerimeter=1;entryX=0;entryY=0.5;entryPerimeter=1;" edge="1" parent="1" source="service" target="R005" data-relation="theme">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="301" y="1024.38" />
+              <mxPoint x="343" y="1024.38" />
+              <mxPoint x="394" y="988.47" />
+              <mxPoint x="420" y="988.47" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="service-R003" value="" style="edgeStyle=none;html=0;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=none;endSize=4.0;endFill=1;startArrow=none;strokeColor=#2563EB;strokeWidth=2.7;exitX=1;exitY=0.5;exitPerimeter=1;entryX=0;entryY=0.5;entryPerimeter=1;" edge="1" parent="1" source="service" target="R003" data-relation="theme">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="301" y="1024.38" />
+              <mxPoint x="343" y="1024.38" />
+              <mxPoint x="394" y="1065.96" />
+              <mxPoint x="420" y="1065.96" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R003-R001" value="" style="edgeStyle=none;html=0;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;endArrow=block;endSize=4.0;endFill=1;startArrow=none;strokeColor=#2563EB;strokeWidth=2.7;exitX=1;exitY=0.5;exitPerimeter=1;entryX=0;entryY=0.5;entryPerimeter=1;" edge="1" parent="1" source="R003" target="R001" data-relation="adaptation">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="609" y="1065.96" />
+              <mxPoint x="660" y="1065.96" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="root" value="" style="ellipse;html=0;aspect=fixed;strokeWidth=2.8;strokeColor=#172033;fillColor=#172033;" vertex="1" parent="1" data-node="1" data-kind="topic">
+          <mxGeometry as="geometry" x="121.5" y="498.85" width="21" height="21" />
+        </mxCell>
+        <mxCell id="word-1" value="LLM kernel" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=center;fontSize=20;fontStyle=1;fontColor=#172033;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="3.0" y="472.73" width="112" height="26" />
+        </mxCell>
+        <mxCell id="word-2" value="research" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=center;fontSize=20;fontStyle=1;fontColor=#172033;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="4.0" y="496.35" width="110" height="26" />
+        </mxCell>
+        <mxCell id="word-3" value="2023–26" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=center;fontSize=18;fontStyle=0;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="4.0" y="522.81" width="110" height="26" />
+        </mxCell>
+        <mxCell id="tiles" value="" style="ellipse;html=0;aspect=fixed;strokeWidth=2.8;strokeColor=#2563EB;fillColor=#2563EB;" vertex="1" parent="1" data-node="1" data-kind="theme">
+          <mxGeometry as="geometry" x="218.0" y="135.75" width="12" height="12" />
+        </mxCell>
+        <mxCell id="word-5" value="Tile libraries" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=center;fontSize=20;fontStyle=1;fontColor=#2563EB;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="153.5" y="106.07" width="141" height="26" />
+        </mxCell>
+        <mxCell id="search" value="" style="ellipse;html=0;aspect=fixed;strokeWidth=2.8;strokeColor=#B45309;fillColor=#B45309;" vertex="1" parent="1" data-node="1" data-kind="theme">
+          <mxGeometry as="geometry" x="227.0" y="275.61" width="12" height="12" />
+        </mxCell>
+        <mxCell id="word-7" value="Program search" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=center;fontSize=20;fontStyle=1;fontColor=#B45309;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="148.0" y="245.93" width="156" height="26" />
+        </mxCell>
+        <mxCell id="service" value="" style="ellipse;html=0;aspect=fixed;strokeWidth=2.8;strokeColor=#2563EB;fillColor=#2563EB;" vertex="1" parent="1" data-node="1" data-kind="theme">
+          <mxGeometry as="geometry" x="235.0" y="1018.38" width="12" height="12" />
+        </mxCell>
+        <mxCell id="word-9" value="Serving engines" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=center;fontSize=20;fontStyle=1;fontColor=#2563EB;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="163.0" y="988.7" width="156" height="26" />
+        </mxCell>
+        <mxCell id="upper" value="" style="ellipse;html=0;aspect=fixed;strokeWidth=2.8;strokeColor=#172033;fillColor=#172033;" vertex="1" parent="1" data-node="1" data-kind="fork">
+          <mxGeometry as="geometry" x="129.0" y="278.61" width="6" height="6" />
+        </mxCell>
+        <mxCell id="top" value="" style="ellipse;html=0;aspect=fixed;strokeWidth=2.8;strokeColor=#172033;fillColor=#172033;" vertex="1" parent="1" data-node="1" data-kind="fork">
+          <mxGeometry as="geometry" x="129.0" y="138.75" width="6" height="6" />
+        </mxCell>
+        <mxCell id="hpc" value="" style="ellipse;html=0;aspect=fixed;strokeWidth=2.8;strokeColor=#172033;fillColor=#172033;" vertex="1" parent="1" data-node="1" data-kind="theme">
+          <mxGeometry as="geometry" x="227.0" y="43.14" width="12" height="12" />
+        </mxCell>
+        <mxCell id="word-13" value="HPC kernels" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=center;fontSize=20;fontStyle=1;fontColor=#172033;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="160.5" y="13.46" width="145" height="26" />
+        </mxCell>
+        <mxCell id="S0457" value="" style="ellipse;html=0;aspect=fixed;strokeWidth=2.8;strokeColor=#172033;fillColor=#FFFFFF;" vertex="1" parent="1" data-node="1" data-kind="report">
+          <mxGeometry as="geometry" x="446.0" y="41.14" width="16" height="16" />
+        </mxCell>
+        <object id="title-S0457" label="Codex for HPC" link="https://arxiv.org/abs/2306.15121v1" tooltip="Evaluation of OpenAI Codex for HPC Parallel Programming Models Kernel Generation  /  2023-06-27  /  Oak Ridge National Laboratory" report="S0457">
+          <mxCell style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=center;fontSize=20;fontStyle=1;fontColor=#172033;" vertex="1" parent="1">
+            <mxGeometry as="geometry" x="335.5" y="14.4" width="237" height="26" />
+          </mxCell>
+        </object>
+        <mxCell id="word-16" value="2023 · cross-language tests" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=center;fontSize=18;fontStyle=0;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="335.5" y="56.93" width="237" height="26" />
+        </mxCell>
+        <mxCell id="affiliation-S0457" value="ORNL" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=center;fontSize=17;fontStyle=2;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="335.5" y="76.77" width="237" height="26" />
+        </mxCell>
+        <mxCell id="R135" value="" style="ellipse;html=0;aspect=fixed;strokeWidth=2.8;strokeColor=#172033;fillColor=#FFFFFF;" vertex="1" parent="1" data-node="1" data-kind="report">
+          <mxGeometry as="geometry" x="736.0" y="41.14" width="16" height="16" />
+        </mxCell>
+        <object id="title-R135" label="Llama 2 vs. GPT-3" link="https://arxiv.org/abs/2309.07103v1" tooltip="Comparing Llama-2 and GPT-3 LLMs for HPC kernels generation  /  2023-09-12  /  Oak Ridge National Laboratory | Texas A&amp;M International University" report="R135">
+          <mxCell style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=left;fontSize=20;fontStyle=1;fontColor=#172033;" vertex="1" parent="1">
+            <mxGeometry as="geometry" x="761" y="14.4" width="226" height="26" />
+          </mxCell>
+        </object>
+        <mxCell id="word-20" value="2023 · model comparison" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=left;fontSize=18;fontStyle=0;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="761" y="36.14" width="226" height="26" />
+        </mxCell>
+        <mxCell id="affiliation-R135" value="ORNL · TAMIU" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=left;fontSize=17;fontStyle=2;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="761" y="56.93" width="226" height="26" />
+        </mxCell>
+        <mxCell id="word-22" value="prompt design" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=#FFFFFF;verticalAlign=middle;fontFamily=Arial;align=center;fontSize=18;fontStyle=0;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="532.0" y="36.14" width="134" height="26" />
+        </mxCell>
+        <mxCell id="lower" value="" style="ellipse;html=0;aspect=fixed;strokeWidth=2.8;strokeColor=#172033;fillColor=#172033;" vertex="1" parent="1" data-node="1" data-kind="fork">
+          <mxGeometry as="geometry" x="129.0" y="833.32" width="6" height="6" />
+        </mxCell>
+        <mxCell id="mega" value="" style="ellipse;html=0;aspect=fixed;strokeWidth=2.8;strokeColor=#7C3AED;fillColor=#7C3AED;" vertex="1" parent="1" data-node="1" data-kind="theme">
+          <mxGeometry as="geometry" x="235.0" y="830.32" width="12" height="12" />
+        </mxCell>
+        <mxCell id="word-25" value="Megakernels" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=center;fontSize=20;fontStyle=1;fontColor=#7C3AED;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="163.5" y="800.64" width="155" height="26" />
+        </mxCell>
+        <mxCell id="R137" value="" style="ellipse;html=0;aspect=fixed;strokeWidth=2.8;strokeColor=#7C3AED;fillColor=#FFFFFF;" vertex="1" parent="1" data-node="1" data-kind="report">
+          <mxGeometry as="geometry" x="438.0" y="754.62" width="16" height="16" />
+        </mxCell>
+        <object id="title-R137" label="MonoMoE" link="https://arxiv.org/abs/2609.04244v1" tooltip="MonoMoE: An Efficient Fused Mega-kernel for Quantized MoE Decoding  /  2026-08-19  /  Amazon AGI" report="R137">
+          <mxCell style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=left;fontSize=20;fontStyle=1;fontColor=#172033;" vertex="1" parent="1">
+            <mxGeometry as="geometry" x="463" y="727.88" width="461" height="26" />
+          </mxCell>
+        </object>
+        <mxCell id="word-28" value="2026 · persistent quantized experts" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=left;fontSize=18;fontStyle=0;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="463" y="749.62" width="461" height="26" />
+        </mxCell>
+        <mxCell id="affiliation-R137" value="Amazon AGI" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=left;fontSize=17;fontStyle=2;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="463" y="770.4" width="461" height="26" />
+        </mxCell>
+        <mxCell id="R027" value="" style="ellipse;html=0;aspect=fixed;strokeWidth=2.8;strokeColor=#7C3AED;fillColor=#FFFFFF;" vertex="1" parent="1" data-node="1" data-kind="report">
+          <mxGeometry as="geometry" x="438.0" y="828.32" width="16" height="16" />
+        </mxCell>
+        <object id="title-R027" label="ForgeMegakernel" link="https://arxiv.org/abs/2609.12379v1" tooltip="ForgeMegakernel: A General Framework for Efficient Auto-Regressive Model Decode Megakernels  /  2026-09-11  /  Tsinghua University | University of Chinese Academy of Sciences | ModelBest Inc." report="R027">
+          <mxCell style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=left;fontSize=20;fontStyle=1;fontColor=#172033;" vertex="1" parent="1">
+            <mxGeometry as="geometry" x="463" y="801.59" width="478" height="26" />
+          </mxCell>
+        </object>
+        <mxCell id="word-32" value="2026 · whole-model decode and in-engine timing" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=left;fontSize=18;fontStyle=0;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="463" y="823.32" width="478" height="26" />
+        </mxCell>
+        <mxCell id="affiliation-R027" value="Tsinghua · UCAS · ModelBest" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=left;fontSize=17;fontStyle=2;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="463" y="844.12" width="478" height="26" />
+        </mxCell>
+        <mxCell id="R136" value="" style="ellipse;html=0;aspect=fixed;strokeWidth=2.8;strokeColor=#7C3AED;fillColor=#FFFFFF;" vertex="1" parent="1" data-node="1" data-kind="report">
+          <mxGeometry as="geometry" x="438.0" y="902.03" width="16" height="16" />
+        </mxCell>
+        <object id="title-R136" label="Weave" link="https://arxiv.org/abs/2609.21483v3" tooltip="Weave: Fine-Grained Dynamic SM Scheduling in an MoE Megakernel for Compute-Communication Overlap  /  2026-09-18  /  Shanghai Jiao Tong University | National University of Singapore | Fudan University | Alibaba Group" report="R136">
+          <mxCell style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=left;fontSize=20;fontStyle=1;fontColor=#172033;" vertex="1" parent="1">
+            <mxGeometry as="geometry" x="463" y="875.3" width="507" height="26" />
+          </mxCell>
+        </object>
+        <mxCell id="word-36" value="2026 · overlap communication with expert computation" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=left;fontSize=18;fontStyle=0;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="463" y="897.03" width="507" height="26" />
+        </mxCell>
+        <mxCell id="affiliation-R136" value="SJTU · NUS · Fudan · Alibaba" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=left;fontSize=17;fontStyle=2;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="463" y="917.82" width="507" height="26" />
+        </mxCell>
+        <mxCell id="R148" value="" style="ellipse;html=0;aspect=fixed;strokeWidth=2.8;strokeColor=#2563EB;fillColor=#FFFFFF;" vertex="1" parent="1" data-node="1" data-kind="report">
+          <mxGeometry as="geometry" x="375.0" y="133.75" width="16" height="16" />
+        </mxCell>
+        <object id="title-R148" label="ThunderKittens" link="https://arxiv.org/abs/2410.20399v1" tooltip="ThunderKittens: Simple, Fast, and Adorable AI Kernels  /  2024-10-27  /  Stanford University" report="R148">
+          <mxCell style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=center;fontSize=20;fontStyle=1;fontColor=#172033;" vertex="1" parent="1">
+            <mxGeometry as="geometry" x="289.5" y="107.02" width="187" height="26" />
+          </mxCell>
+        </object>
+        <mxCell id="word-40" value="2024 · NVIDIA tiles" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=center;fontSize=18;fontStyle=0;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="289.5" y="149.54" width="187" height="26" />
+        </mxCell>
+        <mxCell id="affiliation-R148" value="Stanford" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=center;fontSize=17;fontStyle=2;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="289.5" y="169.38" width="187" height="26" />
+        </mxCell>
+        <mxCell id="R144" value="" style="ellipse;html=0;aspect=fixed;strokeWidth=2.8;strokeColor=#2563EB;fillColor=#FFFFFF;" vertex="1" parent="1" data-node="1" data-kind="report">
+          <mxGeometry as="geometry" x="577.0" y="133.75" width="16" height="16" />
+        </mxCell>
+        <object id="title-R144" label="HipKittens" link="https://arxiv.org/abs/2511.08083v1" tooltip="HipKittens: Fast and Furious AMD Kernels  /  2025-11-11  /  Stanford University | Advanced Micro Devices, Inc. | University of California, San Diego" report="R144">
+          <mxCell style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=center;fontSize=20;fontStyle=1;fontColor=#172033;" vertex="1" parent="1">
+            <mxGeometry as="geometry" x="485.0" y="107.02" width="200" height="26" />
+          </mxCell>
+        </object>
+        <mxCell id="word-44" value="2025 · AMD wavefronts" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=center;fontSize=18;fontStyle=0;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="485.0" y="149.54" width="200" height="26" />
+        </mxCell>
+        <mxCell id="affiliation-R144" value="Stanford · AMD · UCSD" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=center;fontSize=17;fontStyle=2;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="485.0" y="169.38" width="200" height="26" />
+        </mxCell>
+        <mxCell id="S0363" value="" style="ellipse;html=0;aspect=fixed;strokeWidth=2.8;strokeColor=#2563EB;fillColor=#FFFFFF;" vertex="1" parent="1" data-node="1" data-kind="report">
+          <mxGeometry as="geometry" x="728.0" y="133.75" width="16" height="16" />
+        </mxCell>
+        <object id="title-S0363" label="SyclKittens" link="https://arxiv.org/abs/2610.04277v2" tooltip="SyclKittens: A Tile Programming Model for Programmers and Coding Agents on Intel GPUs  /  2026-10-03  /  Massachusetts Institute of Technology | Intel Corporation | Stanford University | California Institute of Technology" report="S0363">
+          <mxCell style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=left;fontSize=20;fontStyle=1;fontColor=#172033;" vertex="1" parent="1">
+            <mxGeometry as="geometry" x="753" y="107.02" width="245" height="26" />
+          </mxCell>
+        </object>
+        <mxCell id="word-48" value="2026 · Intel GPUs" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=left;fontSize=18;fontStyle=0;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="753" y="128.75" width="245" height="26" />
+        </mxCell>
+        <mxCell id="affiliation-S0363" value="MIT · Intel · Stanford · Caltech" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=left;fontSize=17;fontStyle=2;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="753" y="149.54" width="245" height="26" />
+        </mxCell>
+        <mxCell id="word-50" value="tile model" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=#FFFFFF;verticalAlign=middle;fontFamily=Arial;align=center;fontSize=18;fontStyle=0;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="438.0" y="128.75" width="94" height="26" />
+        </mxCell>
+        <mxCell id="word-51" value="dataflow" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=#FFFFFF;verticalAlign=middle;fontFamily=Arial;align=center;fontSize=18;fontStyle=0;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="618.0" y="128.75" width="84" height="26" />
+        </mxCell>
+        <mxCell id="R105" value="" style="ellipse;html=0;aspect=fixed;strokeWidth=2.8;strokeColor=#B45309;fillColor=#FFFFFF;" vertex="1" parent="1" data-node="1" data-kind="report">
+          <mxGeometry as="geometry" x="455.0" y="226.36" width="16" height="16" />
+        </mxCell>
+        <object id="title-R105" label="AlphaEvolve" link="https://arxiv.org/abs/2506.13131v1" tooltip="AlphaEvolve: A coding agent for scientific and algorithmic discovery  /  2025-06-16  /  Google DeepMind" report="R105">
+          <mxCell style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=center;fontSize=20;fontStyle=1;fontColor=#172033;" vertex="1" parent="1">
+            <mxGeometry as="geometry" x="345.0" y="199.62" width="236" height="26" />
+          </mxCell>
+        </object>
+        <mxCell id="word-54" value="2025 · code evolution" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=center;fontSize=18;fontStyle=0;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="345.0" y="242.15" width="236" height="26" />
+        </mxCell>
+        <mxCell id="affiliation-R105" value="Google DeepMind" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=center;fontSize=17;fontStyle=2;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="345.0" y="262.0" width="236" height="26" />
+        </mxCell>
+        <mxCell id="S0464" value="" style="ellipse;html=0;aspect=fixed;strokeWidth=2.8;strokeColor=#B45309;fillColor=#FFFFFF;" vertex="1" parent="1" data-node="1" data-kind="report">
+          <mxGeometry as="geometry" x="702.0" y="226.36" width="16" height="16" />
+        </mxCell>
+        <object id="title-S0464" label="Kernel-Smith" link="https://arxiv.org/abs/2603.28342v2" tooltip="Kernel-Smith: A Unified Recipe for Evolutionary Kernel Optimization  /  2026-03-30  /  Shanghai AI Laboratory | MetaX | Fudan University" report="S0464">
+          <mxCell style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=left;fontSize=20;fontStyle=1;fontColor=#172033;" vertex="1" parent="1">
+            <mxGeometry as="geometry" x="727" y="199.62" width="272" height="26" />
+          </mxCell>
+        </object>
+        <mxCell id="word-58" value="2026 · search with RL" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=left;fontSize=18;fontStyle=0;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="727" y="221.36" width="272" height="26" />
+        </mxCell>
+        <mxCell id="affiliation-S0464" value="Shanghai AI Lab · MetaX · Fudan" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=left;fontSize=17;fontStyle=2;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="727" y="242.15" width="272" height="26" />
+        </mxCell>
+        <mxCell id="R093" value="" style="ellipse;html=0;aspect=fixed;strokeWidth=2.8;strokeColor=#B45309;fillColor=#FFFFFF;" vertex="1" parent="1" data-node="1" data-kind="report">
+          <mxGeometry as="geometry" x="455.0" y="320.86" width="16" height="16" />
+        </mxCell>
+        <object id="title-R093" label="AccelOpt" link="https://arxiv.org/abs/2511.15915v2" tooltip="AccelOpt: A Self-Improving LLM Agentic System for AI Accelerator Kernel Optimization  /  2025-11-19  /  Department of Computer Science, Stanford University | Amazon Web Services | Department of Computer Science, University of Toronto" report="R093">
+          <mxCell style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=center;fontSize=20;fontStyle=1;fontColor=#172033;" vertex="1" parent="1">
+            <mxGeometry as="geometry" x="345.0" y="294.12" width="236" height="26" />
+          </mxCell>
+        </object>
+        <mxCell id="word-62" value="2025 · search memory" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=center;fontSize=18;fontStyle=0;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="345.0" y="336.65" width="236" height="26" />
+        </mxCell>
+        <mxCell id="affiliation-R093" value="Stanford · AWS · U. Toronto" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=center;fontSize=17;fontStyle=2;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="345.0" y="356.5" width="236" height="26" />
+        </mxCell>
+        <mxCell id="R020" value="" style="ellipse;html=0;aspect=fixed;strokeWidth=2.8;strokeColor=#B45309;fillColor=#FFFFFF;" vertex="1" parent="1" data-node="1" data-kind="report">
+          <mxGeometry as="geometry" x="702.0" y="320.86" width="16" height="16" />
+        </mxCell>
+        <object id="title-R020" label="KCert" link="https://arxiv.org/abs/2612.18795v1" tooltip="KCert: A Verified Optimizing Compiler for GPU Kernels  /  2026-12-11  /  University of Texas at Austin" report="R020">
+          <mxCell style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=left;fontSize=20;fontStyle=1;fontColor=#172033;" vertex="1" parent="1">
+            <mxGeometry as="geometry" x="727" y="294.12" width="193" height="26" />
+          </mxCell>
+        </object>
+        <mxCell id="word-66" value="2026 · verified passes" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=left;fontSize=18;fontStyle=0;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="727" y="315.86" width="193" height="26" />
+        </mxCell>
+        <mxCell id="affiliation-R020" value="UT Austin" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=left;fontSize=17;fontStyle=2;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="727" y="336.65" width="193" height="26" />
+        </mxCell>
+        <mxCell id="word-68" value="via OpenEvolve" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=#FFFFFF;verticalAlign=middle;fontFamily=Arial;align=center;fontSize=18;fontStyle=0;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="515.0" y="221.36" width="144" height="26" />
+        </mxCell>
+        <mxCell id="word-69" value="search agent" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=#FFFFFF;verticalAlign=middle;fontFamily=Arial;align=center;fontSize=18;fontStyle=0;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="521.0" y="315.86" width="132" height="26" />
+        </mxCell>
+        <mxCell id="R119" value="" style="ellipse;html=0;aspect=fixed;strokeWidth=2.8;strokeColor=#2563EB;fillColor=#2563EB;" vertex="1" parent="1" data-node="1" data-kind="report">
+          <mxGeometry as="geometry" x="233.5" y="497.85" width="23" height="23" />
+        </mxCell>
+        <object id="title-R119" label="KernelBench" link="https://arxiv.org/abs/2502.10517v1" tooltip="KernelBench: Can LLMs Write Efficient GPU Kernels?  /  2025-02-14  /  Stanford University | Princeton University" report="R119">
+          <mxCell style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=center;fontSize=20;fontStyle=1;fontColor=#2563EB;" vertex="1" parent="1">
+            <mxGeometry as="geometry" x="156.5" y="468.0" width="167" height="26" />
+          </mxCell>
+        </object>
+        <mxCell id="word-72" value="2025 · 250 tasks" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=center;fontSize=18;fontStyle=0;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="163.5" y="525.65" width="151" height="26" />
+        </mxCell>
+        <mxCell id="affiliation-R119" value="Stanford · Princeton" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=center;fontSize=17;fontStyle=2;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="150.0" y="545.5" width="176" height="26" />
+        </mxCell>
+        <mxCell id="R076" value="" style="ellipse;html=0;aspect=fixed;strokeWidth=2.8;strokeColor=#7C3AED;fillColor=#FFFFFF;" vertex="1" parent="1" data-node="1" data-kind="report">
+          <mxGeometry as="geometry" x="628.0" y="400.24" width="16" height="16" />
+        </mxCell>
+        <object id="title-R076" label="Kevin" link="https://arxiv.org/abs/2507.11948v1" tooltip="Kevin: Multi-Turn RL for Generating CUDA Kernels  /  2025-07-16  /  Stanford University | Cognition AI" report="R076">
+          <mxCell style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=left;fontSize=20;fontStyle=1;fontColor=#172033;" vertex="1" parent="1">
+            <mxGeometry as="geometry" x="653" y="373.5" width="197" height="26" />
+          </mxCell>
+        </object>
+        <mxCell id="word-76" value="2025 · multi-turn RL" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=left;fontSize=18;fontStyle=0;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="653" y="395.24" width="197" height="26" />
+        </mxCell>
+        <mxCell id="affiliation-R076" value="Stanford · Cognition AI" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=left;fontSize=17;fontStyle=2;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="653" y="416.03" width="197" height="26" />
+        </mxCell>
+        <mxCell id="R075" value="" style="ellipse;html=0;aspect=fixed;strokeWidth=2.8;strokeColor=#7C3AED;fillColor=#FFFFFF;" vertex="1" parent="1" data-node="1" data-kind="report">
+          <mxGeometry as="geometry" x="505.0" y="488.12" width="16" height="16" />
+        </mxCell>
+        <object id="title-R075" label="CUDA-L1" link="https://arxiv.org/abs/2507.14111v13" tooltip="CUDA-L1: Improving CUDA Optimization via Contrastive Reinforcement Learning  /  2025-07-18  /  Ornith Team" report="R075">
+          <mxCell style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=center;fontSize=20;fontStyle=1;fontColor=#172033;" vertex="1" parent="1">
+            <mxGeometry as="geometry" x="408.0" y="461.39" width="210" height="26" />
+          </mxCell>
+        </object>
+        <mxCell id="word-80" value="2025 · contrastive RL" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=center;fontSize=18;fontStyle=0;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="408.0" y="503.91" width="210" height="26" />
+        </mxCell>
+        <mxCell id="affiliation-R075" value="Ornith Team" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=center;fontSize=17;fontStyle=2;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="408.0" y="523.76" width="210" height="26" />
+        </mxCell>
+        <mxCell id="R070" value="" style="ellipse;html=0;aspect=fixed;strokeWidth=2.8;strokeColor=#7C3AED;fillColor=#FFFFFF;" vertex="1" parent="1" data-node="1" data-kind="report">
+          <mxGeometry as="geometry" x="743.0" y="488.12" width="16" height="16" />
+        </mxCell>
+        <object id="title-R070" label="CUDA-L2" link="https://arxiv.org/abs/2512.02551v5" tooltip="CUDA-L2: Surpassing cuBLAS Performance for Matrix Multiplication through Reinforcement Learning  /  2025-12-02  /  Ornith Team" report="R070">
+          <mxCell style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=left;fontSize=20;fontStyle=1;fontColor=#172033;" vertex="1" parent="1">
+            <mxGeometry as="geometry" x="768" y="461.39" width="215" height="26" />
+          </mxCell>
+        </object>
+        <mxCell id="word-84" value="2025 · HGEMM tuning" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=left;fontSize=18;fontStyle=0;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="768" y="483.12" width="215" height="26" />
+        </mxCell>
+        <mxCell id="affiliation-R070" value="Ornith Team" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=left;fontSize=17;fontStyle=2;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="768" y="503.91" width="215" height="26" />
+        </mxCell>
+        <mxCell id="R024" value="" style="ellipse;html=0;aspect=fixed;strokeWidth=2.8;strokeColor=#B45309;fillColor=#FFFFFF;" vertex="1" parent="1" data-node="1" data-kind="report">
+          <mxGeometry as="geometry" x="628.0" y="573.17" width="16" height="16" />
+        </mxCell>
+        <object id="title-R024" label="AI CUDA Engineer" link="https://arxiv.org/abs/2509.14279v1" tooltip="Towards Robust Agentic CUDA Kernel Benchmarking, Verification, and Optimization  /  2025-09-16  /  Sakana AI" report="R024">
+          <mxCell style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=left;fontSize=20;fontStyle=1;fontColor=#172033;" vertex="1" parent="1">
+            <mxGeometry as="geometry" x="653" y="546.44" width="271" height="26" />
+          </mxCell>
+        </object>
+        <mxCell id="word-88" value="2025 · CUDA translation and search" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=left;fontSize=18;fontStyle=0;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="653" y="568.17" width="271" height="26" />
+        </mxCell>
+        <mxCell id="affiliation-R024" value="Sakana AI" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=left;fontSize=17;fontStyle=2;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="653" y="588.96" width="271" height="26" />
+        </mxCell>
+        <mxCell id="R128" value="" style="ellipse;html=0;aspect=fixed;strokeWidth=2.8;strokeColor=#15803D;fillColor=#FFFFFF;" vertex="1" parent="1" data-node="1" data-kind="report">
+          <mxGeometry as="geometry" x="486.0" y="662.95" width="16" height="16" />
+        </mxCell>
+        <object id="title-R128" label="KernelBench-Verified" link="https://arxiv.org/abs/2607.16241v1" tooltip="KernelBench-Verified: Do LLM-Generated Kernels Actually Beat PyTorch?  /  2026-06-26  /  Meta | FAIR at Meta SuperIntelligence Lab | Stanford University" report="R128">
+          <mxCell style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=center;fontSize=20;fontStyle=1;fontColor=#172033;" vertex="1" parent="1">
+            <mxGeometry as="geometry" x="377.0" y="636.21" width="234" height="26" />
+          </mxCell>
+        </object>
+        <mxCell id="word-92" value="2026 · hidden test inputs" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=center;fontSize=18;fontStyle=0;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="377.0" y="678.74" width="234" height="26" />
+        </mxCell>
+        <mxCell id="affiliation-R128" value="Meta (incl. FAIR) · Stanford" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=center;fontSize=17;fontStyle=2;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="377.0" y="698.58" width="234" height="26" />
+        </mxCell>
+        <mxCell id="S0504" value="" style="ellipse;html=0;aspect=fixed;strokeWidth=2.8;strokeColor=#15803D;fillColor=#FFFFFF;" vertex="1" parent="1" data-node="1" data-kind="report">
+          <mxGeometry as="geometry" x="725.0" y="662.95" width="16" height="16" />
+        </mxCell>
+        <object id="title-S0504" label="Measuring the Checker" link="https://arxiv.org/abs/2609.22220v1" tooltip="Measuring the Checker: Mutation Analysis for GPU-Kernel Benchmark Oracles  /  2026-09-02  /  National University of Singapore | Nanyang Technological University | CAIR, VinUniversity" report="S0504">
+          <mxCell style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=left;fontSize=20;fontStyle=1;fontColor=#172033;" vertex="1" parent="1">
+            <mxGeometry as="geometry" x="750" y="636.21" width="243" height="26" />
+          </mxCell>
+        </object>
+        <mxCell id="word-96" value="2026 · mutation testing" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=left;fontSize=18;fontStyle=0;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="750" y="657.95" width="243" height="26" />
+        </mxCell>
+        <mxCell id="affiliation-S0504" value="NUS · NTU · VinUni" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=left;fontSize=17;fontStyle=2;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="750" y="678.74" width="243" height="26" />
+        </mxCell>
+        <mxCell id="word-98" value="180 training tasks" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=#FFFFFF;verticalAlign=middle;fontFamily=Arial;align=center;fontSize=18;fontStyle=0;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="425.5" y="395.24" width="157" height="26" />
+        </mxCell>
+        <mxCell id="word-99" value="evaluation" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=#FFFFFF;verticalAlign=middle;fontFamily=Arial;align=center;fontSize=18;fontStyle=0;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="376.0" y="483.12" width="104" height="26" />
+        </mxCell>
+        <mxCell id="word-100" value="200 tasks revisited" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=#FFFFFF;verticalAlign=middle;fontFamily=Arial;align=center;fontSize=18;fontStyle=0;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="420.5" y="568.17" width="167" height="26" />
+        </mxCell>
+        <mxCell id="word-101" value="staged RL" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=#FFFFFF;verticalAlign=middle;fontFamily=Arial;align=center;fontSize=18;fontStyle=0;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="581.0" y="483.12" width="102" height="26" />
+        </mxCell>
+        <mxCell id="word-102" value="fault detection" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=#FFFFFF;verticalAlign=middle;fontFamily=Arial;align=center;fontSize=18;fontStyle=0;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="551.5" y="657.95" width="127" height="26" />
+        </mxCell>
+        <mxCell id="R005" value="" style="ellipse;html=0;aspect=fixed;strokeWidth=2.8;strokeColor=#2563EB;fillColor=#FFFFFF;" vertex="1" parent="1" data-node="1" data-kind="report">
+          <mxGeometry as="geometry" x="511.0" y="980.47" width="16" height="16" />
+        </mxCell>
+        <object id="title-R005" label="EngineTailor" link="https://arxiv.org/abs/2611.37129v1" tooltip="EngineTailor: Minimal Complete Inference Engines for Agent-Driven Optimization  /  2026-11-27  /  Beihang University | Fudan University | Infinigence AI | Shanghai Jiao Tong University | Tsinghua University" report="R005">
+          <mxCell style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=left;fontSize=20;fontStyle=1;fontColor=#172033;" vertex="1" parent="1">
+            <mxGeometry as="geometry" x="536" y="953.73" width="439" height="26" />
+          </mxCell>
+        </object>
+        <mxCell id="word-105" value="2026 · minimal complete engines" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=left;fontSize=18;fontStyle=0;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="536" y="975.47" width="439" height="26" />
+        </mxCell>
+        <mxCell id="affiliation-R005" value="Beihang · Fudan · Infinigence AI · SJTU · Tsinghua" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=left;fontSize=17;fontStyle=2;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="536" y="996.26" width="439" height="26" />
+        </mxCell>
+        <mxCell id="R003" value="" style="ellipse;html=0;aspect=fixed;strokeWidth=2.8;strokeColor=#2563EB;fillColor=#FFFFFF;" vertex="1" parent="1" data-node="1" data-kind="report">
+          <mxGeometry as="geometry" x="486.0" y="1057.96" width="16" height="16" />
+        </mxCell>
+        <object id="title-R003" label="RSInfer" link="https://arxiv.org/abs/2612.05815v3" tooltip="RSInfer: Rethinking Inference Infrastructure When AI Agents Become the Systems Engineers  /  2026-12-03  /  The Hong Kong University of Science and Technology | Alibaba Group" report="R003">
+          <mxCell style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=center;fontSize=20;fontStyle=1;fontColor=#172033;" vertex="1" parent="1">
+            <mxGeometry as="geometry" x="378.0" y="1031.22" width="232" height="26" />
+          </mxCell>
+        </object>
+        <mxCell id="word-109" value="2026 · live code updates" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=center;fontSize=18;fontStyle=0;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="378.0" y="1073.75" width="232" height="26" />
+        </mxCell>
+        <mxCell id="affiliation-R003" value="HKUST · Alibaba" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=center;fontSize=17;fontStyle=2;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="378.0" y="1093.6" width="232" height="26" />
+        </mxCell>
+        <mxCell id="R001" value="" style="ellipse;html=0;aspect=fixed;strokeWidth=2.8;strokeColor=#2563EB;fillColor=#FFFFFF;" vertex="1" parent="1" data-node="1" data-kind="report">
+          <mxGeometry as="geometry" x="742.0" y="1057.96" width="16" height="16" />
+        </mxCell>
+        <object id="title-R001" label="FleetRSI" link="https://arxiv.org/abs/2612.16214v1" tooltip="FleetRSI: Scaling Recursive Self-Improvement for LLM Serving via Agent-GPU Disaggregation  /  2026-12-10  /  Xiaohongshu Inc. | Shanghai Jiao Tong University | Peking University" report="R001">
+          <mxCell style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=left;fontSize=20;fontStyle=1;fontColor=#172033;" vertex="1" parent="1">
+            <mxGeometry as="geometry" x="767" y="1031.22" width="227" height="26" />
+          </mxCell>
+        </object>
+        <mxCell id="word-113" value="2026 · shared GPU pool" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=left;fontSize=18;fontStyle=0;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="767" y="1052.96" width="227" height="26" />
+        </mxCell>
+        <mxCell id="affiliation-R001" value="Xiaohongshu · SJTU · PKU" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=left;fontSize=17;fontStyle=2;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="767" y="1073.75" width="227" height="26" />
+        </mxCell>
+        <mxCell id="word-115" value="hot reload" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=#FFFFFF;verticalAlign=middle;fontFamily=Arial;align=center;fontSize=18;fontStyle=0;fontColor=#5B6472;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="570.0" y="1052.96" width="104" height="26" />
+        </mxCell>
+        <mxCell id="legend-rule" value="" style="rect;strokeColor=none;fillColor=#CBD5E1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="4" y="1131.11" width="992" height="2" />
+        </mxCell>
+        <object id="key-theme" label="" tooltip="Same theme">
+          <mxCell style="edgeStyle=none;html=0;rounded=0;endArrow=none;endSize=4;endFill=1;strokeColor=#172033;strokeWidth=2.6;" edge="1" parent="1">
+            <mxGeometry as="geometry" relative="1">
+              <mxPoint x="12" y="1160.46" as="sourcePoint" />
+              <mxPoint x="66" y="1160.46" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <mxCell id="word-118" value="Same theme" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=left;fontSize=18;fontStyle=0;fontColor=#172033;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="76" y="1147.46" width="180" height="26" />
+        </mxCell>
+        <object id="key-adaptation" label="" tooltip="Technical reuse">
+          <mxCell style="edgeStyle=none;html=0;rounded=0;endArrow=block;endSize=4;endFill=1;strokeColor=#172033;strokeWidth=2.6;" edge="1" parent="1">
+            <mxGeometry as="geometry" relative="1">
+              <mxPoint x="224" y="1160.46" as="sourcePoint" />
+              <mxPoint x="278" y="1160.46" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <mxCell id="word-120" value="Technical reuse" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=left;fontSize=18;fontStyle=0;fontColor=#172033;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="288" y="1147.46" width="180" height="26" />
+        </mxCell>
+        <object id="key-tasks" label="" tooltip="Task reuse">
+          <mxCell style="edgeStyle=none;html=0;rounded=0;endArrow=block;endSize=4;endFill=1;strokeColor=#172033;strokeWidth=2.6;dashed=1;dashPattern=3.3 2.4;" edge="1" parent="1">
+            <mxGeometry as="geometry" relative="1">
+              <mxPoint x="466" y="1160.46" as="sourcePoint" />
+              <mxPoint x="520" y="1160.46" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <mxCell id="word-122" value="Task reuse" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=left;fontSize=18;fontStyle=0;fontColor=#172033;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="530" y="1147.46" width="180" height="26" />
+        </mxCell>
+        <object id="key-audit" label="" tooltip="Audit of an earlier test">
+          <mxCell style="edgeStyle=none;html=0;rounded=0;endArrow=block;endSize=10;endFill=0;strokeColor=#172033;strokeWidth=2.6;" edge="1" parent="1">
+            <mxGeometry as="geometry" relative="1">
+              <mxPoint x="676" y="1160.46" as="sourcePoint" />
+              <mxPoint x="730" y="1160.46" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <mxCell id="word-124" value="Audit of an earlier test" style="text;html=0;whiteSpace=nowrap;spacing=0;strokeColor=none;fillColor=none;verticalAlign=middle;fontFamily=Arial;align=left;fontSize=18;fontStyle=0;fontColor=#172033;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="740" y="1147.46" width="180" height="26" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

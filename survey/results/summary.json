@@ -1,0 +1,361 @@
+{
+  "placements": 160,
+  "collection_urls": 158,
+  "population": {
+    "optimizer": 160,
+    "map": 96,
+    "web": 20,
+    "alias": 1
+  },
+  "roles": {
+    "opt": 160,
+    "bench": 42,
+    "analysis": 19,
+    "support": 11,
+    "verify": 19,
+    "context": 5
+  },
+  "H_review": {
+    "NR_NR": 68,
+    "Y_Y": 11
+  },
+  "joined_sensitivity": {
+    "eligible": 9,
+    "conditional": 1
+  },
+  "overlap": [
+    0.11833721833721836,
+    0.049950049950049945
+  ],
+  "updated_mix": [
+    0.10321637426900586,
+    0.05263157894736842
+  ],
+  "kb_median_pp": [
+    14.0,
+    -1.0,
+    0.0
+  ],
+  "ranking": {
+    "leader_set_changes": 6,
+    "unique_replacements": 4,
+    "unique_replacements_over_2": 1,
+    "0": {
+      "counts": {
+        "stable": 306,
+        "unresolved": 37,
+        "reverse": 32
+      },
+      "by_level": [
+        {
+          "stable": 111,
+          "unresolved": 6,
+          "reverse": 8
+        },
+        {
+          "stable": 107,
+          "reverse": 12,
+          "unresolved": 6
+        },
+        {
+          "unresolved": 25,
+          "reverse": 12,
+          "stable": 88
+        }
+      ],
+      "mean_study": 0.12594516594516594,
+      "omit": {
+        "R119": {
+          "stable": 260,
+          "reverse": 27,
+          "unresolved": 25
+        },
+        "R064": {
+          "stable": 236,
+          "unresolved": 33,
+          "reverse": 22
+        },
+        "R066": {
+          "stable": 269,
+          "unresolved": 34,
+          "reverse": 27
+        },
+        "R067": {
+          "stable": 294,
+          "unresolved": 36,
+          "reverse": 27
+        },
+        "R078": {
+          "stable": 165,
+          "unresolved": 20,
+          "reverse": 25
+        }
+      },
+      "same_scale": {
+        "stable": 255,
+        "unresolved": 36,
+        "reverse": 27
+      }
+    },
+    "1": {
+      "counts": {
+        "stable": 262,
+        "unresolved": 96,
+        "reverse": 17
+      },
+      "by_level": [
+        {
+          "stable": 101,
+          "unresolved": 21,
+          "reverse": 3
+        },
+        {
+          "stable": 92,
+          "unresolved": 28,
+          "reverse": 5
+        },
+        {
+          "unresolved": 47,
+          "reverse": 9,
+          "stable": 69
+        }
+      ],
+      "mean_study": 0.06898989898989899,
+      "omit": {
+        "R119": {
+          "stable": 219,
+          "reverse": 12,
+          "unresolved": 81
+        },
+        "R064": {
+          "stable": 193,
+          "unresolved": 86,
+          "reverse": 12
+        },
+        "R066": {
+          "stable": 225,
+          "unresolved": 92,
+          "reverse": 13
+        },
+        "R067": {
+          "stable": 252,
+          "unresolved": 90,
+          "reverse": 15
+        },
+        "R078": {
+          "stable": 159,
+          "unresolved": 35,
+          "reverse": 16
+        }
+      },
+      "same_scale": {
+        "stable": 213,
+        "unresolved": 89,
+        "reverse": 16
+      }
+    },
+    "2": {
+      "counts": {
+        "stable": 223,
+        "unresolved": 148,
+        "reverse": 4
+      },
+      "by_level": [
+        {
+          "stable": 87,
+          "unresolved": 38
+        },
+        {
+          "stable": 77,
+          "unresolved": 45,
+          "reverse": 3
+        },
+        {
+          "unresolved": 65,
+          "stable": 59,
+          "reverse": 1
+        }
+      ],
+      "mean_study": 0.015714285714285715,
+      "omit": {
+        "R119": {
+          "stable": 194,
+          "unresolved": 114,
+          "reverse": 4
+        },
+        "R064": {
+          "stable": 155,
+          "unresolved": 133,
+          "reverse": 3
+        },
+        "R066": {
+          "stable": 186,
+          "unresolved": 143,
+          "reverse": 1
+        },
+        "R067": {
+          "stable": 215,
+          "unresolved": 138,
+          "reverse": 4
+        },
+        "R078": {
+          "stable": 142,
+          "unresolved": 64,
+          "reverse": 4
+        }
+      },
+      "same_scale": {
+        "stable": 175,
+        "unresolved": 139,
+        "reverse": 4
+      }
+    }
+  },
+  "feedback": {
+    "profile_delta": [
+      2.0,
+      -1.0,
+      -6.0,
+      6.0,
+      1.0,
+      -8.0,
+      2.0,
+      10.0,
+      6.0
+    ],
+    "median": 2.0,
+    "positive": 6,
+    "execution_delta": [
+      -4.0,
+      5.0,
+      8.0,
+      4.0,
+      -2.0,
+      8.0,
+      23.0,
+      18.0,
+      8.0
+    ],
+    "profile_vs_independent": [
+      2.0,
+      1.0,
+      1.0,
+      8.0,
+      -8.0,
+      0.0
+    ]
+  },
+  "sglang": {
+    "positive": 23,
+    "median_pct": 0.527097903245776,
+    "time_weighted_pct": 0.34489384059138706,
+    "min_pct": -0.34501061571125946,
+    "max_pct": 1.7506961889739263,
+    "by_length": {
+      "64": 0.5032807482898249,
+      "128": 0.8015338533690297,
+      "256": 0.6205078598377045,
+      "512": 0.5702359005021362,
+      "1024": 0.306145310916095,
+      "2048": 0.2589899478956048
+    }
+  },
+  "ultrafast": {
+    "n_rows": 23,
+    "n_primary": 16,
+    "changed": [
+      "Opus 5.5"
+    ],
+    "primary_median": 1.490331384557245,
+    "board_median": 1.5095268047651902,
+    "max_abs_difference": 0.0,
+    "variants_median": 74.5,
+    "range": [
+      1.1030223942865773,
+      1.7336113816890417
+    ],
+    "primary_ambiguous": {
+      "0.01": 1,
+      "0.1": 2,
+      "0.5": 7,
+      "1": 12
+    },
+    "primary_unrestricted_crossovers": 5,
+    "display_ambiguous": {
+      "0.01": 1,
+      "0.1": 2,
+      "0.5": 7,
+      "1": 11
+    },
+    "display_unrestricted_crossovers": 3,
+    "crossing_primary": 3,
+    "crossing_display": 2,
+    "fable_advantage_pct": 0.00933920950099143,
+    "tps_advantage_pct": 0.004849853063282339,
+    "variant_range": [
+      5,
+      193
+    ]
+  },
+  "protocol_sequential_pct": [
+    47.30538922155688,
+    3.409090909090917
+  ],
+  "contrast_deltas": [
+    [
+      "R020",
+      "hidden passes",
+      4.0
+    ],
+    [
+      "R020",
+      "fast1 count",
+      5.0
+    ],
+    [
+      "R020",
+      "effective geomean vs eager",
+      -0.13
+    ],
+    [
+      "R040",
+      "reported average speedup",
+      -3.51
+    ],
+    [
+      "R040",
+      "reported average speedup",
+      -3.97
+    ],
+    [
+      "R040",
+      "reported average speedup",
+      0.0
+    ],
+    [
+      "R050",
+      "speedup",
+      -18.02
+    ],
+    [
+      "R129",
+      "correct percent",
+      12.5
+    ],
+    [
+      "R129",
+      "correct-set mean speedup",
+      -0.14
+    ]
+  ],
+  "screen": {
+    "screened_out": 920,
+    "seed": 89,
+    "excluded_full": 14,
+    "included": 119,
+    "duplicate": 573,
+    "date": 17,
+    "unretrieved": 17,
+    "nonpaper": 295
+  }
+}

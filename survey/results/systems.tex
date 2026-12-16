@@ -1,0 +1,37 @@
+\multicolumn{5}{@{}l}{\textit{Knobs and template parameters}} \\
+SwizzlePerf~\cite{R018} & HIP mapping & Prompted remap & Cache counters & MI300X \\
+Contour~\cite{R087} & Mapping & Expand knobs & Legality, time & Gemmini \\
+\midrule
+\multicolumn{5}{@{}l}{\textit{Kernel implementations}} \\
+AsmEvo~\cite{R086} & AMD ISA & Assembly edits & Replay, time & MI308X \\
+AI as a Compiler~\cite{R021} & PTX & Lower Triton & Differential tests & B200 \\
+AI CUDA Engineer~\cite{R024} & CUDA & Evolution & Lint, counters & H100 \\
+STARK~\cite{R046} & CUDA & Tree search & Tests, latency & A100 \\
+Kevin~\cite{R076} & CUDA & Multi-turn RL & Best valid time & H200 \\
+CUDA Agent~\cite{R066} & CUDA & Staged RL & Threshold reward & H20 \\
+CUDA-L2~\cite{R070} & HGEMM & Staged RL & Speed, counters & A100 \\
+KForge~\cite{R044} & CUDA, Metal & Port and refine & MPS traces & M4 Max \\
+CuTeGen~\cite{R031} & CuTe & Staged repair & Errors, profiles & RTX 4090 \\
+Geak~\cite{R058} & Triton & Retrieval, repair & Error traces & MI300X \\
+KernelBand~\cite{R055} & Triton & Bandit allocation & Saturation & H20 \\
+GPU Forecasters~\cite{S0254} & Triton & Surrogate ranking & Speed labels & A100 \\
+Dr. Kernel~\cite{R067} & Triton & Turn-level RL & Profile reward & H100 \\
+Kernel-Smith~\cite{S0464} & Triton & Evolution, SFT/RL & Archive scores & H200 \\
+KCert~\cite{R020} & MLIR & Pass search & Verified rules & GH200 \\
+AccelOpt~\cite{R093} & NKI & Memory, beam & Profile contrasts & Trainium \\
+MaxKernel~\cite{R085} & Pallas & Beam search & XProf timing & TPU v6e \\
+AscendCraft~\cite{R090} & Ascend C & DSL lowering & Pass diagnostics & 910B2 \\
+MusaCoder~\cite{R078} & MUSA & Execution RL & Legality, speed & S5000 \\
+TileCas~\cite{S0510} & TileLang & Cascade & Tests, time & R9700 \\
+\midrule
+\multicolumn{5}{@{}l}{\textit{Graph boundaries and cross-kernel schedules}} \\
+Xe-Forge~\cite{R088} & Fusion & Staged rewrites & Device events & Arc B70 \\
+DRTriton~\cite{R064} & Fusion & Fragment search & Program time & H100 \\
+CUCo~\cite{R033} & Collectives & Overlap search & MPI checks & A100 \\
+ForgeMegakernel~\cite{R027} & Decode & Milestones & State checks & H100 \\
+\midrule
+\multicolumn{5}{@{}l}{\textit{Engine code and runtime policy}} \\
+EngineTailor~\cite{R005} & Engine & Delegated edits & End-to-end time & Orin \\
+RSInfer~\cite{R003} & Live code & Hot updates & Traffic replay & SM100 \\
+FleetRSI~\cite{R001} & Serving & Pooled trials & Throughput & H20 \\
+DuoDiscover~\cite{R100} & Runtime & Proxy allocation & Full evaluations & B200 \\

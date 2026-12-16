@@ -1,0 +1,3539 @@
+%%% -*-BibTeX-*-
+%%% Do NOT edit. File created by BibTeX with style
+%%% ACM-Reference-Format-Journals [18-Jan-2012].
+
+\begin{thebibliography}{285}
+
+%%% ====================================================================
+%%% NOTE TO THE USER: you can override these defaults by providing
+%%% customized versions of any of these macros before the \bibliography
+%%% command.  Each of them MUST provide its own final punctuation,
+%%% except for \shownote{} and \showURL{}.  The latter does
+%%% not use final punctuation, in order to avoid confusing it with
+%%% the Web address.
+%%%
+%%% To suppress output of a particular field, define its macro to expand
+%%% to an empty string, or better, \unskip, like this:
+%%%
+%%% \newcommand{\showURL}[1]{\unskip}   % LaTeX syntax
+%%%
+%%% \def \showURL #1{\unskip}           % plain TeX syntax
+%%%
+%%% ====================================================================
+
+\ifx \showCODEN    \undefined \def \showCODEN     #1{\unskip}     \fi
+\ifx \showISBNx    \undefined \def \showISBNx     #1{\unskip}     \fi
+\ifx \showISBNxiii \undefined \def \showISBNxiii  #1{\unskip}     \fi
+\ifx \showISSN     \undefined \def \showISSN      #1{\unskip}     \fi
+\ifx \showLCCN     \undefined \def \showLCCN      #1{\unskip}     \fi
+\ifx \shownote     \undefined \def \shownote      #1{#1}          \fi
+\ifx \showarticletitle \undefined \def \showarticletitle #1{#1}   \fi
+\ifx \showURL      \undefined \def \showURL       {\relax}        \fi
+% The following commands are used for tagged output and should be
+% invisible to TeX
+\providecommand\bibfield[2]{#2}
+\providecommand\bibinfo[2]{#2}
+\providecommand\natexlab[1]{#1}
+\providecommand\showeprint[2][]{arXiv:#2}
+\makeatletter
+\@ifundefined{NAT@parse@date}{}{\let\NAT@parse@date@orig\NAT@parse@date}
+\@ifundefined{NAT@parse@date}{}{\def\NAT@parse@date#1#2#3#4#5#6@@{\NAT@parse@date@orig#1#2#3#4#5#6@@\def\NAT@tempyear{0000}\def\NAT@tempexlab{{?}}\ifx\NAT@year\NAT@tempyear\ifx\NAT@exlab\NAT@tempexlab\def\NAT@date{[n.\,d.]}\else\edef\NAT@date{[n.\,d.]\NAT@exlab}\fi\fi}}
+\makeatother
+
+\bibitem[Abhyankar et~al\mbox{.}(2026)]%
+        {R025}
+\bibfield{author}{\bibinfo{person}{Reyna Abhyankar}, \bibinfo{person}{Dylan
+  Lim}, \bibinfo{person}{Drew Wadsworth}, \bibinfo{person}{Venkata~Hasith
+  Vattikuti}, {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{Together Compiler: Continual Compilation for AI
+  Inference}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2611.14681v1}{arXiv:2611.14681v1}}.
+\newblock
+
+
+\bibitem[Agarwal et~al\mbox{.}(2026a)]%
+        {S0344}
+\bibfield{author}{\bibinfo{person}{Gaurav Agarwal}, \bibinfo{person}{Ashish
+  Garg}, {and} \bibinfo{person}{Isha Singhal}.}
+  \bibinfo{year}{2026}\natexlab{a}.
+\newblock \bibinfo{title}{{How Much of a Real Workload Can LLM-Generated GPU
+  Kernels Actually Reach?}}
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2609.21058v1}{arXiv:2609.21058v1}}.
+\newblock
+
+
+\bibitem[Agarwal et~al\mbox{.}(2026b)]%
+        {R100}
+\bibfield{author}{\bibinfo{person}{Shubham Agarwal}, \bibinfo{person}{Akshat
+  Gupta}, \bibinfo{person}{Mike Heddes}, \bibinfo{person}{Dilara Soylu},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{b}.
+\newblock \bibinfo{title}{{DuoDiscover: Scaling Autonomous Discovery Beyond the
+  Evaluation Bottleneck}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2610.17184v1}{arXiv:2610.17184v1}}.
+\newblock
+
+
+\bibitem[Agrawal et~al\mbox{.}(2025)]%
+        {R104}
+\bibfield{author}{\bibinfo{person}{Lakshya~A Agrawal},
+  \bibinfo{person}{Shangyin Tan}, \bibinfo{person}{Dilara Soylu},
+  \bibinfo{person}{Noah Ziems}, {et~al\mbox{.}}}
+  \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{{GEPA: Reflective Prompt Evolution Can Outperform
+  Reinforcement Learning}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2507.19457v2}{arXiv:2507.19457v2}}.
+\newblock
+
+
+\bibitem[Ahmed et~al\mbox{.}(2026)]%
+        {S0513}
+\bibfield{author}{\bibinfo{person}{Cheikh Ahmed}, \bibinfo{person}{Zhiyu
+  Zhang}, \bibinfo{person}{Kun Mao}, \bibinfo{person}{Yong Zhang}, {and}
+  \bibinfo{person}{Zirui Zhou}.} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{Organon : From Evolutionary Search to Recursive
+  Self-Improving Agents for Scientific Discovery}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2610.33046v1}{arXiv:2610.33046v1}}.
+\newblock
+
+
+\bibitem[{AKO4ALL contributors}(2026)]%
+        {R152}
+\bibfield{author}{\bibinfo{person}{{AKO4ALL contributors}}.}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{AKO4ALL: Agentic Kernel Optimization for All}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://github.com/TongmingLAIC/AKO4ALL}{GitHub,
+  accessed Dec. 16}}.
+\newblock
+\urldef\tempurl%
+\url{https://github.com/TongmingLAIC/AKO4ALL}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Amdahl(1967)]%
+        {amdahl}
+\bibfield{author}{\bibinfo{person}{Gene~M. Amdahl}.}
+  \bibinfo{year}{1967}\natexlab{}.
+\newblock \bibinfo{title}{{Validity of the Single Processor Approach to
+  Achieving Large Scale Computing Capabilities}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://doi.org/10.1145/1465482.1465560}{AFIPS
+  Spring Joint Computer Conference, 483--485}}.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.1145/1465482.1465560}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Andrews and Witteveen(2025)]%
+        {R059}
+\bibfield{author}{\bibinfo{person}{Martin Andrews} {and} \bibinfo{person}{Sam
+  Witteveen}.} \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{{GPU Kernel Scientist: An LLM-Driven Framework for
+  Iterative Kernel Optimization}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2506.20807v2}{arXiv:2506.20807v2}}.
+\newblock
+
+
+\bibitem[Andrulis et~al\mbox{.}(2026)]%
+        {R140}
+\bibfield{author}{\bibinfo{person}{Tanner Andrulis}, \bibinfo{person}{Michael
+  Gilbert}, \bibinfo{person}{Vivienne Sze}, {and} \bibinfo{person}{Joel~S.
+  Emer}.} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{Fast and Fusiest: An Optimal Fusion-Aware Mapper for
+  Accelerator Design}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2602.15166v2}{arXiv:2602.15166v2}}.
+\newblock
+
+
+\bibitem[Armbruster(2024)]%
+        {R149}
+\bibfield{author}{\bibinfo{person}{Alex Armbruster}.}
+  \bibinfo{year}{2024}\natexlab{}.
+\newblock \bibinfo{title}{{How To Write A Fast Matrix Multiplication From
+  Scratch With Tensor Cores}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://alexarmbr.github.io/2024/08/10/How-To-Write-A-Fast-Matrix-Multiplication-From-Scratch-With-Tensor-Cores.html}{Technical
+  blog}}.
+\newblock
+\urldef\tempurl%
+\url{https://alexarmbr.github.io/2024/08/10/How-To-Write-A-Fast-Matrix-Multiplication-From-Scratch-With-Tensor-Cores.html}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Bai et~al\mbox{.}(2026)]%
+        {S0186}
+\bibfield{author}{\bibinfo{person}{Haolei Bai}, \bibinfo{person}{Lingcheng
+  Kong}, \bibinfo{person}{Xueyi Chen}, \bibinfo{person}{Jianmian Wang},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{DICE: Diffusion Large Language Models Excel at
+  Generating CUDA Kernels}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2602.11715v2}{arXiv:2602.11715v2}}.
+\newblock
+
+
+\bibitem[Bao et~al\mbox{.}(2026)]%
+        {S0385}
+\bibfield{author}{\bibinfo{person}{Youwei Bao}, \bibinfo{person}{Chengpeng
+  Wang}, {and} \bibinfo{person}{Simin Chen}.} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{God Does Not Play Dice: Enforcing Batch Invariance
+  in Agentic Kernel Generation}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2610.36623v1}{arXiv:2610.36623v1}}.
+\newblock
+
+
+\bibitem[Barnes(2026)]%
+        {S0492}
+\bibfield{author}{\bibinfo{person}{Jarrod Barnes}.}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{Surprisal-Guided Selection: Compute-Optimal
+  Test-Time Strategies for Execution-Grounded Code Generation}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2602.07670v1}{arXiv:2602.07670v1}}.
+\newblock
+
+
+\bibitem[Baronio et~al\mbox{.}(2025)]%
+        {R076}
+\bibfield{author}{\bibinfo{person}{Carlo Baronio}, \bibinfo{person}{Pietro
+  Marsella}, \bibinfo{person}{Ben Pan}, \bibinfo{person}{Simon Guo},
+  {et~al\mbox{.}}} \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{{Kevin: Multi-Turn RL for Generating CUDA Kernels}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2507.11948v1}{arXiv:2507.11948v1}}.
+\newblock
+
+
+\bibitem[Bhattacharjee et~al\mbox{.}(2026)]%
+        {R041}
+\bibfield{author}{\bibinfo{person}{Arijit Bhattacharjee}, \bibinfo{person}{Heng
+  Ping}, \bibinfo{person}{Son~Vu Le}, \bibinfo{person}{Paul Bogdan},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{OptiML: An End-to-End Framework for Program
+  Synthesis and CUDA Kernel Optimization}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2602.12305v1}{arXiv:2602.12305v1}}.
+\newblock
+
+
+\bibitem[Bi et~al\mbox{.}(2026)]%
+        {R131}
+\bibfield{author}{\bibinfo{person}{Zhen Bi}, \bibinfo{person}{Xueshu Chen},
+  \bibinfo{person}{Luoyang Sun}, \bibinfo{person}{Yuhang Yao}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{From Throughput to Deployment Decisions:
+  Roofline-Based Diagnosis for On-Device LLM Inference}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2602.11506v5}{arXiv:2602.11506v5}}.
+\newblock
+
+
+\bibitem[Boehm(2022)]%
+        {R151}
+\bibfield{author}{\bibinfo{person}{Simon Boehm}.}
+  \bibinfo{year}{2022}\natexlab{}.
+\newblock \bibinfo{title}{{How to Optimize a CUDA Matmul Kernel for cuBLAS-like
+  Performance: A Worklog}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://siboehm.com/articles/22/CUDA-MMM}{Technical
+  blog}}.
+\newblock
+\urldef\tempurl%
+\url{https://siboehm.com/articles/22/CUDA-MMM}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Bolet et~al\mbox{.}(2025)]%
+        {R132}
+\bibfield{author}{\bibinfo{person}{Gregory Bolet}, \bibinfo{person}{Giorgis
+  Georgakoudis}, \bibinfo{person}{Konstantinos Parasyris},
+  \bibinfo{person}{Harshitha Menon}, {et~al\mbox{.}}}
+  \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{{Counting Without Running: Evaluating LLMs' Reasoning
+  About Code Complexity}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2512.04355v1}{arXiv:2512.04355v1}}.
+\newblock
+
+
+\bibitem[Brabec et~al\mbox{.}(2025)]%
+        {S0140}
+\bibfield{author}{\bibinfo{person}{Matyáš Brabec}, \bibinfo{person}{Jiří
+  Klepl}, \bibinfo{person}{Michal Töpfer}, {and} \bibinfo{person}{Martin
+  Kruliš}.} \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{{Tutoring LLM into a Better CUDA Optimizer}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2510.16933v1}{arXiv:2510.16933v1}}.
+\newblock
+
+
+\bibitem[Brodsky et~al\mbox{.}(2026)]%
+        {S0256}
+\bibfield{author}{\bibinfo{person}{Joshua Brodsky}, \bibinfo{person}{Dhravid
+  Kumar}, \bibinfo{person}{Savini Kashmira}, \bibinfo{person}{Jayanaka
+  Danatanarayana}, {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{Kernel Forge: An Agent Harness for LLM-based
+  Generation and Optimization of CUDA Kernels}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2607.24762v1}{arXiv:2607.24762v1}}.
+\newblock
+
+
+\bibitem[Browne et~al\mbox{.}(2026)]%
+        {R097}
+\bibfield{author}{\bibinfo{person}{Archibald Browne}, \bibinfo{person}{Eugene
+  Lee}, {and} \bibinfo{person}{Cristopher Salvi}.}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{Proving LLM-Generated GPU Kernels Correct and Safe:
+  Floating-Point Verification in Lean and VerCors}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2610.24548v1}{arXiv:2610.24548v1}}.
+\newblock
+
+
+\bibitem[Budanaz et~al\mbox{.}(2026)]%
+        {R133}
+\bibfield{author}{\bibinfo{person}{Yakup~Koray Budanaz},
+  \bibinfo{person}{Lorenzo Paleari}, \bibinfo{person}{Marcin Copik},
+  \bibinfo{person}{Alexandru Calotoiu}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{HPCAgent-Bench: A Framework for Sound Benchmarking
+  of Code-Optimizing Agents, Harnesses, and Skills}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2610.20673v2}{arXiv:2610.20673v2}}.
+\newblock
+
+
+\bibitem[Cao et~al\mbox{.}(2026a)]%
+        {R054}
+\bibfield{author}{\bibinfo{person}{Shiyi Cao}, \bibinfo{person}{Ziming Mao},
+  \bibinfo{person}{Joseph~E. Gonzalez}, {and} \bibinfo{person}{Ion Stoica}.}
+  \bibinfo{year}{2026}\natexlab{a}.
+\newblock \bibinfo{title}{{K-Search: LLM Kernel Generation via Co-Evolving
+  Intrinsic World Model}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2602.19128v2}{arXiv:2602.19128v2}}.
+\newblock
+
+
+\bibitem[Cao et~al\mbox{.}(2026b)]%
+        {R037}
+\bibfield{author}{\bibinfo{person}{Shiyi Cao}, \bibinfo{person}{Ziming Mao},
+  \bibinfo{person}{Dacheng Li}, \bibinfo{person}{Joseph~E. Gonzalez},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{b}.
+\newblock \bibinfo{title}{{Evolving Agent Teams}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2610.36848v1}{arXiv:2610.36848v1}}.
+\newblock
+
+
+\bibitem[Cao et~al\mbox{.}(2026c)]%
+        {R080}
+\bibfield{author}{\bibinfo{person}{Xinzi Cao}, \bibinfo{person}{Jianyang Zhai},
+  \bibinfo{person}{Pengfei Li}, \bibinfo{person}{Zhiheng Hu}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{c}.
+\newblock \bibinfo{title}{{AscendKernelGen: A Systematic Study of LLM-Based
+  Kernel Generation for Neural Processing Units}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2601.07160v2}{arXiv:2601.07160v2}}.
+\newblock
+
+
+\bibitem[Carreon et~al\mbox{.}(2025)]%
+        {S0491}
+\bibfield{author}{\bibinfo{person}{Anthony Carreon}, \bibinfo{person}{Vansh
+  Sharma}, {and} \bibinfo{person}{Venkat Raman}.}
+  \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{{Automated Design Optimization via Strategic Search
+  with Large Language Models}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2511.22651v2}{arXiv:2511.22651v2}}.
+\newblock
+
+
+\bibitem[Chatterjee et~al\mbox{.}(2025)]%
+        {S0150}
+\bibfield{author}{\bibinfo{person}{Bodhisatwa Chatterjee},
+  \bibinfo{person}{Drew Zagieboylo}, \bibinfo{person}{Sana Damani},
+  \bibinfo{person}{Siva Hari}, {and} \bibinfo{person}{Christos Kozyrakis}.}
+  \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{{ProofWright: Towards Agentic Formal Verification of
+  CUDA}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2511.12294v2}{arXiv:2511.12294v2}}.
+\newblock
+
+
+\bibitem[Chatterjee et~al\mbox{.}(2026)]%
+        {S0401}
+\bibfield{author}{\bibinfo{person}{Bodhisatwa Chatterjee},
+  \bibinfo{person}{Mohamed Tarek~Ibn Ziad}, \bibinfo{person}{Sana Damani},
+  \bibinfo{person}{Siva Kumar~Sastry Hari}, {and} \bibinfo{person}{Christos
+  Kozyrakis}.} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{KernelArmor: End-to-End Agentic System for
+  Establishing Memory and Thread Safety for CUDA}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2611.18754v2}{arXiv:2611.18754v2}}.
+\newblock
+
+
+\bibitem[Che and Peng(2026)]%
+        {S0248}
+\bibfield{author}{\bibinfo{person}{Shuai Che} {and} \bibinfo{person}{Gang
+  Peng}.} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{KernelBrain: Coarse-to-Fine, Budget-Aware Search for
+  Agentic GPU Kernel Optimization}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2608.02611v1}{arXiv:2608.02611v1}}.
+\newblock
+
+
+\bibitem[Chen et~al\mbox{.}(2026h)]%
+        {S0297}
+\bibfield{author}{\bibinfo{person}{Dongjie Chen}, \bibinfo{person}{Ping Zhao},
+  \bibinfo{person}{Bohua Zhan}, \bibinfo{person}{Yulong Wang}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{h}.
+\newblock \bibinfo{title}{{Compiler-Grounded Hierarchical Diagnosis for
+  LLM-Based Triton Kernel Optimization}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2607.23089v1}{arXiv:2607.23089v1}}.
+\newblock
+
+
+\bibitem[Chen et~al\mbox{.}(2026b)]%
+        {S0426}
+\bibfield{author}{\bibinfo{person}{Feng Chen}, \bibinfo{person}{Binbin Liu},
+  \bibinfo{person}{Wenhan Han}, {and} \bibinfo{person}{Yin Zheng}.}
+  \bibinfo{year}{2026}\natexlab{b}.
+\newblock \bibinfo{title}{{SWE-GPU-Bench: Can Language Models Solve Real-World
+  GPU Software Engineering Tasks?}}
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2611.41278v1}{arXiv:2611.41278v1}}.
+\newblock
+
+
+\bibitem[Chen et~al\mbox{.}(2025a)]%
+        {R043}
+\bibfield{author}{\bibinfo{person}{Jinwu Chen}, \bibinfo{person}{Qidie Wu},
+  \bibinfo{person}{Bin Li}, \bibinfo{person}{Lin Ma}, {et~al\mbox{.}}}
+  \bibinfo{year}{2025}\natexlab{a}.
+\newblock \bibinfo{title}{{cuPilot: A Strategy-Coordinated Multi-agent
+  Framework for CUDA Kernel Evolution}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2512.16465v2}{arXiv:2512.16465v2}}.
+\newblock
+
+
+\bibitem[Chen(2026)]%
+        {S0505}
+\bibfield{author}{\bibinfo{person}{Li Chen}.} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{AutoTuneBench: Trustworthy Measurement for Agent
+  Auto-Tuning of LLM Serving Engines}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2609.18123v1}{arXiv:2609.18123v1}}.
+\newblock
+
+
+\bibitem[Chen et~al\mbox{.}(2026a)]%
+        {S0331}
+\bibfield{author}{\bibinfo{person}{Siyuan Chen}, \bibinfo{person}{Runlin Hou},
+  \bibinfo{person}{Shenxiu Wu}, \bibinfo{person}{Yansong Sun}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{a}.
+\newblock \bibinfo{title}{{Beyond Scaling: Self-Evolving LLM Agents for
+  Hardware Kernel Optimization via an Experience-Driven Workflow and Experience
+  Graph Memory}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2608.25570v1}{arXiv:2608.25570v1}}.
+\newblock
+
+
+\bibitem[Chen et~al\mbox{.}(2018)]%
+        {arxiv180204799}
+\bibfield{author}{\bibinfo{person}{Tianqi Chen}, \bibinfo{person}{Thierry
+  Moreau}, \bibinfo{person}{Ziheng Jiang}, \bibinfo{person}{Lianmin Zheng},
+  {et~al\mbox{.}}} \bibinfo{year}{2018}\natexlab{}.
+\newblock \bibinfo{title}{{TVM: An Automated End-to-End Optimizing Compiler for
+  Deep Learning}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/1802.04799v3}{arXiv:1802.04799v3}}.
+\newblock
+
+
+\bibitem[Chen et~al\mbox{.}(2026i)]%
+        {S0468}
+\bibfield{author}{\bibinfo{person}{Wentao Chen}, \bibinfo{person}{Jiace Zhu},
+  \bibinfo{person}{Xing~Zhe Chai}, \bibinfo{person}{Zeng Qu}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{i}.
+\newblock \bibinfo{title}{{From Tokens to Regions: CUDA-Sensitive Instruction
+  Tuning for GPU Kernel Generation}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2606.16231v1}{arXiv:2606.16231v1}}.
+\newblock
+
+
+\bibitem[Chen et~al\mbox{.}(2025b)]%
+        {R048}
+\bibfield{author}{\bibinfo{person}{Wentao Chen}, \bibinfo{person}{Jiace Zhu},
+  \bibinfo{person}{Qi Fan}, \bibinfo{person}{Yehan Ma}, {et~al\mbox{.}}}
+  \bibinfo{year}{2025}\natexlab{b}.
+\newblock \bibinfo{title}{{CUDA-LLM: LLMs Can Write Efficient CUDA Kernels}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2506.09092v1}{arXiv:2506.09092v1}}.
+\newblock
+
+
+\bibitem[Chen et~al\mbox{.}(2026c)]%
+        {R113}
+\bibfield{author}{\bibinfo{person}{Xueyi Chen}, \bibinfo{person}{Shiyu Liu},
+  \bibinfo{person}{Xin Jin}, \bibinfo{person}{Yuhua Zheng}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{c}.
+\newblock \bibinfo{title}{{MetaKernelBench: Measuring GPU Kernel Knowledge
+  Transfer Beyond Code}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2610.05014v1}{arXiv:2610.05014v1}}.
+\newblock
+
+
+\bibitem[Chen et~al\mbox{.}(2026f)]%
+        {S0477}
+\bibfield{author}{\bibinfo{person}{Xi Chen}, \bibinfo{person}{Ming Shen},
+  \bibinfo{person}{Haotian Yan}, \bibinfo{person}{Ruoyu Sun}, {and}
+  \bibinfo{person}{Tianjun Yao}.} \bibinfo{year}{2026}\natexlab{f}.
+\newblock \bibinfo{title}{{Beyond Experience: Knowledge-Guided Evolution for
+  NPU Kernel Generation}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2610.27588v1}{arXiv:2610.27588v1}}.
+\newblock
+
+
+\bibitem[Chen et~al\mbox{.}(2026d)]%
+        {R062}
+\bibfield{author}{\bibinfo{person}{Yaojian Chen}, \bibinfo{person}{Dazhi Peng},
+  \bibinfo{person}{Yiyun Zheng}, \bibinfo{person}{Zhui Zhu}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{d}.
+\newblock \bibinfo{title}{{ForgeKernel: Self-Evolving Kernels Catching and
+  Surpassing Experts and Agents}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2611.04998v1}{arXiv:2611.04998v1}}.
+\newblock
+
+
+\bibitem[Chen et~al\mbox{.}(2026e)]%
+        {R036}
+\bibfield{author}{\bibinfo{person}{Yaojian Chen}, \bibinfo{person}{Dazhi Peng},
+  \bibinfo{person}{Zhui Zhu}, \bibinfo{person}{Leshan Li}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{e}.
+\newblock \bibinfo{title}{{JustGoal: With Only a Goal, the AI Baseline Is Above
+  the Expert Kernels}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2610.36434v1}{arXiv:2610.36434v1}}.
+\newblock
+
+
+\bibitem[Chen et~al\mbox{.}(2026g)]%
+        {S0380}
+\bibfield{author}{\bibinfo{person}{Yupeng Chen}, \bibinfo{person}{Kunxiang
+  Zhao}, \bibinfo{person}{Xingjian Wang}, \bibinfo{person}{Yue Zhao},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{g}.
+\newblock \bibinfo{title}{{TrainBridge: Agentic NPU Training Optimization
+  Guided by GPU Compilation Evidence}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2610.29171v1}{arXiv:2610.29171v1}}.
+\newblock
+
+
+\bibitem[Cheng et~al\mbox{.}(2026)]%
+        {R078}
+\bibfield{author}{\bibinfo{person}{Kun Cheng}, \bibinfo{person}{Songshuo Lu},
+  \bibinfo{person}{Sicong Liao}, \bibinfo{person}{Tankun Li}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{MusaCoder: Native GPU Kernel Generation with
+  Full-Stack Training on Moore Threads GPU}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2606.04847v1}{arXiv:2606.04847v1}}.
+\newblock
+
+
+\bibitem[{Chitu contributors}(2026)]%
+        {chitu950}
+\bibfield{author}{\bibinfo{person}{{Chitu contributors}}.}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{Ultra-low-latency inference on Ascend 950DT}}.
+\newblock \bibinfo{howpublished}{Release guide (in Chinese), 2026-12-14}.
+\newblock
+\urldef\tempurl%
+\url{https://github.com/thu-pacman/chitu/blob/6f0bf97fe4a8be8dbe0389c195185a1700093020/docs/zh/LOW_LATENCY_INFER_ON_950.md}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Chong et~al\mbox{.}(2026)]%
+        {S0252}
+\bibfield{author}{\bibinfo{person}{Yee~Hin Chong}, \bibinfo{person}{Jiaming
+  Wu}, \bibinfo{person}{Youhui Zhang}, {and} \bibinfo{person}{Peng Qu}.}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{Towards Feedback-to-Plan Decisions for Self-Evolving
+  LLM Agents in CUDA Kernel Generation}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2605.26720v1}{arXiv:2605.26720v1}}.
+\newblock
+
+
+\bibitem[Chu et~al\mbox{.}(2025)]%
+        {R016}
+\bibfield{author}{\bibinfo{person}{Ruifan Chu}, \bibinfo{person}{Anbang Wang},
+  \bibinfo{person}{Xiuxiu Bai}, \bibinfo{person}{Shuai Liu}, {et~al\mbox{.}}}
+  \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{{GPU Kernel Optimization Beyond Full Builds: An LLM
+  Framework with Minimal Executable Programs}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2512.22147v1}{arXiv:2512.22147v1}}.
+\newblock
+
+
+\bibitem[Chun(2026)]%
+        {S0387}
+\bibfield{author}{\bibinfo{person}{Byonggon Chun}.}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{A Case Study of a Multi-Agent Kernel-Optimization
+  Loop That Learns a New AI Accelerator}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2610.38329v1}{arXiv:2610.38329v1}}.
+\newblock
+
+
+\bibitem[Costa et~al\mbox{.}(2026)]%
+        {R021}
+\bibfield{author}{\bibinfo{person}{François Costa}, \bibinfo{person}{Charly
+  Castes}, \bibinfo{person}{Thomas Bourgeat}, {and} \bibinfo{person}{Azalia
+  Mirhoseini}.} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{AI as a Compiler: Compiling Triton kernels without
+  the Triton compiler}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2609.36800v1}{arXiv:2609.36800v1}}.
+\newblock
+
+
+\bibitem[Dai et~al\mbox{.}(2026)]%
+        {R066}
+\bibfield{author}{\bibinfo{person}{Weinan Dai}, \bibinfo{person}{Hanlin Wu},
+  \bibinfo{person}{Qiying Yu}, \bibinfo{person}{Huan-ang Gao}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{CUDA Agent: Large-Scale Agentic RL for
+  High-Performance CUDA Kernel Generation}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2602.24286v1}{arXiv:2602.24286v1}}.
+\newblock
+
+
+\bibitem[Dao et~al\mbox{.}(2022)]%
+        {arxiv220514135}
+\bibfield{author}{\bibinfo{person}{Tri Dao}, \bibinfo{person}{Daniel~Y. Fu},
+  \bibinfo{person}{Stefano Ermon}, \bibinfo{person}{Atri Rudra},
+  {et~al\mbox{.}}} \bibinfo{year}{2022}\natexlab{}.
+\newblock \bibinfo{title}{{FlashAttention: Fast and Memory-Efficient Exact
+  Attention with IO-Awareness}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2205.14135v2}{arXiv:2205.14135v2}}.
+\newblock
+
+
+\bibitem[Davis et~al\mbox{.}(2026)]%
+        {R014}
+\bibfield{author}{\bibinfo{person}{Joshua~H. Davis}, \bibinfo{person}{Klaudiusz
+  Rydzy}, \bibinfo{person}{Srinivasan Ramesh}, \bibinfo{person}{Aadit Nilay},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{KEET: Explaining Performance of GPU Kernels Using
+  LLM Agents}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2605.04467v1}{arXiv:2605.04467v1}}.
+\newblock
+
+
+\bibitem[Ding et~al\mbox{.}(2026)]%
+        {R004}
+\bibfield{author}{\bibinfo{person}{Yaoyao Ding}, \bibinfo{person}{Qidong Su},
+  \bibinfo{person}{Baorun Mu}, \bibinfo{person}{Yang Hu}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{$\mu$Smith: An Agentic Factory for the Fastest
+  Specialized LLM Serving Engines}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2612.02898v1}{arXiv:2612.02898v1}}.
+\newblock
+
+
+\bibitem[Dong et~al\mbox{.}(2025)]%
+        {R046}
+\bibfield{author}{\bibinfo{person}{Juncheng Dong}, \bibinfo{person}{Yang Yang},
+  \bibinfo{person}{Tao Liu}, \bibinfo{person}{Yang Wang}, {et~al\mbox{.}}}
+  \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{{STARK: Strategic Team of Agents for Refining
+  Kernels}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2510.16996v1}{arXiv:2510.16996v1}}.
+\newblock
+
+
+\bibitem[Dong et~al\mbox{.}(2026a)]%
+        {S0493}
+\bibfield{author}{\bibinfo{person}{Kris~Shengjun Dong}, \bibinfo{person}{Sahil
+  Modi}, \bibinfo{person}{Dima Nikiforov}, \bibinfo{person}{Sana Damani},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{a}.
+\newblock \bibinfo{title}{{KernelBlaster: Continual Cross-Task CUDA
+  Optimization via Memory-Augmented In-Context Reinforcement Learning}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2602.14293v1}{arXiv:2602.14293v1}}.
+\newblock
+
+
+\bibitem[Dong et~al\mbox{.}(2026b)]%
+        {S0392}
+\bibfield{author}{\bibinfo{person}{Shengjun~Kris Dong}, \bibinfo{person}{Dima
+  Nikiforov}, \bibinfo{person}{Sahil Modi}, \bibinfo{person}{Sana Damani},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{b}.
+\newblock \bibinfo{title}{{ModelBlaster: Closing the Performance Gap through
+  Learning-Augmented Agents Across Models, Kernels and Hardware Backends}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2611.04104v1}{arXiv:2611.04104v1}}.
+\newblock
+
+
+\bibitem[Du et~al\mbox{.}(2026a)]%
+        {S0464}
+\bibfield{author}{\bibinfo{person}{He Du}, \bibinfo{person}{Qiming Ge},
+  \bibinfo{person}{Jiakai Hu}, \bibinfo{person}{Aijun Yang}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{a}.
+\newblock \bibinfo{title}{{Kernel-Smith: A Unified Recipe for Evolutionary
+  Kernel Optimization}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2603.28342v2}{arXiv:2603.28342v2}}.
+\newblock
+
+
+\bibitem[Du et~al\mbox{.}(2025)]%
+        {S0170}
+\bibfield{author}{\bibinfo{person}{Jinye Du}, \bibinfo{person}{Quan Yuan},
+  \bibinfo{person}{Zuyao Zhang}, \bibinfo{person}{Yanzhi Yi}, {et~al\mbox{.}}}
+  \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{{AKG kernel Agent: A Multi-Agent Framework for
+  Cross-Platform Kernel Synthesis}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2512.23424v1}{arXiv:2512.23424v1}}.
+\newblock
+
+
+\bibitem[Du et~al\mbox{.}(2026b)]%
+        {S0450}
+\bibfield{author}{\bibinfo{person}{Mingzhe Du}, \bibinfo{person}{Anh~Tuan Luu},
+  \bibinfo{person}{Dong Huang}, {and} \bibinfo{person}{See-Kiong Ng}.}
+  \bibinfo{year}{2026}\natexlab{b}.
+\newblock \bibinfo{title}{{Dragstrip: Measuring GPU Optimization by Coding
+  Agents as Pass Rates Approach Saturation}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2612.21036v1}{arXiv:2612.21036v1}}.
+\newblock
+
+
+\bibitem[Du et~al\mbox{.}(2026c)]%
+        {S0504}
+\bibfield{author}{\bibinfo{person}{Mingzhe Du}, \bibinfo{person}{Anh~Tuan Luu},
+  \bibinfo{person}{Dong Huang}, {and} \bibinfo{person}{See-Kiong Ng}.}
+  \bibinfo{year}{2026}\natexlab{c}.
+\newblock \bibinfo{title}{{Measuring the Checker: Mutation Analysis for
+  GPU-Kernel Benchmark Oracles}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2609.22220v1}{arXiv:2609.22220v1}}.
+\newblock
+
+
+\bibitem[Du et~al\mbox{.}(2026d)]%
+        {R050}
+\bibfield{author}{\bibinfo{person}{Weihua Du}, \bibinfo{person}{Jingming Zhuo},
+  \bibinfo{person}{Yixin Dong}, \bibinfo{person}{Andre~Wang He},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{d}.
+\newblock \bibinfo{title}{{AdaExplore: Failure-Driven Adaptation and
+  Diversity-Preserving Search for Efficient Kernel Generation}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2604.16625v3}{arXiv:2604.16625v3}}.
+\newblock
+
+
+\bibitem[Fabritiis and Doerr(2026)]%
+        {S0442}
+\bibfield{author}{\bibinfo{person}{Gianni~De Fabritiis} {and}
+  \bibinfo{person}{Stefan Doerr}.} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{AI agents write the fastest GPU molecular dynamics
+  engine}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2612.15283v1}{arXiv:2612.15283v1}}.
+\newblock
+
+
+\bibitem[Fan et~al\mbox{.}(2026a)]%
+        {S0475}
+\bibfield{author}{\bibinfo{person}{Longxiao Fan}, \bibinfo{person}{Tao Zhang},
+  \bibinfo{person}{Han Yan}, \bibinfo{person}{Jiajun Li}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{a}.
+\newblock \bibinfo{title}{{From Experience to Expertise: Adoption-Aware Memory
+  Learning for Data-Scarce NPU Kernel Synthesis}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2609.35568v1}{arXiv:2609.35568v1}}.
+\newblock
+
+
+\bibitem[Fan et~al\mbox{.}(2026b)]%
+        {R039}
+\bibfield{author}{\bibinfo{person}{Qi Fan}, \bibinfo{person}{An Zou}, {and}
+  \bibinfo{person}{Yehan Ma}.} \bibinfo{year}{2026}\natexlab{b}.
+\newblock \bibinfo{title}{{CUDA-Harness: Harnessing Agentic CUDA Kernel
+  Generation and Optimization from Natural Language}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2609.00058v1}{arXiv:2609.00058v1}}.
+\newblock
+
+
+\bibitem[Fu et~al\mbox{.}(2026)]%
+        {R063}
+\bibfield{author}{\bibinfo{person}{Dayuan Fu}, \bibinfo{person}{Mohan Jiang},
+  \bibinfo{person}{Tongyu Wang}, \bibinfo{person}{Dian Yang}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{daVinci-kernel: Co-Evolving Skill Selection,
+  Summarization, and Utilization via RL for GPU Kernel Optimization}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2606.16497v3}{arXiv:2606.16497v3}}.
+\newblock
+
+
+\bibitem[Gai et~al\mbox{.}(2026)]%
+        {S0279}
+\bibfield{author}{\bibinfo{person}{Jiading Gai}, \bibinfo{person}{Shuai Zhang},
+  \bibinfo{person}{Kaj Bostrom}, \bibinfo{person}{Jin Huang}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{Optimizing CUDA like a Human: Micro-Profiling Tools
+  as Expert Surrogates for LLM-Based GPU Kernel Optimization}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2606.26453v2}{arXiv:2606.26453v2}}.
+\newblock
+
+
+\bibitem[Gallego(2026)]%
+        {S0244}
+\bibfield{author}{\bibinfo{person}{Víctor Gallego}.}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{Metal-Sci: A Scientific Compute Benchmark for
+  Evolutionary LLM Kernel Search on Apple Silicon}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2605.09708v2}{arXiv:2605.09708v2}}.
+\newblock
+
+
+\bibitem[Gao et~al\mbox{.}(2026a)]%
+        {S0453}
+\bibfield{author}{\bibinfo{person}{Lin Gao}, \bibinfo{person}{Ziqi Liu}, {and}
+  \bibinfo{person}{Zhe Xiao}.} \bibinfo{year}{2026}\natexlab{a}.
+\newblock \bibinfo{title}{{Bundle Within, Hand Off Across: Decision Ownership
+  for LLM Kernel Optimization}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2612.23217v1}{arXiv:2612.23217v1}}.
+\newblock
+
+
+\bibitem[Gao et~al\mbox{.}(2026c)]%
+        {R087}
+\bibfield{author}{\bibinfo{person}{Ruijie Gao}, \bibinfo{person}{Jirong Yang},
+  \bibinfo{person}{Mengtian Hong}, \bibinfo{person}{Youyou Lu},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{c}.
+\newblock \bibinfo{title}{{Contour: Extensible Mapping Surfaces for Agentic
+  Accelerator Kernel Generation}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2608.00894v4}{arXiv:2608.00894v4}}.
+\newblock
+
+
+\bibitem[Gao et~al\mbox{.}(2026b)]%
+        {S0288}
+\bibfield{author}{\bibinfo{person}{Xue-Jian Gao}, \bibinfo{person}{Deng Pan},
+  \bibinfo{person}{Yueming Su}, \bibinfo{person}{Jiasheng Li}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{b}.
+\newblock \bibinfo{title}{{CANN Bench: Benchmarking Agent Generated Kernels
+  against Real NPU and Algorithmic Limits}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2607.20518v1}{arXiv:2607.20518v1}}.
+\newblock
+
+
+\bibitem[Gargary et~al\mbox{.}(2026)]%
+        {S0508}
+\bibfield{author}{\bibinfo{person}{Ashkan~Vedadi Gargary},
+  \bibinfo{person}{Guido Martínez}, \bibinfo{person}{Sebastian Burckhardt},
+  \bibinfo{person}{Gabriel Ebner}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{RESOLVE: Language-Agnostic Validation of GPU Kernels
+  Through Testing, Reduction, and Proof}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2610.05683v1}{arXiv:2610.05683v1}}.
+\newblock
+
+
+\bibitem[Godoy et~al\mbox{.}(2023)]%
+        {S0457}
+\bibfield{author}{\bibinfo{person}{William~F. Godoy}, \bibinfo{person}{Pedro
+  Valero-Lara}, \bibinfo{person}{Keita Teranishi}, \bibinfo{person}{Prasanna
+  Balaprakash}, {and} \bibinfo{person}{Jeffrey~S. Vetter}.}
+  \bibinfo{year}{2023}\natexlab{}.
+\newblock \bibinfo{title}{{Evaluation of OpenAI Codex for HPC Parallel
+  Programming Models Kernel Generation}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2306.15121v1}{arXiv:2306.15121v1}}.
+\newblock
+
+
+\bibitem[Gong et~al\mbox{.}(2025)]%
+        {R081}
+\bibfield{author}{\bibinfo{person}{Junfeng Gong}, \bibinfo{person}{Zhiyi Wei},
+  \bibinfo{person}{Junying Chen}, \bibinfo{person}{Cheng Liu}, {et~al\mbox{.}}}
+  \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{{From Large to Small: Transferring CUDA Optimization
+  Expertise via Reasoning Graph}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2510.19873v1}{arXiv:2510.19873v1}}.
+\newblock
+
+
+\bibitem[Gong et~al\mbox{.}(2026)]%
+        {R137}
+\bibfield{author}{\bibinfo{person}{Yu Gong}, \bibinfo{person}{Kailash
+  Budhathoki}, \bibinfo{person}{Taeho Kim}, \bibinfo{person}{Haipeng Li},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{MonoMoE: An Efficient Fused Mega-kernel for
+  Quantized MoE Decoding}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2609.04244v1}{arXiv:2609.04244v1}}.
+\newblock
+
+
+\bibitem[Guo et~al\mbox{.}(2026b)]%
+        {S0269}
+\bibfield{author}{\bibinfo{person}{Jihu Guo}, \bibinfo{person}{Sitian Lu},
+  \bibinfo{person}{Tenghui Ma}, \bibinfo{person}{Wei Gao}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{b}.
+\newblock \bibinfo{title}{{SpecGen: Accelerating Agentic Kernel Optimization
+  with Speculative Generation}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2606.17518v1}{arXiv:2606.17518v1}}.
+\newblock
+
+
+\bibitem[Guo and Tian(2026)]%
+        {bridge}
+\bibfield{author}{\bibinfo{person}{Minxin Guo} {and} \bibinfo{person}{Yishan
+  Tian}.} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{Bridging the Gap: A Survey on LLM-Driven
+  High-Performance Kernel Generation and Optimization}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://doi.org/10.1109/BMSB69102.2026.11760794}{IEEE
+  BMSB, 1--6}}.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.1109/BMSB69102.2026.11760794}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Guo et~al\mbox{.}(2025)]%
+        {R057}
+\bibfield{author}{\bibinfo{person}{Ping Guo}, \bibinfo{person}{Chenyu Zhu},
+  \bibinfo{person}{Siyuan Chen}, \bibinfo{person}{Fei Liu}, {et~al\mbox{.}}}
+  \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{{EvoEngineer: Mastering Automated CUDA Kernel Code
+  Evolution with Large Language Models}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2510.03760v2}{arXiv:2510.03760v2}}.
+\newblock
+
+
+\bibitem[Guo et~al\mbox{.}(2026a)]%
+        {R064}
+\bibfield{author}{\bibinfo{person}{Siqi Guo}, \bibinfo{person}{Ming Lin}, {and}
+  \bibinfo{person}{Tianbao Yang}.} \bibinfo{year}{2026}\natexlab{a}.
+\newblock \bibinfo{title}{{DRTriton: Large-Scale Synthetic Data Driven
+  Reinforcement Learning for Triton Kernel Generation}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2603.21465v3}{arXiv:2603.21465v3}}.
+\newblock
+
+
+\bibitem[Gupta et~al\mbox{.}(2026)]%
+        {R053}
+\bibfield{author}{\bibinfo{person}{Raghav Gupta}, \bibinfo{person}{Akanksha
+  Jain}, \bibinfo{person}{Abraham Gonzalez}, \bibinfo{person}{Alexander
+  Novikov}, {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{ArchAgent: Agentic AI-driven Computer Architecture
+  Discovery}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2602.22425v1}{arXiv:2602.22425v1}}.
+\newblock
+
+
+\bibitem[Hammond et~al\mbox{.}(2025)]%
+        {R092}
+\bibfield{author}{\bibinfo{person}{Alec~M. Hammond}, \bibinfo{person}{Aram
+  Markosyan}, \bibinfo{person}{Aman Dontula}, \bibinfo{person}{Simon Mahns},
+  {et~al\mbox{.}}} \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{{Agentic Operator Generation for ML ASICs}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2512.10977v1}{arXiv:2512.10977v1}}.
+\newblock
+
+
+\bibitem[Han et~al\mbox{.}(2026a)]%
+        {S0281}
+\bibfield{author}{\bibinfo{person}{Yaochen Han}, \bibinfo{person}{Ke Fan},
+  \bibinfo{person}{Hongxu Jiang}, \bibinfo{person}{Wanqi Xu}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{a}.
+\newblock \bibinfo{title}{{EGG: An Expert-Guided Agent Framework for Kernel
+  Generation}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2606.26758v1}{arXiv:2606.26758v1}}.
+\newblock
+
+
+\bibitem[Han et~al\mbox{.}(2026b)]%
+        {S0194}
+\bibfield{author}{\bibinfo{person}{Yuxuan Han}, \bibinfo{person}{Meng-Hao Guo},
+  \bibinfo{person}{Zhengning Liu}, \bibinfo{person}{Wenguang Chen}, {and}
+  \bibinfo{person}{Shi-Min Hu}.} \bibinfo{year}{2026}\natexlab{b}.
+\newblock \bibinfo{title}{{Making LLMs Optimize Multi-Scenario CUDA Kernels
+  Like Experts}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2603.07169v1}{arXiv:2603.07169v1}}.
+\newblock
+
+
+\bibitem[Hari et~al\mbox{.}(2026)]%
+        {S0207}
+\bibfield{author}{\bibinfo{person}{Siva Kumar~Sastry Hari},
+  \bibinfo{person}{Vignesh Balaji}, \bibinfo{person}{Sana Damani},
+  \bibinfo{person}{Qijing Huang}, {and} \bibinfo{person}{Christos Kozyrakis}.}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{Improving Efficiency of GPU Kernel Optimization
+  Agents using a Domain-Specific Language and Speed-of-Light Guidance}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2603.29010v1}{arXiv:2603.29010v1}}.
+\newblock
+
+
+\bibitem[He et~al\mbox{.}(2026)]%
+        {R023}
+\bibfield{author}{\bibinfo{person}{Mengting He}, \bibinfo{person}{Shihao Xia},
+  \bibinfo{person}{Haomin Jia}, \bibinfo{person}{Wenfei Wu}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{M2K: Making the Model-Kernel Interface Explicit for
+  Reliable CUDA Kernel Verification}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2603.24595v2}{arXiv:2603.24595v2}}.
+\newblock
+
+
+\bibitem[Heidari and Nikolopoulos(2026)]%
+        {R030}
+\bibfield{author}{\bibinfo{person}{Sina Heidari} {and}
+  \bibinfo{person}{Dimitrios~S. Nikolopoulos}.}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{FACT: Compositional Kernel Synthesis with a
+  Three-Stage Agentic Workflow}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2604.26666v2}{arXiv:2604.26666v2}}.
+\newblock
+
+
+\bibitem[Hu et~al\mbox{.}(2025)]%
+        {R144}
+\bibfield{author}{\bibinfo{person}{William Hu}, \bibinfo{person}{Drew
+  Wadsworth}, \bibinfo{person}{Sean Siddens}, \bibinfo{person}{Stanley Winata},
+  {et~al\mbox{.}}} \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{{HipKittens: Fast and Furious AMD Kernels}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2511.08083v1}{arXiv:2511.08083v1}}.
+\newblock
+
+
+\bibitem[Hu and Zhou(2025)]%
+        {S0137}
+\bibfield{author}{\bibinfo{person}{Yi Hu} {and} \bibinfo{person}{Huiyang
+  Zhou}.} \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{{LLM-Powered Code Analysis and Optimization for
+  Gaussian Splatting Kernels}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2509.25626v2}{arXiv:2509.25626v2}}.
+\newblock
+
+
+\bibitem[Hu et~al\mbox{.}(2026)]%
+        {R106}
+\bibfield{author}{\bibinfo{person}{Zhengyu Hu}, \bibinfo{person}{Zheyuan Xiao},
+  \bibinfo{person}{Yike Wang}, \bibinfo{person}{Hamish Ivison},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{Infrathon: Benchmarking Language Agents for
+  Real-World, Long-Horizon AI Infra Optimization}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2611.11995v2}{arXiv:2611.11995v2}}.
+\newblock
+
+
+\bibitem[Huang et~al\mbox{.}(2026d)]%
+        {S0472}
+\bibfield{author}{\bibinfo{person}{Jinjun Huang}, \bibinfo{person}{Zhongzhen
+  Wen}, \bibinfo{person}{Tongtong Xu}, \bibinfo{person}{Meng Yan},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{d}.
+\newblock \bibinfo{title}{{RealisticTritonBench: A Benchmark for Triton-Kernel
+  Generation in Real-World AI Frameworks}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2608.12004v1}{arXiv:2608.12004v1}}.
+\newblock
+
+
+\bibitem[Huang et~al\mbox{.}(2026e)]%
+        {S0323}
+\bibfield{author}{\bibinfo{person}{Jin Huang}, \bibinfo{person}{Shuai Zhang},
+  \bibinfo{person}{Jiading Gai}, \bibinfo{person}{Vihang Patil},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{e}.
+\newblock \bibinfo{title}{{A Fast Kernel Is Not a Ship: Field Lessons from
+  Agentic Optimization in vLLM}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2612.15505v1}{arXiv:2612.15505v1}}.
+\newblock
+
+
+\bibitem[Huang et~al\mbox{.}(2026b)]%
+        {R013}
+\bibfield{author}{\bibinfo{person}{Qijing Huang}, \bibinfo{person}{Sana
+  Damani}, \bibinfo{person}{Zhifan Ye}, \bibinfo{person}{Athinagoras
+  Skiadopoulos}, {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{b}.
+\newblock \bibinfo{title}{{SOLAR: AI-Powered Speed-of-Light Performance
+  Analysis}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2606.26383v2}{arXiv:2606.26383v2}}.
+\newblock
+
+
+\bibitem[Huang et~al\mbox{.}(2026a)]%
+        {S0466}
+\bibfield{author}{\bibinfo{person}{Zixuan Huang}, \bibinfo{person}{Da Chen},
+  \bibinfo{person}{Kecheng Huang}, \bibinfo{person}{Lihao Yin},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{a}.
+\newblock \bibinfo{title}{{Kernel Foundry: A Diagnosis-driven Evolutionary
+  Kernel Optimizer with Multi-Experts}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2605.30359v2}{arXiv:2605.30359v2}}.
+\newblock
+
+
+\bibitem[Huang et~al\mbox{.}(2026c)]%
+        {R011}
+\bibfield{author}{\bibinfo{person}{Ziyu Huang}, \bibinfo{person}{Antian Liang},
+  \bibinfo{person}{Tianwei Qiao}, \bibinfo{person}{Sicheng He},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{c}.
+\newblock \bibinfo{title}{{WeaveProfiler: Automated Intra-Kernel GPU Profiling
+  for Modern AI Workloads}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2612.06990v1}{arXiv:2612.06990v1}}.
+\newblock
+
+
+\bibitem[Huang et~al\mbox{.}(2026f)]%
+        {R136}
+\bibfield{author}{\bibinfo{person}{Ziyu Huang}, \bibinfo{person}{Yangjie Zhou},
+  \bibinfo{person}{Chenhao Zhu}, \bibinfo{person}{Peng Yu}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{f}.
+\newblock \bibinfo{title}{{Weave: Fine-Grained Dynamic SM Scheduling in an MoE
+  Megakernel for Compute-Communication Overlap}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2609.21483v3}{arXiv:2609.21483v3}}.
+\newblock
+
+
+\bibitem[{Huawei Code Model Team} et~al\mbox{.}(2026)]%
+        {R077}
+\bibfield{author}{\bibinfo{person}{{Huawei Code Model Team}},
+  \bibinfo{person}{Bin Wang}, \bibinfo{person}{Bin Yu}, \bibinfo{person}{Bing
+  Wang}, {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{AscendLLM: Agentic Post-Training for Ascend Kernel
+  Generation and Optimization}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2612.09625v1}{arXiv:2612.09625v1}}.
+\newblock
+
+
+\bibitem[{Infinigence AI}(2026a)]%
+        {infsol}
+\bibfield{author}{\bibinfo{person}{{Infinigence AI}}.}
+  \bibinfo{year}{2026}\natexlab{a}.
+\newblock \bibinfo{title}{{Agentic infrastructure across four SOL-ExecBench
+  tracks}}.
+\newblock \bibinfo{howpublished}{Engineering report (in Chinese), 2026-10-28}.
+\newblock
+\urldef\tempurl%
+\url{https://www.infinigence-ai.com/news-updates/250.html}
+\showURL{%
+\tempurl}
+
+
+\bibitem[{Infinigence AI}(2026b)]%
+        {infsys}
+\bibfield{author}{\bibinfo{person}{{Infinigence AI}}.}
+  \bibinfo{year}{2026}\natexlab{b}.
+\newblock \bibinfo{title}{{Engineering recursive self-improvement for inference
+  infrastructure}}.
+\newblock \bibinfo{howpublished}{Engineering report (in Chinese), 2026-11-12}.
+\newblock
+\urldef\tempurl%
+\url{https://www.infinigence-ai.com/news-updates/253.html}
+\showURL{%
+\tempurl}
+
+
+\bibitem[{Infinigence AI}(2026c)]%
+        {hiker}
+\bibfield{author}{\bibinfo{person}{{Infinigence AI}}.}
+  \bibinfo{year}{2026}\natexlab{c}.
+\newblock \bibinfo{title}{{From infrastructure support to self-improvement at
+  MEET 2027}}.
+\newblock \bibinfo{howpublished}{Event report (in Chinese), 2026-12-11}.
+\newblock
+\urldef\tempurl%
+\url{https://www.infinigence-ai.com/news-updates/268.html}
+\showURL{%
+\tempurl}
+
+
+\bibitem[{Infinigence AI}(2026d)]%
+        {infwechat}
+\bibfield{author}{\bibinfo{person}{{Infinigence AI}}.}
+  \bibinfo{year}{2026}\natexlab{d}.
+\newblock \bibinfo{title}{{How can more tokens produce more useful results?
+  Lessons from SOL-ExecBench}}.
+\newblock \bibinfo{howpublished}{WeChat (in Chinese).
+  \href{https://www.infinigence-ai.com/news-updates/253.html}{Publisher
+  cross-reference}}.
+\newblock
+\urldef\tempurl%
+\url{https://mp.weixin.qq.com/s?__biz=MzkyNjYwMTAxNg==&mid=2247507660&idx=1&sn=f9779ad39e9c979638b0be62fb4adeb8}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Jaber and Jaber(2026a)]%
+        {R052}
+\bibfield{author}{\bibinfo{person}{Jaber Jaber} {and} \bibinfo{person}{Osama
+  Jaber}.} \bibinfo{year}{2026}\natexlab{a}.
+\newblock \bibinfo{title}{{AutoKernel: Autonomous GPU Kernel Optimization via
+  Iterative Agent-Driven Search}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2603.21331v1}{arXiv:2603.21331v1}}.
+\newblock
+
+
+\bibitem[Jaber and Jaber(2026b)]%
+        {R029}
+\bibfield{author}{\bibinfo{person}{Jaber Jaber} {and} \bibinfo{person}{Osama
+  Jaber}.} \bibinfo{year}{2026}\natexlab{b}.
+\newblock \bibinfo{title}{{AutoMegaKernel: A Statically-Checked Agent Harness
+  for Self-Retargeting Megakernel Synthesis}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2606.09682v1}{arXiv:2606.09682v1}}.
+\newblock
+
+
+\bibitem[Jarmusch et~al\mbox{.}(2026)]%
+        {R139}
+\bibfield{author}{\bibinfo{person}{Aaron Jarmusch}, \bibinfo{person}{Connor
+  Vitz}, {and} \bibinfo{person}{Sunita Chandrasekaran}.}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{Execution-Centric Characterization of FP8 Matrix
+  Cores, Asynchronous Execution, and Structured Sparsity on AMD MI300A}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2602.10262v1}{arXiv:2602.10262v1}}.
+\newblock
+
+
+\bibitem[Jiang et~al\mbox{.}(2026)]%
+        {S0363}
+\bibfield{author}{\bibinfo{person}{Yehong Jiang}, \bibinfo{person}{Sheng Chen},
+  \bibinfo{person}{Fangwen Fu}, \bibinfo{person}{Yen-Kuang Chen},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{SyclKittens: A Tile Programming Model for
+  Programmers and Coding Agents on Intel GPUs}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2610.04277v2}{arXiv:2610.04277v2}}.
+\newblock
+
+
+\bibitem[{JiQizhixin}(2026)]%
+        {qingwx}
+\bibfield{author}{\bibinfo{person}{{JiQizhixin}}.}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{Qingcheng.AI reports high-speed DeepSeek decoding on
+  Ascend 950}}.
+\newblock \bibinfo{howpublished}{WeChat (in Chinese), 2026-12-15.
+  \href{https://www.xinfinite.net/t/topic/24540}{Archived repost}}.
+\newblock
+\urldef\tempurl%
+\url{https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651080768&idx=1&sn=14f7d9ba9ce2e2abde68f0630247962a}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Kalade and Schelle(2025)]%
+        {R125}
+\bibfield{author}{\bibinfo{person}{Sarunas Kalade} {and}
+  \bibinfo{person}{Graham Schelle}.} \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{{NPUEval: Optimizing NPU Kernels with LLMs and Open
+  Source Compilers}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2507.14403v1}{arXiv:2507.14403v1}}.
+\newblock
+
+
+\bibitem[Karten et~al\mbox{.}(2026)]%
+        {S0502}
+\bibfield{author}{\bibinfo{person}{Seth Karten}, \bibinfo{person}{Alex~L.
+  Zhang}, \bibinfo{person}{Kevin Thomas}, \bibinfo{person}{Sebastian Müller},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{Prime Agent: A Self-Improving RLM Harness}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2608.23552v1}{arXiv:2608.23552v1}}.
+\newblock
+
+
+\bibitem[Kaur et~al\mbox{.}(2026)]%
+        {S0431}
+\bibfield{author}{\bibinfo{person}{Simran Kaur}, \bibinfo{person}{Evan Becker},
+  \bibinfo{person}{Benjamin Bowman}, \bibinfo{person}{Aditya Golatkar},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{Agent Memory Scaling Laws for Verified Trainium
+  Kernel Generation}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2612.04978v1}{arXiv:2612.04978v1}}.
+\newblock
+
+
+\bibitem[Ke et~al\mbox{.}(2026)]%
+        {S0474}
+\bibfield{author}{\bibinfo{person}{Changxin Ke}, \bibinfo{person}{Rui Zhang},
+  \bibinfo{person}{Zixiang Fang}, \bibinfo{person}{Zhenghong Li},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{KernelZero: Co-Evolving Proposer and Coder for
+  Continuously Improved GPU Kernel Generation}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2609.33074v2}{arXiv:2609.33074v2}}.
+\newblock
+
+
+\bibitem[Khan et~al\mbox{.}(2026)]%
+        {S0254}
+\bibfield{author}{\bibinfo{person}{Zaid Khan}, \bibinfo{person}{Justin Chih-Yao
+  Chen}, \bibinfo{person}{Jaemin Cho}, \bibinfo{person}{Elias Stengel-Eskin},
+  {and} \bibinfo{person}{Mohit Bansal}.} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{GPU Forecasters: Language Models as Selective
+  Surrogates for Kernel Runtime Optimization}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2605.31464v1}{arXiv:2605.31464v1}}.
+\newblock
+
+
+\bibitem[Kong et~al\mbox{.}(2025)]%
+        {R082}
+\bibfield{author}{\bibinfo{person}{Lingcheng Kong}, \bibinfo{person}{Jiateng
+  Wei}, \bibinfo{person}{Hanzhang Shen}, {and} \bibinfo{person}{Huan Wang}.}
+  \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{{ConCuR: Conciseness Makes State-of-the-Art Kernel
+  Generation}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2510.07356v1}{arXiv:2510.07356v1}}.
+\newblock
+
+
+\bibitem[Kumar et~al\mbox{.}(2026)]%
+        {S0328}
+\bibfield{author}{\bibinfo{person}{Gokul~Karthik Kumar}, \bibinfo{person}{Yotam
+  Perlitz}, \bibinfo{person}{Corey Lammie}, \bibinfo{person}{Andrea
+  Giovannini}, {and} \bibinfo{person}{Katja Hose}.}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{DataKernelBench: Can LLMs Optimize Database Queries
+  on GPUs?}}
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2608.25061v3}{arXiv:2608.25061v3}}.
+\newblock
+
+
+\bibitem[Kundu et~al\mbox{.}(2026)]%
+        {R038}
+\bibfield{author}{\bibinfo{person}{Joyjit Kundu}, \bibinfo{person}{Ben
+  Stoffelen}, \bibinfo{person}{Kaili Wang}, \bibinfo{person}{Peter Vrancx},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{KernelArc: A Multi-Agent Framework for GPU Kernel
+  Optimization}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2608.17071v2}{arXiv:2608.17071v2}}.
+\newblock
+
+
+\bibitem[Lange et~al\mbox{.}(2025)]%
+        {R024}
+\bibfield{author}{\bibinfo{person}{Robert~Tjarko Lange}, \bibinfo{person}{Qi
+  Sun}, \bibinfo{person}{Aaditya Prasad}, \bibinfo{person}{Maxence Faldor},
+  {et~al\mbox{.}}} \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{{Towards Robust Agentic CUDA Kernel Benchmarking,
+  Verification, and Optimization}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2509.14279v1}{arXiv:2509.14279v1}}.
+\newblock
+
+
+\bibitem[Lei et~al\mbox{.}(2025)]%
+        {S0149}
+\bibfield{author}{\bibinfo{person}{Kelun Lei}, \bibinfo{person}{Hailong Yang},
+  \bibinfo{person}{Huaitao Zhang}, \bibinfo{person}{Xin You}, {et~al\mbox{.}}}
+  \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{{PRAGMA: A Profiling-Reasoned Multi-Agent Framework
+  for Automatic Kernel Optimization}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2511.06345v2}{arXiv:2511.06345v2}}.
+\newblock
+
+
+\bibitem[Li et~al\mbox{.}(2025f)]%
+        {S0489}
+\bibfield{author}{\bibinfo{person}{Annan Li}, \bibinfo{person}{Chufan Wu},
+  \bibinfo{person}{Zengle Ge}, \bibinfo{person}{Yee~Hin Chong},
+  {et~al\mbox{.}}} \bibinfo{year}{2025}\natexlab{f}.
+\newblock \bibinfo{title}{{The FM Agent}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2510.26144v2}{arXiv:2510.26144v2}}.
+\newblock
+
+
+\bibitem[Li et~al\mbox{.}(2025b)]%
+        {R102}
+\bibfield{author}{\bibinfo{person}{Chunyi Li}, \bibinfo{person}{Longfei Li},
+  \bibinfo{person}{Zicheng Zhang}, \bibinfo{person}{Xiaohong Liu},
+  {et~al\mbox{.}}} \bibinfo{year}{2025}\natexlab{b}.
+\newblock \bibinfo{title}{{Using GUI Agent for Electronic Design Automation}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2512.11611v1}{arXiv:2512.11611v1}}.
+\newblock
+
+
+\bibitem[Li et~al\mbox{.}(2026i)]%
+        {S0410}
+\bibfield{author}{\bibinfo{person}{Chengxi Li}, \bibinfo{person}{Liang Xiao},
+  \bibinfo{person}{Yutao Wang}, \bibinfo{person}{Wenhao Lin}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{i}.
+\newblock \bibinfo{title}{{EDAGoat: An EDA-Aware Agent for Project-Level GPU
+  Optimization}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2611.27196v1}{arXiv:2611.27196v1}}.
+\newblock
+
+
+\bibitem[Li et~al\mbox{.}(2026c)]%
+        {R114}
+\bibfield{author}{\bibinfo{person}{Daifeng Li}, \bibinfo{person}{Huiqiang
+  Jiang}, \bibinfo{person}{Chengruidong Zhang}, \bibinfo{person}{Wei Wu},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{c}.
+\newblock \bibinfo{title}{{D2K-Bench: Can LLM Agents Turn Expert Designs into
+  Efficient GPU Kernels?}}
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2610.03226v1}{arXiv:2610.03226v1}}.
+\newblock
+
+
+\bibitem[Li et~al\mbox{.}(2025c)]%
+        {R069}
+\bibfield{author}{\bibinfo{person}{Haonan Li}, \bibinfo{person}{Keyu Man},
+  \bibinfo{person}{Partha Kanuparthy}, \bibinfo{person}{Hanning Chen},
+  {et~al\mbox{.}}} \bibinfo{year}{2025}\natexlab{c}.
+\newblock \bibinfo{title}{{TritonForge: Profiling-Guided Framework for
+  Automated Triton Kernel Optimization}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2512.09196v2}{arXiv:2512.09196v2}}.
+\newblock
+
+
+\bibitem[Li et~al\mbox{.}(2025a)]%
+        {R118}
+\bibfield{author}{\bibinfo{person}{Jianling Li}, \bibinfo{person}{Shangzhan
+  Li}, \bibinfo{person}{Zhenye Gao}, \bibinfo{person}{Qi Shi}, {et~al\mbox{.}}}
+  \bibinfo{year}{2025}\natexlab{a}.
+\newblock \bibinfo{title}{{TritonBench: Benchmarking Large Language Model
+  Capabilities for Generating Triton Operators}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2502.14752v1}{arXiv:2502.14752v1}}.
+\newblock
+
+
+\bibitem[Li et~al\mbox{.}(2026m)]%
+        {R027}
+\bibfield{author}{\bibinfo{person}{Leshan Li}, \bibinfo{person}{Zhui Zhu},
+  \bibinfo{person}{Xianglong Deng}, \bibinfo{person}{Yaojian Chen},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{m}.
+\newblock \bibinfo{title}{{ForgeMegakernel: A General Framework for Efficient
+  Auto-Regressive Model Decode Megakernels}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2609.12379v1}{arXiv:2609.12379v1}}.
+\newblock
+
+
+\bibitem[Li et~al\mbox{.}(2020)]%
+        {arxiv200203794}
+\bibfield{author}{\bibinfo{person}{Mingzhen Li}, \bibinfo{person}{Yi Liu},
+  \bibinfo{person}{Xiaoyan Liu}, \bibinfo{person}{Qingxiao Sun},
+  {et~al\mbox{.}}} \bibinfo{year}{2020}\natexlab{}.
+\newblock \bibinfo{title}{{The Deep Learning Compiler: A Comprehensive
+  Survey}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2002.03794v4}{arXiv:2002.03794v4}}.
+\newblock
+
+
+\bibitem[Li et~al\mbox{.}(2026b)]%
+        {S0239}
+\bibfield{author}{\bibinfo{person}{Shiyang Li}, \bibinfo{person}{Haoyang Chen},
+  \bibinfo{person}{Mattia Fazzini}, {and} \bibinfo{person}{Caiwen Ding}.}
+  \bibinfo{year}{2026}\natexlab{b}.
+\newblock \bibinfo{title}{{CUDABeaver: Benchmarking LLM-Based Automated CUDA
+  Debugging}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2605.08455v2}{arXiv:2605.08455v2}}.
+\newblock
+
+
+\bibitem[Li et~al\mbox{.}(2026g)]%
+        {S0310}
+\bibfield{author}{\bibinfo{person}{Shiyang Li}, \bibinfo{person}{Guangyan Sun},
+  \bibinfo{person}{Jinwei Tang}, \bibinfo{person}{Yanzhi Wang},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{g}.
+\newblock \bibinfo{title}{{SparseDitto: An Agentic Sparse Compilation Framework
+  through Architecture-Aware Synthesis on GPUs}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2608.05033v3}{arXiv:2608.05033v3}}.
+\newblock
+
+
+\bibitem[Li et~al\mbox{.}(2025d)]%
+        {R074}
+\bibfield{author}{\bibinfo{person}{Shangzhan Li}, \bibinfo{person}{Zefan Wang},
+  \bibinfo{person}{Ye He}, \bibinfo{person}{Yuxuan Li}, {et~al\mbox{.}}}
+  \bibinfo{year}{2025}\natexlab{d}.
+\newblock \bibinfo{title}{{AutoTriton: Automatic Triton Programming with
+  Reinforcement Learning in LLMs}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2507.05687v1}{arXiv:2507.05687v1}}.
+\newblock
+
+
+\bibitem[Li et~al\mbox{.}(2026k)]%
+        {R065}
+\bibfield{author}{\bibinfo{person}{Shiyang Li}, \bibinfo{person}{Zijian Zhang},
+  \bibinfo{person}{Winson Chen}, \bibinfo{person}{Yuebo Luo}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{k}.
+\newblock \bibinfo{title}{{StitchCUDA: An Automated Multi-Agents End-to-End GPU
+  Programing Framework with Rubric-based Agentic Reinforcement Learning}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2603.02637v2}{arXiv:2603.02637v2}}.
+\newblock
+
+
+\bibitem[Li et~al\mbox{.}(2026l)]%
+        {S0240}
+\bibfield{author}{\bibinfo{person}{Shiyang Li}, \bibinfo{person}{Zijian Zhang},
+  \bibinfo{person}{Guangyan Sun}, \bibinfo{person}{Yuebo Luo}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{l}.
+\newblock \bibinfo{title}{{CUDAHercules: Benchmarking Hardware-Aware
+  Expert-level CUDA Optimization for LLMs}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2605.08467v1}{arXiv:2605.08467v1}}.
+\newblock
+
+
+\bibitem[Li et~al\mbox{.}(2026a)]%
+        {S0471}
+\bibfield{author}{\bibinfo{person}{Tankun Li}, \bibinfo{person}{Zhi Chen},
+  {and} \bibinfo{person}{Yaohua Tang}.} \bibinfo{year}{2026}\natexlab{a}.
+\newblock \bibinfo{title}{{LEAP: Lean Environment-Feedback via Adaptive Pruning
+  for Code RL in GPU Kernel Generation}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2608.01804v2}{arXiv:2608.01804v2}}.
+\newblock
+
+
+\bibitem[Li et~al\mbox{.}(2026e)]%
+        {S0500}
+\bibfield{author}{\bibinfo{person}{Tingxi Li}, \bibinfo{person}{Ravishka
+  Rathnasuriya}, {and} \bibinfo{person}{Wei Yang}.}
+  \bibinfo{year}{2026}\natexlab{e}.
+\newblock \bibinfo{title}{{Correct but Slow: An Empirical Study of the GPU
+  Kernel Evaluation Gap in Modern Domain-Specific Languages}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2607.04454v3}{arXiv:2607.04454v3}}.
+\newblock
+
+
+\bibitem[Li et~al\mbox{.}(nd)]%
+        {tianlin}
+\bibfield{author}{\bibinfo{person}{Tianlin Li}, \bibinfo{person}{Chenxi Yang},
+  \bibinfo{person}{Qitong Sun}, \bibinfo{person}{Xiaoyu Zhang},
+  \bibinfo{person}{Qiang Hu}, \bibinfo{person}{Zhe Tang},
+  \bibinfo{person}{Sheng Chen}, \bibinfo{person}{Fei Yang},
+  \bibinfo{person}{Aishan Liu}, \bibinfo{person}{Xianglong Liu},
+  \bibinfo{person}{Chao Shen}, \bibinfo{person}{Yves Le~Traon}, {and}
+  \bibinfo{person}{Yang Liu}.} \bibinfo{year}{n.d.}\natexlab{}.
+\newblock \bibinfo{title}{{Recent Advances in Deep Learning Kernel Optimization
+  Using Large Language Models}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://wellido.github.io/paper/KernelLLM.pdf}{Author
+  manuscript, accessed 16 December 2026}}.
+\newblock
+\urldef\tempurl%
+\url{https://wellido.github.io/paper/KernelLLM.pdf}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Li et~al\mbox{.}(2026d)]%
+        {R010}
+\bibfield{author}{\bibinfo{person}{Wenyi Li}, \bibinfo{person}{Shaohui Peng},
+  \bibinfo{person}{Jiangwei Liu}, \bibinfo{person}{Rulan Ai}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{d}.
+\newblock \bibinfo{title}{{QiMeng-KernelAgent: Closing the Feedback-Action Loop
+  for High-Performance Kernel Generation}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2612.18369v1}{arXiv:2612.18369v1}}.
+\newblock
+
+
+\bibitem[Li et~al\mbox{.}(2025e)]%
+        {R075}
+\bibfield{author}{\bibinfo{person}{Xiaoya Li}, \bibinfo{person}{Albert Wang},
+  \bibinfo{person}{Guoyin Wang}, \bibinfo{person}{Jiwei Li}, {et~al\mbox{.}}}
+  \bibinfo{year}{2025}\natexlab{e}.
+\newblock \bibinfo{title}{{CUDA-L1: Improving CUDA Optimization via Contrastive
+  Reinforcement Learning}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2507.14111v13}{arXiv:2507.14111v13}}.
+\newblock
+
+
+\bibitem[Li et~al\mbox{.}(2026h)]%
+        {S0257}
+\bibfield{author}{\bibinfo{person}{Xuanzhe Li}, \bibinfo{person}{Ziyan Weng},
+  \bibinfo{person}{Zhiyu Zhu}, {and} \bibinfo{person}{Junhui Hou}.}
+  \bibinfo{year}{2026}\natexlab{h}.
+\newblock \bibinfo{title}{{AgentCompile: An LLM-Guided Compiler for Direct CUDA
+  Inference}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2606.07665v3}{arXiv:2606.07665v3}}.
+\newblock
+
+
+\bibitem[Li et~al\mbox{.}(2026f)]%
+        {R096}
+\bibfield{author}{\bibinfo{person}{Ziyuan Li}, \bibinfo{person}{Zihe Song},
+  \bibinfo{person}{Xiaofang Qi}, \bibinfo{person}{Wei Yang}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{f}.
+\newblock \bibinfo{title}{{KernelAudit: Contract-Aware Auditing of Validators
+  for LLM-Generated GPU Kernels}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2611.15506v1}{arXiv:2611.15506v1}}.
+\newblock
+
+
+\bibitem[Li et~al\mbox{.}(2026j)]%
+        {S0454}
+\bibfield{author}{\bibinfo{person}{Zenan Li}, \bibinfo{person}{Ziran Yang},
+  \bibinfo{person}{Mike He}, \bibinfo{person}{Zhaoyu Li}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{j}.
+\newblock \bibinfo{title}{{VeriTile: Machine-Checked Verification of Triton
+  Kernels with LLM Agents}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2612.23724v1}{arXiv:2612.23724v1}}.
+\newblock
+
+
+\bibitem[Liao et~al\mbox{.}(2025)]%
+        {S0169}
+\bibfield{author}{\bibinfo{person}{Gang Liao}, \bibinfo{person}{Hongsen Qin},
+  \bibinfo{person}{Ying Wang}, \bibinfo{person}{Alicia Golden},
+  {et~al\mbox{.}}} \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{{KernelEvolve: Scaling Agentic Kernel Coding for
+  Heterogeneous AI Accelerators at Meta}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2512.23236v4}{arXiv:2512.23236v4}}.
+\newblock
+
+
+\bibitem[Lin et~al\mbox{.}(2026)]%
+        {R130}
+\bibfield{author}{\bibinfo{person}{Edward Lin}, \bibinfo{person}{Sahil Modi},
+  \bibinfo{person}{Siva Kumar~Sastry Hari}, \bibinfo{person}{Qijing Huang},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{SOL-ExecBench: Speed-of-Light Benchmarking for
+  Real-World GPU Kernels Against Hardware Limits}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2603.19173v1}{arXiv:2603.19173v1}}.
+\newblock
+
+
+\bibitem[Lin et~al\mbox{.}(2025)]%
+        {R103}
+\bibfield{author}{\bibinfo{person}{Hongyu Lin}, \bibinfo{person}{Yuchen Li},
+  \bibinfo{person}{Haoran Luo}, \bibinfo{person}{Zhenghong Lin},
+  {et~al\mbox{.}}} \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{{TuneAgent: Agentic Operating System Kernel Tuning
+  with Reinforcement Learning}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2508.12551v2}{arXiv:2508.12551v2}}.
+\newblock
+
+
+\bibitem[Liu et~al\mbox{.}(2026a)]%
+        {R121}
+\bibfield{author}{\bibinfo{person}{Ji Liu}, \bibinfo{person}{Saptarshi
+  Majumder}, \bibinfo{person}{Yiqing Huang}, \bibinfo{person}{Wenwen Ouyang},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{a}.
+\newblock \bibinfo{title}{{AMDKernelVault: Large-Scale Datasets and Agentic
+  Training for AMD GPU Kernel Optimization}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2609.12471v1}{arXiv:2609.12471v1}}.
+\newblock
+
+
+\bibitem[Liu et~al\mbox{.}(2026d)]%
+        {R086}
+\bibfield{author}{\bibinfo{person}{Ji Liu}, \bibinfo{person}{Puyuan Yang},
+  \bibinfo{person}{Rongzhang Zheng}, \bibinfo{person}{Fan Wang},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{d}.
+\newblock \bibinfo{title}{{AsmEvo: Agentic Assembly-Level Optimization of AMD
+  GPU Kernels with Functional Equivalence Verification}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2608.20711v1}{arXiv:2608.20711v1}}.
+\newblock
+
+
+\bibitem[Liu et~al\mbox{.}(2026c)]%
+        {R067}
+\bibfield{author}{\bibinfo{person}{Wei Liu}, \bibinfo{person}{Jiawei Xu},
+  \bibinfo{person}{Yingru Li}, \bibinfo{person}{Longtao Zheng},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{c}.
+\newblock \bibinfo{title}{{Dr. Kernel: Reinforcement Learning Done Right for
+  Triton Kernel Generations}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2602.05885v2}{arXiv:2602.05885v2}}.
+\newblock
+
+
+\bibitem[Liu et~al\mbox{.}(2026b)]%
+        {R001}
+\bibfield{author}{\bibinfo{person}{Yifei Liu}, \bibinfo{person}{Junbin Pan},
+  \bibinfo{person}{Juntong Wu}, \bibinfo{person}{Junyi Chen}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{b}.
+\newblock \bibinfo{title}{{FleetRSI: Scaling Recursive Self-Improvement for LLM
+  Serving via Agent-GPU Disaggregation}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2612.16214v1}{arXiv:2612.16214v1}}.
+\newblock
+
+
+\bibitem[Luo et~al\mbox{.}(2026b)]%
+        {S0251}
+\bibfield{author}{\bibinfo{person}{Mao Luo}, \bibinfo{person}{Hongbin Li},
+  \bibinfo{person}{Feng Lin}, \bibinfo{person}{Hanling Yi}, {and}
+  \bibinfo{person}{Zhe Huang}.} \bibinfo{year}{2026}\natexlab{b}.
+\newblock \bibinfo{title}{{Agentic Kernel Optimization: Generating
+  State-of-the-Art GPU Kernels Without Hand-Written CUDA}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2608.14560v1}{arXiv:2608.14560v1}}.
+\newblock
+
+
+\bibitem[Luo et~al\mbox{.}(2026a)]%
+        {S0329}
+\bibfield{author}{\bibinfo{person}{Yuebo Luo}, \bibinfo{person}{Eliu Huerta},
+  \bibinfo{person}{Venkatram Vishwanath}, \bibinfo{person}{Caiwen Ding},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{a}.
+\newblock \bibinfo{title}{{FABRICA: Agentic CUDA-to-CSL Translation and
+  Optimization for Wafer-Scale Systems}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2608.25124v1}{arXiv:2608.25124v1}}.
+\newblock
+
+
+\bibitem[Ma et~al\mbox{.}(2026a)]%
+        {S0309}
+\bibfield{author}{\bibinfo{person}{Shuang Ma}, \bibinfo{person}{Yuyi Li},
+  \bibinfo{person}{Yihan Zhang}, \bibinfo{person}{Hezhi Xie}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{a}.
+\newblock \bibinfo{title}{{CommBench: Can LLMs Write Correct and Efficient GPU
+  Communication Code?}}
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2608.04450v1}{arXiv:2608.04450v1}}.
+\newblock
+
+
+\bibitem[Ma et~al\mbox{.}(2026b)]%
+        {S0234}
+\bibfield{author}{\bibinfo{person}{Xing Ma}, \bibinfo{person}{Yangjie Zhou},
+  \bibinfo{person}{Wu Sun}, \bibinfo{person}{Zihan Liu}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{b}.
+\newblock \bibinfo{title}{{CuBridge: An LLM-Based Framework for Understanding
+  and Reconstructing High-Performance Attention Kernels}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2605.05023v1}{arXiv:2605.05023v1}}.
+\newblock
+
+
+\bibitem[Mahmud et~al\mbox{.}(2026)]%
+        {S0470}
+\bibfield{author}{\bibinfo{person}{Quazi~Ishtiaque Mahmud},
+  \bibinfo{person}{Nesreen~K. Ahmed}, {and} \bibinfo{person}{Ali Jannesari}.}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{Multi-turn RL with Structural and Performance Aware
+  Rewards for CUDA Kernel Generation}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2607.20908v1}{arXiv:2607.20908v1}}.
+\newblock
+
+
+\bibitem[Mai et~al\mbox{.}(2026)]%
+        {R032}
+\bibfield{author}{\bibinfo{person}{Haohui Mai}, \bibinfo{person}{Xiaoyan Guo},
+  \bibinfo{person}{Xiangyun Ding}, \bibinfo{person}{Daifeng Li},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{Ave: Guiding Agentic GPU Optimization Using
+  Data-Flow Invariants}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2604.18616v2}{arXiv:2604.18616v2}}.
+\newblock
+
+
+\bibitem[Maureira et~al\mbox{.}(2026)]%
+        {S0217}
+\bibfield{author}{\bibinfo{person}{Jose Maureira},
+  \bibinfo{person}{Cristóbal~A. Navarro}, \bibinfo{person}{Hector Ferrada},
+  {and} \bibinfo{person}{Luis Veas-Castillo}.} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{Leveraging Mathematical Reasoning of LLMs for
+  Efficient GPU Thread Mapping}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2604.10387v2}{arXiv:2604.10387v2}}.
+\newblock
+
+
+\bibitem[Mukunoki et~al\mbox{.}(2026)]%
+        {S0258}
+\bibfield{author}{\bibinfo{person}{Daichi Mukunoki}, \bibinfo{person}{Ryo
+  Mikasa}, \bibinfo{person}{Shunichiro Hayashi}, \bibinfo{person}{Tetsuya
+  Hoshino}, {and} \bibinfo{person}{Takahiro Katagiri}.}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{LLM-Based Porting of Optimized C++ to CUDA Through
+  Deoptimization and Reoptimization}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2606.06063v1}{arXiv:2606.06063v1}}.
+\newblock
+
+
+\bibitem[Nagaitsev et~al\mbox{.}(2025)]%
+        {S0490}
+\bibfield{author}{\bibinfo{person}{Kirill Nagaitsev}, \bibinfo{person}{Luka
+  Grbcic}, \bibinfo{person}{Samuel Williams}, {and} \bibinfo{person}{Costin
+  Iancu}.} \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{{Optimizing PyTorch Inference with LLM-Based
+  Multi-Agent Systems}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2511.16964v2}{arXiv:2511.16964v2}}.
+\newblock
+
+
+\bibitem[Nangia et~al\mbox{.}(2026)]%
+        {R111}
+\bibfield{author}{\bibinfo{person}{Ayush Nangia}, \bibinfo{person}{Shikhar
+  Mishra}, \bibinfo{person}{Aman Gokrani}, {and} \bibinfo{person}{Paras
+  Chopra}.} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{ISO-Bench: Can Coding Agents Optimize Real-World
+  Inference Workloads?}}
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2602.19594v1}{arXiv:2602.19594v1}}.
+\newblock
+
+
+\bibitem[Nayak et~al\mbox{.}(2026)]%
+        {S0444}
+\bibfield{author}{\bibinfo{person}{Ankita Nayak}, \bibinfo{person}{Burak
+  Bartan}, \bibinfo{person}{Taras Sereda}, {and} \bibinfo{person}{Natalie
+  Serrino}.} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{Beyond Speedups: Capability, Correctness, and
+  Coverage in Agentic Kernel Generation}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2612.15895v1}{arXiv:2612.15895v1}}.
+\newblock
+
+
+\bibitem[Nguyen et~al\mbox{.}(2026)]%
+        {S0506}
+\bibfield{author}{\bibinfo{person}{Trang Nguyen}, \bibinfo{person}{Eulrang
+  Cho}, \bibinfo{person}{Bingqing Chen}, {and} \bibinfo{person}{Tim Dettmers}.}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{CliffCompaction: Cost-Efficient Compaction for
+  Long-Horizon Coding Agents}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2609.26779v1}{arXiv:2609.26779v1}}.
+\newblock
+
+
+\bibitem[Nichols et~al\mbox{.}(2024)]%
+        {S0610}
+\bibfield{author}{\bibinfo{person}{Daniel Nichols}, \bibinfo{person}{Joshua~H.
+  Davis}, \bibinfo{person}{Zhaojun Xie}, \bibinfo{person}{Arjun Rajaram}, {and}
+  \bibinfo{person}{Abhinav Bhatele}.} \bibinfo{year}{2024}\natexlab{}.
+\newblock \bibinfo{title}{{Can Large Language Models Write Parallel Code?}}
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2401.12554v3}{arXiv:2401.12554v3}}.
+\newblock
+
+
+\bibitem[Nichols et~al\mbox{.}(2025)]%
+        {S0460}
+\bibfield{author}{\bibinfo{person}{Daniel Nichols},
+  \bibinfo{person}{Konstantinos Parasyris}, \bibinfo{person}{Charles Jekel},
+  \bibinfo{person}{Abhinav Bhatele}, {and} \bibinfo{person}{Harshitha Menon}.}
+  \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{{Integrating Performance Tools in Model Reasoning for
+  GPU Kernel Optimization}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2510.17158v1}{arXiv:2510.17158v1}}.
+\newblock
+
+
+\bibitem[Nichols et~al\mbox{.}(2026)]%
+        {S0465}
+\bibfield{author}{\bibinfo{person}{Daniel Nichols},
+  \bibinfo{person}{Konstantinos Parasyris}, \bibinfo{person}{Caetano Melone},
+  \bibinfo{person}{Tal Ben-Nun}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{Record-Remix-Replay: Hierarchical GPU Kernel
+  Optimization using Evolutionary Search}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2604.11109v1}{arXiv:2604.11109v1}}.
+\newblock
+
+
+\bibitem[Nie et~al\mbox{.}(2026)]%
+        {R089}
+\bibfield{author}{\bibinfo{person}{Jiayi Nie}, \bibinfo{person}{Haoran Wu},
+  \bibinfo{person}{Yao Lai}, \bibinfo{person}{Zeyu Cao}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{KernelCraft: Benchmarking for Agentic Close-to-Metal
+  Kernel Generation on Emerging Hardware}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2603.08721v2}{arXiv:2603.08721v2}}.
+\newblock
+
+
+\bibitem[Novikov et~al\mbox{.}(2025)]%
+        {R105}
+\bibfield{author}{\bibinfo{person}{Alexander Novikov}, \bibinfo{person}{Ngân
+  V\~{u}}, \bibinfo{person}{Marvin Eisenberger}, \bibinfo{person}{Emilien
+  Dupont}, {et~al\mbox{.}}} \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{{AlphaEvolve: A coding agent for scientific and
+  algorithmic discovery}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2506.13131v1}{arXiv:2506.13131v1}}.
+\newblock
+
+
+\bibitem[{NVIDIA}(2025)]%
+        {R156}
+\bibfield{author}{\bibinfo{person}{{NVIDIA}}.} \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{{Automating GPU Kernel Generation with DeepSeek-R1
+  and Inference Time Scaling}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://developer.nvidia.com/blog/automating-gpu-kernel-generation-with-deepseek-r1-and-inference-time-scaling/}{Technical
+  blog}}.
+\newblock
+\urldef\tempurl%
+\url{https://developer.nvidia.com/blog/automating-gpu-kernel-generation-with-deepseek-r1-and-inference-time-scaling/}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Oliaro et~al\mbox{.}(2026a)]%
+        {R110}
+\bibfield{author}{\bibinfo{person}{Gabriele Oliaro}, \bibinfo{person}{Jaeseong
+  Lee}, \bibinfo{person}{Yichao Fu}, \bibinfo{person}{Zhaoyuan Su},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{a}.
+\newblock \bibinfo{title}{{FastKernels: Benchmarking GPU Kernel Generation in
+  Production}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2605.23215v3}{arXiv:2605.23215v3}}.
+\newblock
+
+
+\bibitem[Oliaro et~al\mbox{.}(2026b)]%
+        {R035}
+\bibfield{author}{\bibinfo{person}{Gabriele Oliaro}, \bibinfo{person}{Jaeseong
+  Lee}, \bibinfo{person}{Zhaoyuan Su}, \bibinfo{person}{Sreeram Vennam},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{b}.
+\newblock \bibinfo{title}{{Ask, Don't Equip: Question-Driven Coding Agents for
+  Deep Kernel Optimization}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2611.03517v1}{arXiv:2611.03517v1}}.
+\newblock
+
+
+\bibitem[Orbach et~al\mbox{.}(2026)]%
+        {S0484}
+\bibfield{author}{\bibinfo{person}{Matan Orbach}, \bibinfo{person}{Yoav
+  Kantor}, \bibinfo{person}{Ariel Gera}, {and} \bibinfo{person}{Assaf Toledo}.}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{SWE-KERNEL-BENCH: A Live Benchmark for GPU Kernel
+  Generation}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2612.21630v1}{arXiv:2612.21630v1}}.
+\newblock
+
+
+\bibitem[Ou et~al\mbox{.}(2026)]%
+        {R068}
+\bibfield{author}{\bibinfo{person}{Jiefu Ou}, \bibinfo{person}{Sapana
+  Chaudhary}, \bibinfo{person}{Kaj Bostrom}, \bibinfo{person}{Nathaniel Weir},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{MaxCode: A Max-Reward Reinforcement Learning
+  Framework for Automated Code Optimization}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2601.05475v1}{arXiv:2601.05475v1}}.
+\newblock
+
+
+\bibitem[Ouyang et~al\mbox{.}(2025)]%
+        {R119}
+\bibfield{author}{\bibinfo{person}{Anne Ouyang}, \bibinfo{person}{Simon Guo},
+  \bibinfo{person}{Simran Arora}, \bibinfo{person}{Alex~L. Zhang},
+  {et~al\mbox{.}}} \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{{KernelBench: Can LLMs Write Efficient GPU Kernels?}}
+\newblock
+  \bibinfo{howpublished}{\href{https://proceedings.mlr.press/v267/ouyang25a.html}{ICML,
+  PMLR 267, 47356--47415},
+  \href{https://arxiv.org/abs/2502.10517v1}{arXiv:2502.10517v1}}.
+\newblock
+
+
+\bibitem[Paliskara and Saroufim(2025)]%
+        {R116}
+\bibfield{author}{\bibinfo{person}{Sahan Paliskara} {and} \bibinfo{person}{Mark
+  Saroufim}.} \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{{KernelBook}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://huggingface.co/datasets/GPUMODE/KernelBook}{GPU
+  MODE dataset card}}.
+\newblock
+\urldef\tempurl%
+\url{https://huggingface.co/datasets/GPUMODE/KernelBook}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Pan et~al\mbox{.}(2026)]%
+        {S0382}
+\bibfield{author}{\bibinfo{person}{Deng Pan}, \bibinfo{person}{Xue-Jian Gao},
+  \bibinfo{person}{Junyi Fan}, \bibinfo{person}{Bin Du}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{CANNBot-CAKE: Collaborative Agentic Kernel Evolution
+  for Ascend NPU}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2610.31034v1}{arXiv:2610.31034v1}}.
+\newblock
+
+
+\bibitem[Petersen et~al\mbox{.}(2015)]%
+        {mapping}
+\bibfield{author}{\bibinfo{person}{Kai Petersen}, \bibinfo{person}{Sairam
+  Vakkalanka}, {and} \bibinfo{person}{Ludwik Kuzniarz}.}
+  \bibinfo{year}{2015}\natexlab{}.
+\newblock \bibinfo{title}{{Guidelines for conducting systematic mapping studies
+  in software engineering: An update}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://doi.org/10.1016/j.infsof.2015.03.007}{Information
+  and Software Technology 64, 1--18}}.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.1016/j.infsof.2015.03.007}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Poddar et~al\mbox{.}(2026)]%
+        {R026}
+\bibfield{author}{\bibinfo{person}{Aheli Poddar}, \bibinfo{person}{Sanskar
+  Prasad}, \bibinfo{person}{Arindam Samanta}, \bibinfo{person}{Subha
+  Chakraborty}, {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{KernelOPT: Dispatch-Aware Agentic Search for GPU
+  Kernel Optimization}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2609.30059v3}{arXiv:2609.30059v3}}.
+\newblock
+
+
+\bibitem[{QbitAI}(2026a)]%
+        {qbitsol}
+\bibfield{author}{\bibinfo{person}{{QbitAI}}.}
+  \bibinfo{year}{2026}\natexlab{a}.
+\newblock \bibinfo{title}{{An account of the Infinigence SOL-ExecBench
+  campaign}}.
+\newblock \bibinfo{howpublished}{WeChat (in Chinese), 2026-10-29.
+  \href{https://hub.baai.ac.cn/view/59155}{Archived repost}}.
+\newblock
+\urldef\tempurl%
+\url{https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247936958&idx=1&sn=651106bd96e66e4b6578ba1c26e2d0f5}
+\showURL{%
+\tempurl}
+
+
+\bibitem[{QbitAI}(2026b)]%
+        {qbitmeet}
+\bibfield{author}{\bibinfo{person}{{QbitAI}}.}
+  \bibinfo{year}{2026}\natexlab{b}.
+\newblock \bibinfo{title}{{Recursive self-improvement beyond the model at MEET
+  2027}}.
+\newblock \bibinfo{howpublished}{WeChat (in Chinese), 2026-12-15.
+  \href{https://hub.baai.ac.cn/view/60688}{Archived repost}}.
+\newblock
+\urldef\tempurl%
+\url{https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247970037&idx=2&sn=4db8712122e5fee2af5a5bbc051db34d}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Qiang et~al\mbox{.}(2026)]%
+        {R095}
+\bibfield{author}{\bibinfo{person}{Wei Qiang}, \bibinfo{person}{Ganxiang Yang},
+  \bibinfo{person}{Yi Rong}, {and} \bibinfo{person}{Ronghui Gu}.}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{TensorLean: Formal Verification of Production GPU
+  Kernels}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2612.05654v1}{arXiv:2612.05654v1}}.
+\newblock
+
+
+\bibitem[Qin(2026)]%
+        {awesome}
+\bibfield{author}{\bibinfo{person}{Haiyan Qin}.}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{Awesome LLM Kernel Agent}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://github.com/qhy991/Awesome-LLM-Kernel-Agent/tree/25170ff5bee4ff6164cd0fc553cd6edc0936fac8}{GitHub,
+  rev. 25170ff}}.
+\newblock
+\urldef\tempurl%
+\url{https://github.com/qhy991/Awesome-LLM-Kernel-Agent/tree/25170ff5bee4ff6164cd0fc553cd6edc0936fac8}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Qin et~al\mbox{.}(2026a)]%
+        {R005}
+\bibfield{author}{\bibinfo{person}{Haiyan Qin}, \bibinfo{person}{Rui Wan},
+  \bibinfo{person}{Jinchen Han}, \bibinfo{person}{Shulin Zeng},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{a}.
+\newblock \bibinfo{title}{{EngineTailor: Minimal Complete Inference Engines for
+  Agent-Driven Optimization}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2611.37129v1}{arXiv:2611.37129v1}}.
+\newblock
+
+
+\bibitem[Qin et~al\mbox{.}(2026b)]%
+        {S0722}
+\bibfield{author}{\bibinfo{person}{Xiao Qin}, \bibinfo{person}{Chunwei Xia},
+  {and} \bibinfo{person}{Zheng Wang}.} \bibinfo{year}{2026}\natexlab{b}.
+\newblock \bibinfo{title}{{Augmenting LLM Code Translation with Compiler
+  Analysis for C to Triton Kernel Generation}}.
+\newblock \bibinfo{howpublished}{2026 International Conference on
+  Supercomputing Workshops (ICS Workshops '26), Belfast, 5 pages}.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.1145/3774895.3812200}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Qiu et~al\mbox{.}(2026)]%
+        {S0501}
+\bibfield{author}{\bibinfo{person}{Junhao Qiu}, \bibinfo{person}{Zidong Wang},
+  \bibinfo{person}{Yansong Sun}, \bibinfo{person}{Zhitong Ma}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{AgenticCANN: Automated Ascend C Operator Generation
+  via Knowledge-Augmented Agentic Evolution}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2607.26661v3}{arXiv:2607.26661v3}}.
+\newblock
+
+
+\bibitem[Qu et~al\mbox{.}(2026)]%
+        {R049}
+\bibfield{author}{\bibinfo{person}{Qian Qu}, \bibinfo{person}{Hongyang Wang},
+  \bibinfo{person}{Wenbo Chen}, \bibinfo{person}{Yichuan Li}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{CompoundingKernel: Self-Improving from Zero to
+  First}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2611.19230v2}{arXiv:2611.19230v2}}.
+\newblock
+
+
+\bibitem[Ran et~al\mbox{.}(2025)]%
+        {R055}
+\bibfield{author}{\bibinfo{person}{Dezhi Ran}, \bibinfo{person}{Shuxiao Xie},
+  \bibinfo{person}{Mingfang Ji}, \bibinfo{person}{Anmin Liu}, {et~al\mbox{.}}}
+  \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{{KernelBand: Steering LLM-based Kernel Optimization
+  via Hardware-Aware Multi-Armed Bandits}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2511.18868v2}{arXiv:2511.18868v2}}.
+\newblock
+
+
+\bibitem[Ren et~al\mbox{.}(2026)]%
+        {S0494}
+\bibfield{author}{\bibinfo{person}{Xuanfei Ren}, \bibinfo{person}{Allen Nie},
+  \bibinfo{person}{Tengyang Xie}, {and} \bibinfo{person}{Ching-An Cheng}.}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{POLCA: Stochastic Generative Optimization with
+  LLM}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2603.14769v1}{arXiv:2603.14769v1}}.
+\newblock
+
+
+\bibitem[Saba et~al\mbox{.}(2026)]%
+        {R031}
+\bibfield{author}{\bibinfo{person}{Tara Saba}, \bibinfo{person}{Zhiyang Chen},
+  \bibinfo{person}{Jikai~Jason Li}, \bibinfo{person}{Anne Ouyang},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{CuTeGen: An LLM-Based Agentic Framework for
+  Generation and Optimization of High-Performance GPU Kernels using CuTe}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2604.01489v2}{arXiv:2604.01489v2}}.
+\newblock
+
+
+\bibitem[Sarkar(2026a)]%
+        {S0667}
+\bibfield{author}{\bibinfo{person}{Dipankar Sarkar}.}
+  \bibinfo{year}{2026}\natexlab{a}.
+\newblock \bibinfo{title}{{Static PTX Metrics Track Structural Kernel
+  Regressions but Miss Semantic Ones}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2607.02541v2}{arXiv:2607.02541v2}}.
+\newblock
+
+
+\bibitem[Sarkar(2026b)]%
+        {S0546}
+\bibfield{author}{\bibinfo{person}{Dipankar Sarkar}.}
+  \bibinfo{year}{2026}\natexlab{b}.
+\newblock \bibinfo{title}{{Test-Input Generation for Tensor Programs: What
+  Actually Finds Kernel Bugs}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2606.27396v2}{arXiv:2606.27396v2}}.
+\newblock
+
+
+\bibitem[Sarkar(2026c)]%
+        {S0271}
+\bibfield{author}{\bibinfo{person}{Dipankar Sarkar}.}
+  \bibinfo{year}{2026}\natexlab{c}.
+\newblock \bibinfo{title}{{The Correctness Illusion in LLM-Generated GPU
+  Kernels}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2606.20128v2}{arXiv:2606.20128v2}}.
+\newblock
+
+
+\bibitem[Sereda et~al\mbox{.}(2026)]%
+        {S0255}
+\bibfield{author}{\bibinfo{person}{Taras Sereda}, \bibinfo{person}{Burak
+  Bartan}, \bibinfo{person}{Ankita Nayak}, \bibinfo{person}{Tom~St. John},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{KForge: LLM-Driven Cross-Platform Kernel Generation
+  for AI Accelerators}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2606.02963v1}{arXiv:2606.02963v1}}.
+\newblock
+
+
+\bibitem[Sereda et~al\mbox{.}(2025)]%
+        {R044}
+\bibfield{author}{\bibinfo{person}{Taras Sereda}, \bibinfo{person}{Tom~St.
+  John}, \bibinfo{person}{Burak Bartan}, \bibinfo{person}{Natalie Serrino},
+  {et~al\mbox{.}}} \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{{KForge: Program Synthesis for Diverse AI Hardware
+  Accelerators}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2511.13274v1}{arXiv:2511.13274v1}}.
+\newblock
+
+
+\bibitem[{SGLang contributors}(2026)]%
+        {sglang}
+\bibfield{author}{\bibinfo{person}{{SGLang contributors}}.}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{[FlashAttn] Add fused Triton kernel for
+  normal\_decode\_set\_metadata}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://github.com/sgl-project/sglang/pull/20778}{GitHub
+  PR 20778, merged 22 March}}.
+\newblock
+\urldef\tempurl%
+\url{https://github.com/sgl-project/sglang/pull/20778}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Shah and Shrestha(2026)]%
+        {R127}
+\bibfield{author}{\bibinfo{person}{Rishi Shah} {and} \bibinfo{person}{Rishav
+  Shrestha}.} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{A Contract-Grade Verifier for LLM-Generated GPU
+  Kernels, and a Native Blackwell Backward for the Gated-Linear-Recurrence
+  Family}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2608.12700v2}{arXiv:2608.12700v2}}.
+\newblock
+
+
+\bibitem[Shen et~al\mbox{.}(2025)]%
+        {R034}
+\bibfield{author}{\bibinfo{person}{Aofeng Shen}, \bibinfo{person}{Chi Zhang},
+  \bibinfo{person}{Yakup Budanaz}, \bibinfo{person}{Alexandru Calotoiu},
+  {et~al\mbox{.}}} \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{{Design in Tiles: Automating GEMM Deployment on
+  Tile-Based Many-PE Accelerators}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2512.13638v2}{arXiv:2512.13638v2}}.
+\newblock
+
+
+\bibitem[Shimizu et~al\mbox{.}(2026)]%
+        {S0544}
+\bibfield{author}{\bibinfo{person}{Noritaka Shimizu},
+  \bibinfo{person}{Shigeyoshi Aoyama}, \bibinfo{person}{Yusuke Tsunoda}, {and}
+  \bibinfo{person}{Akira Nukada}.} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{AI-Assisted GPU optimization of the Stochastic
+  Variational Method for Few-Body Boson System}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2610.02745v1}{arXiv:2610.02745v1}}.
+\newblock
+
+
+\bibitem[Shiri and Hosseini(2026)]%
+        {S0422}
+\bibfield{author}{\bibinfo{person}{Pouya Shiri} {and}
+  \bibinfo{person}{Seyed~Abbas Hosseini}.} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{Red-Teaming the Reward: A Verifier and Benchmark for
+  Triton Kernel Optimization Agents}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2611.38125v1}{arXiv:2611.38125v1}}.
+\newblock
+
+
+\bibitem[Shui et~al\mbox{.}(2026)]%
+        {R101}
+\bibfield{author}{\bibinfo{person}{Yue Shui}, \bibinfo{person}{Chenyu Ma},
+  \bibinfo{person}{Hangfei Xu}, \bibinfo{person}{Shengzhao Wen},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{Harness Engineering for LLM-Driven GPU Kernel
+  Generation}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2607.17979v1}{arXiv:2607.17979v1}}.
+\newblock
+
+
+\bibitem[Si et~al\mbox{.}(2026)]%
+        {S0455}
+\bibfield{author}{\bibinfo{person}{Yuheng Si}, \bibinfo{person}{Jiacheng Lu},
+  \bibinfo{person}{Lingyi Du}, \bibinfo{person}{Linye Lyu}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{KernelRank: Benchmarking LLM Kernel Optimization for
+  RSI Infrastructure across GPU, PPU, and NPU}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2612.24105v1}{arXiv:2612.24105v1}}.
+\newblock
+
+
+\bibitem[{SLAI AI Training Platform Team} et~al\mbox{.}(2026)]%
+        {R120}
+\bibfield{author}{\bibinfo{person}{{SLAI AI Training Platform Team}},
+  \bibinfo{person}{Bingwei Zhang}, \bibinfo{person}{Jing Li},
+  \bibinfo{person}{Amir Abdullin}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{AscendGYM: A Cost-Aware Kernel Optimization
+  Benchmark for Real-World Workloads on Ascend NPUs}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2611.17621v2}{arXiv:2611.17621v2}}.
+\newblock
+
+
+\bibitem[Spector et~al\mbox{.}(2024)]%
+        {R148}
+\bibfield{author}{\bibinfo{person}{Benjamin~F. Spector},
+  \bibinfo{person}{Simran Arora}, \bibinfo{person}{Aaryan Singhal},
+  \bibinfo{person}{Daniel~Y. Fu}, {et~al\mbox{.}}}
+  \bibinfo{year}{2024}\natexlab{}.
+\newblock \bibinfo{title}{{ThunderKittens: Simple, Fast, and Adorable AI
+  Kernels}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2410.20399v1}{arXiv:2410.20399v1}}.
+\newblock
+
+
+\bibitem[Spoczynski et~al\mbox{.}(2026)]%
+        {R088}
+\bibfield{author}{\bibinfo{person}{Marcin Spoczynski}, \bibinfo{person}{Daniel
+  Fleischer}, \bibinfo{person}{Moshe Berchansky}, \bibinfo{person}{Gabriela
+  Ben-Melech Stan}, {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{Xe-Forge: Multi-Stage LLM-Powered Kernel
+  Optimization for Intel GPU}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2605.26118v1}{arXiv:2605.26118v1}}.
+\newblock
+
+
+\bibitem[Su et~al\mbox{.}(2025)]%
+        {R070}
+\bibfield{author}{\bibinfo{person}{Songqiao Su}, \bibinfo{person}{Xiaoya Li},
+  \bibinfo{person}{Albert Wang}, \bibinfo{person}{Guoyin Wang},
+  {et~al\mbox{.}}} \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{{CUDA-L2: Surpassing cuBLAS Performance for Matrix
+  Multiplication through Reinforcement Learning}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2512.02551v5}{arXiv:2512.02551v5}}.
+\newblock
+
+
+\bibitem[Sun et~al\mbox{.}(2026a)]%
+        {R040}
+\bibfield{author}{\bibinfo{person}{Qitong Sun}, \bibinfo{person}{Jun Han},
+  \bibinfo{person}{Tianlin Li}, \bibinfo{person}{Zhe Tang}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{a}.
+\newblock \bibinfo{title}{{KernelClaw: A Multi-Agent Framework for GPU Kernel
+  Optimization with Dual-Memory Mechanisms}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2603.10085v3}{arXiv:2603.10085v3}}.
+\newblock
+
+
+\bibitem[Sun et~al\mbox{.}(2026b)]%
+        {S0357}
+\bibfield{author}{\bibinfo{person}{Yuchen Sun}, \bibinfo{person}{Jinjin He},
+  \bibinfo{person}{Sinan Wang}, {and} \bibinfo{person}{Bo Zhu}.}
+  \bibinfo{year}{2026}\natexlab{b}.
+\newblock \bibinfo{title}{{GPUPhysBench: Benchmarking Coding Agents for Correct
+  and Efficient GPU Physics Simulation}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2609.35639v1}{arXiv:2609.35639v1}}.
+\newblock
+
+
+\bibitem[Sun et~al\mbox{.}(2026c)]%
+        {S0307}
+\bibfield{author}{\bibinfo{person}{Yansong Sun}, \bibinfo{person}{Shenxiu Wu},
+  \bibinfo{person}{Siyuan Chen}, \bibinfo{person}{Runlin Hou}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{c}.
+\newblock \bibinfo{title}{{Don't Regenerate, Debug: A Domain-Specific Agent for
+  Repairing Near-Miss Accelerator Kernels}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2608.02712v2}{arXiv:2608.02712v2}}.
+\newblock
+
+
+\bibitem[Swann et~al\mbox{.}(2025)]%
+        {R017}
+\bibfield{author}{\bibinfo{person}{Ryan Swann}, \bibinfo{person}{Muhammad
+  Osama}, \bibinfo{person}{Xiaohu Guo}, \bibinfo{person}{Bryant Nelson},
+  {et~al\mbox{.}}} \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{{tritonBLAS: Triton-based Analytical Approach for
+  GEMM Kernel Parameter Selection}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2512.04226v1}{arXiv:2512.04226v1}}.
+\newblock
+
+
+\bibitem[Taka et~al\mbox{.}(2025)]%
+        {R091}
+\bibfield{author}{\bibinfo{person}{Endri Taka}, \bibinfo{person}{Andre Roesti},
+  \bibinfo{person}{Joseph Melber}, \bibinfo{person}{Pranathi Vasireddy},
+  {et~al\mbox{.}}} \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{{Striking the Balance: GEMM Performance Optimization
+  Across Generations of Ryzen AI NPUs}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2512.13282v1}{arXiv:2512.13282v1}}.
+\newblock
+
+
+\bibitem[Tam et~al\mbox{.}(2026)]%
+        {S0516}
+\bibfield{author}{\bibinfo{person}{Kelvin Kiu-Wai Tam}, \bibinfo{person}{Newt
+  Hue-Nam~K. Nguyen}, \bibinfo{person}{Tianshi Zheng},
+  \bibinfo{person}{Yunxiang Mo}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{Demystifying the Autoresearch Harness: How Context
+  and Skills Shape Self-Evolving Agents}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2611.28244v1}{arXiv:2611.28244v1}}.
+\newblock
+
+
+\bibitem[Tang et~al\mbox{.}(2026b)]%
+        {S0373}
+\bibfield{author}{\bibinfo{person}{Annabelle~Sujun Tang}, \bibinfo{person}{Wei
+  Tang}, \bibinfo{person}{Songyao Jiang}, \bibinfo{person}{Tianhui Li},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{b}.
+\newblock \bibinfo{title}{{How to Train Your Little Dragon: Teaching a Small
+  Language Model to Construct and Refine GPU Optimization Scripts}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2610.20980v1}{arXiv:2610.20980v1}}.
+\newblock
+
+
+\bibitem[Tang et~al\mbox{.}(2026a)]%
+        {S0286}
+\bibfield{author}{\bibinfo{person}{Junjie Tang}, \bibinfo{person}{Jun Huan},
+  \bibinfo{person}{Hao Zhou}, \bibinfo{person}{Yuhao Zhang}, {and}
+  \bibinfo{person}{Lin Wang}.} \bibinfo{year}{2026}\natexlab{a}.
+\newblock \bibinfo{title}{{NKI-Agent: Domain-Specific Fine-Tuning and Agentic
+  Tool Use for Neuron Kernel Generation}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2607.04395v1}{arXiv:2607.04395v1}}.
+\newblock
+
+
+\bibitem[Tehrani et~al\mbox{.}(2026)]%
+        {S0461}
+\bibfield{author}{\bibinfo{person}{Ali Tehrani}, \bibinfo{person}{Yahya Emara},
+  \bibinfo{person}{Essam Wissam}, \bibinfo{person}{Wojciech Paluch},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{Fine-Tuning GPT-5 for GPU Kernel Generation}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2602.11000v1}{arXiv:2602.11000v1}}.
+\newblock
+
+
+\bibitem[Tillet(2021)]%
+        {triton}
+\bibfield{author}{\bibinfo{person}{Philippe Tillet}.}
+  \bibinfo{year}{2021}\natexlab{}.
+\newblock \bibinfo{title}{{Introducing Triton: Open-source GPU programming for
+  neural networks}}.
+\newblock \bibinfo{howpublished}{\href{https://openai.com/index/triton/}{OpenAI
+  engineering blog}}.
+\newblock
+\urldef\tempurl%
+\url{https://openai.com/index/triton/}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Tschand et~al\mbox{.}(2025)]%
+        {R018}
+\bibfield{author}{\bibinfo{person}{Arya Tschand}, \bibinfo{person}{Muhammad
+  Awad}, \bibinfo{person}{Ryan Swann}, \bibinfo{person}{Kesavan Ramakrishnan},
+  {et~al\mbox{.}}} \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{{SwizzlePerf: Hardware-Aware LLMs for GPU Kernel
+  Performance Optimization}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2508.20258v1}{arXiv:2508.20258v1}}.
+\newblock
+
+
+\bibitem[Tschand et~al\mbox{.}(2026)]%
+        {S0497}
+\bibfield{author}{\bibinfo{person}{Arya Tschand}, \bibinfo{person}{Charles
+  Hong}, \bibinfo{person}{Julian Walker}, \bibinfo{person}{Nina Cai},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{JAXBench: Benchmarking Autonomous TPU Kernel
+  Optimization}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2607.20466v1}{arXiv:2607.20466v1}}.
+\newblock
+
+
+\bibitem[Tsou and Wu(2026)]%
+        {S0479}
+\bibfield{author}{\bibinfo{person}{Jui-Chien Tsou} {and} \bibinfo{person}{Po-Yi
+  Wu}.} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{Correct First, Fast Second: What a Local 7B Code
+  Model Can and Cannot Do for GPU Kernel Optimization}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2611.12079v2}{arXiv:2611.12079v2}}.
+\newblock
+
+
+\bibitem[{Ultrafast-Bench contributors}(2026a)]%
+        {site}
+\bibfield{author}{\bibinfo{person}{{Ultrafast-Bench contributors}}.}
+  \bibinfo{year}{2026}\natexlab{a}.
+\newblock \bibinfo{title}{{Ultrafast-Bench: Leaderboard data, rendering logic
+  and checkpoint notes}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://github.com/ultrafast-bench/ultrafast-bench.github.io/tree/511f554bcdcb42274adba58ce7b62ebe54c25564}{GitHub,
+  rev. 511f554}}.
+\newblock
+\urldef\tempurl%
+\url{https://github.com/ultrafast-bench/ultrafast-bench.github.io/tree/511f554bcdcb42274adba58ce7b62ebe54c25564}
+\showURL{%
+\tempurl}
+
+
+\bibitem[{Ultrafast-Bench contributors}(2026b)]%
+        {ub}
+\bibfield{author}{\bibinfo{person}{{Ultrafast-Bench contributors}}.}
+  \bibinfo{year}{2026}\natexlab{b}.
+\newblock \bibinfo{title}{{Ultrafast-Bench: Single-stream decode task, tests,
+  and score implementation}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://github.com/ultrafast-bench/ultrafast-bench/tree/386cc8265c97b4a910caaf94bc313f7ede6aea7a/tasks/dpsk-v41f-single-stream-decode}{GitHub,
+  rev. 386cc82}}.
+\newblock
+\urldef\tempurl%
+\url{https://github.com/ultrafast-bench/ultrafast-bench/tree/386cc8265c97b4a910caaf94bc313f7ede6aea7a/tasks/dpsk-v41f-single-stream-decode}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Valero-Lara et~al\mbox{.}(2023)]%
+        {R135}
+\bibfield{author}{\bibinfo{person}{Pedro Valero-Lara}, \bibinfo{person}{Alexis
+  Huante}, \bibinfo{person}{Mustafa~Al Lail}, \bibinfo{person}{William~F.
+  Godoy}, {et~al\mbox{.}}} \bibinfo{year}{2023}\natexlab{}.
+\newblock \bibinfo{title}{{Comparing Llama-2 and GPT-3 LLMs for HPC kernels
+  generation}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2309.07103v1}{arXiv:2309.07103v1}}.
+\newblock
+
+
+\bibitem[Varadharajan et~al\mbox{.}(2026)]%
+        {R033}
+\bibfield{author}{\bibinfo{person}{Yoga Sri~Varshan Varadharajan},
+  \bibinfo{person}{Bodun Hu}, \bibinfo{person}{Saurabh Agarwal}, {and}
+  \bibinfo{person}{Aditya Akella}.} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{CUCo: An Agentic Framework for Compute and
+  Communication Co-design}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2603.02376v2}{arXiv:2603.02376v2}}.
+\newblock
+
+
+\bibitem[Veit(2026)]%
+        {R022}
+\bibfield{author}{\bibinfo{person}{Cooper Veit}.}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{Kernel Contracts: A Specification Language for ML
+  Kernel Correctness Across Heterogeneous Silicon}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2604.22032v1}{arXiv:2604.22032v1}}.
+\newblock
+
+
+\bibitem[Venkatesh et~al\mbox{.}(2026)]%
+        {R020}
+\bibfield{author}{\bibinfo{person}{Aananth Venkatesh}, \bibinfo{person}{Saurabh
+  Agarwal}, \bibinfo{person}{Yoga Sri~Varshan Varadharajan}, {and}
+  \bibinfo{person}{Aditya Akella}.} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{KCert: A Verified Optimizing Compiler for GPU
+  Kernels}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2612.18795v1}{arXiv:2612.18795v1}}.
+\newblock
+
+
+\bibitem[Wang et~al\mbox{.}(2026b)]%
+        {S0405}
+\bibfield{author}{\bibinfo{person}{Haozhe Wang}, \bibinfo{person}{Lina Chen},
+  \bibinfo{person}{Fanqi Wan}, \bibinfo{person}{Qi Han}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{b}.
+\newblock \bibinfo{title}{{Metal Sandbox: Isolated Execution and Command
+  Scheduling for GPU Coding Agents on Apple Silicon}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2611.17294v1}{arXiv:2611.17294v1}}.
+\newblock
+
+
+\bibitem[Wang et~al\mbox{.}(2026g)]%
+        {R129}
+\bibfield{author}{\bibinfo{person}{Han Wang}, \bibinfo{person}{Jintao Zhang},
+  \bibinfo{person}{Kai Jiang}, \bibinfo{person}{Haoxu Wang}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{g}.
+\newblock \bibinfo{title}{{KernelBenchX: A Comprehensive Benchmark for
+  Evaluating LLM-Generated GPU Kernels}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2605.04956v2}{arXiv:2605.04956v2}}.
+\newblock
+
+
+\bibitem[Wang et~al\mbox{.}(2026d)]%
+        {S0473}
+\bibfield{author}{\bibinfo{person}{Jinghao Wang}, \bibinfo{person}{Qiqi Gu},
+  \bibinfo{person}{Chenpeng Wu}, \bibinfo{person}{Jianguo Yao},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{d}.
+\newblock \bibinfo{title}{{HIERA: Workload-Aware Planning Across Implementation
+  Spaces for GPU Kernel Optimization}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2608.21157v1}{arXiv:2608.21157v1}}.
+\newblock
+
+
+\bibitem[Wang et~al\mbox{.}(2025b)]%
+        {R058}
+\bibfield{author}{\bibinfo{person}{Jianghui Wang}, \bibinfo{person}{Vinay
+  Joshi}, \bibinfo{person}{Saptarshi Majumder}, \bibinfo{person}{Xu Chao},
+  {et~al\mbox{.}}} \bibinfo{year}{2025}\natexlab{b}.
+\newblock \bibinfo{title}{{Geak: Introducing Triton Kernel AI Agent \&
+  Evaluation Benchmarks}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2507.23194v1}{arXiv:2507.23194v1}}.
+\newblock
+
+
+\bibitem[Wang et~al\mbox{.}(2025a)]%
+        {R146}
+\bibfield{author}{\bibinfo{person}{Lei Wang}, \bibinfo{person}{Yu Cheng},
+  \bibinfo{person}{Yining Shi}, \bibinfo{person}{Zhengju Tang},
+  {et~al\mbox{.}}} \bibinfo{year}{2025}\natexlab{a}.
+\newblock \bibinfo{title}{{TileLang: A Composable Tiled Programming Model for
+  AI Systems}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2504.17577v2}{arXiv:2504.17577v2}}.
+\newblock
+
+
+\bibitem[Wang et~al\mbox{.}(2026a)]%
+        {R085}
+\bibfield{author}{\bibinfo{person}{Shangkun Wang}, \bibinfo{person}{Nina Cai},
+  \bibinfo{person}{Charles Hoong}, \bibinfo{person}{Julian Walker},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{a}.
+\newblock \bibinfo{title}{{MaxKernel: Agentic Kernel Generation for TPUs}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2609.04523v2}{arXiv:2609.04523v2}}.
+\newblock
+
+
+\bibitem[Wang et~al\mbox{.}(2026h)]%
+        {S0451}
+\bibfield{author}{\bibinfo{person}{Wenbin Wang}, \bibinfo{person}{Junqing
+  Zhou}, \bibinfo{person}{Ethan Che}, \bibinfo{person}{Jason Ansel},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{h}.
+\newblock \bibinfo{title}{{KernelFuser: Automating Kernel Fusion with LLM
+  Agents}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2612.21258v1}{arXiv:2612.21258v1}}.
+\newblock
+
+
+\bibitem[Wang et~al\mbox{.}(2026c)]%
+        {R073}
+\bibfield{author}{\bibinfo{person}{Yaoyu Wang}, \bibinfo{person}{Hankun Dai},
+  \bibinfo{person}{Zhidong Yang}, \bibinfo{person}{Junmin Xiao},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{c}.
+\newblock \bibinfo{title}{{Mastering Sparse CUDA Generation through Pretrained
+  Models and Deep Reinforcement Learning}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://proceedings.iclr.cc/paper_files/paper/2026/file/32400dbdd8b99abe47a49e43dcb1fcf5-Paper-Conference.pdf}{ICLR}}.
+\newblock
+\urldef\tempurl%
+\url{https://proceedings.iclr.cc/paper_files/paper/2026/file/32400dbdd8b99abe47a49e43dcb1fcf5-Paper-Conference.pdf}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Wang et~al\mbox{.}(2026e)]%
+        {S0478}
+\bibfield{author}{\bibinfo{person}{Yihan Wang}, \bibinfo{person}{Peiyu Liu},
+  \bibinfo{person}{Runyu Chen}, {and} \bibinfo{person}{Wei Xu}.}
+  \bibinfo{year}{2026}\natexlab{e}.
+\newblock \bibinfo{title}{{Less is more: learning what to profile for GPU
+  kernel optimization}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2610.36576v1}{arXiv:2610.36576v1}}.
+\newblock
+
+
+\bibitem[Wang et~al\mbox{.}(2026f)]%
+        {S0483}
+\bibfield{author}{\bibinfo{person}{Zirui Wang}, \bibinfo{person}{Yunbo Ni},
+  \bibinfo{person}{Jinjie Liu}, \bibinfo{person}{Chijin Zhou}, {and}
+  \bibinfo{person}{Shaohua Li}.} \bibinfo{year}{2026}\natexlab{f}.
+\newblock \bibinfo{title}{{Understanding the Impact of Tolerance Threshold in
+  Automated GPU Kernel Optimization}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2611.40607v1}{arXiv:2611.40607v1}}.
+\newblock
+
+
+\bibitem[Wang et~al\mbox{.}(2025c)]%
+        {R019}
+\bibfield{author}{\bibinfo{person}{Zixian Wang}, \bibinfo{person}{Cole Ramos},
+  \bibinfo{person}{Muhammad~A. Awad}, {and} \bibinfo{person}{Keith Lowery}.}
+  \bibinfo{year}{2025}\natexlab{c}.
+\newblock \bibinfo{title}{{Omniwise: Predicting GPU Kernels Performance with
+  LLMs}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2506.20886v1}{arXiv:2506.20886v1}}.
+\newblock
+
+
+\bibitem[Wei et~al\mbox{.}(2025a)]%
+        {R134}
+\bibfield{author}{\bibinfo{person}{Anjiang Wei}, \bibinfo{person}{Jiannan Cao},
+  \bibinfo{person}{Ran Li}, \bibinfo{person}{Hongyu Chen}, {et~al\mbox{.}}}
+  \bibinfo{year}{2025}\natexlab{a}.
+\newblock \bibinfo{title}{{EquiBench: Benchmarking Large Language Models'
+  Reasoning about Program Semantics via Equivalence Checking}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2502.12466v3}{arXiv:2502.12466v3}}.
+\newblock
+
+
+\bibitem[Wei et~al\mbox{.}(2025b)]%
+        {R047}
+\bibfield{author}{\bibinfo{person}{Anjiang Wei}, \bibinfo{person}{Tianran Sun},
+  \bibinfo{person}{Yogesh Seenichamy}, \bibinfo{person}{Hang Song},
+  {et~al\mbox{.}}} \bibinfo{year}{2025}\natexlab{b}.
+\newblock \bibinfo{title}{{Astra: A Multi-Agent System for GPU Kernel
+  Performance Optimization}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2509.07506v2}{arXiv:2509.07506v2}}.
+\newblock
+
+
+\bibitem[Wen et~al\mbox{.}(2026b)]%
+        {S0469}
+\bibfield{author}{\bibinfo{person}{Junyi Wen}, \bibinfo{person}{Ruiyan Zhuang},
+  \bibinfo{person}{Yongjia Xu}, \bibinfo{person}{Pengtu Li}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{b}.
+\newblock \bibinfo{title}{{Hawk: Harnessing Hardware-Aware Knowledge for
+  High-Performance NPU Kernel Generation}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2607.01590v2}{arXiv:2607.01590v2}}.
+\newblock
+
+
+\bibitem[Wen et~al\mbox{.}(2026a)]%
+        {R090}
+\bibfield{author}{\bibinfo{person}{Zhongzhen Wen}, \bibinfo{person}{Shudi
+  Shao}, \bibinfo{person}{Zhong Li}, \bibinfo{person}{Yu Ge}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{a}.
+\newblock \bibinfo{title}{{AscendCraft: Automatic Ascend NPU Kernel Generation
+  via DSL-Guided Transcompilation}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2601.22760v1}{arXiv:2601.22760v1}}.
+\newblock
+
+
+\bibitem[Wen et~al\mbox{.}(2025)]%
+        {R124}
+\bibfield{author}{\bibinfo{person}{Zhongzhen Wen}, \bibinfo{person}{Yinghui
+  Zhang}, \bibinfo{person}{Zhong Li}, \bibinfo{person}{Zhongxin Liu},
+  {et~al\mbox{.}}} \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{{MultiKernelBench: A Multi-Platform Benchmark for
+  Kernel Generation}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2507.17773v2}{arXiv:2507.17773v2}}.
+\newblock
+
+
+\bibitem[Wiedemann et~al\mbox{.}(2026)]%
+        {R051}
+\bibfield{author}{\bibinfo{person}{Nina Wiedemann}, \bibinfo{person}{Quentin
+  Leboutet}, \bibinfo{person}{Michael Paulitsch}, \bibinfo{person}{Diana Wofk},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{KernelFoundry: Hardware-aware evolutionary GPU
+  kernel optimization}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2603.12440v2}{arXiv:2603.12440v2}}.
+\newblock
+
+
+\bibitem[Williams et~al\mbox{.}(2026)]%
+        {R008}
+\bibfield{author}{\bibinfo{person}{Jennifer Williams}, \bibinfo{person}{Dave
+  Farris}, \bibinfo{person}{Jeff Farris}, {and} \bibinfo{person}{Jiantao
+  Jiao}.} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{SWE-Serve: Benchmarking Agentic Engineering For
+  Production Inference Serving}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2609.26777v1}{arXiv:2609.26777v1}}.
+\newblock
+
+
+\bibitem[Williams et~al\mbox{.}(2009)]%
+        {roofline}
+\bibfield{author}{\bibinfo{person}{Samuel Williams}, \bibinfo{person}{Andrew
+  Waterman}, {and} \bibinfo{person}{David Patterson}.}
+  \bibinfo{year}{2009}\natexlab{}.
+\newblock \bibinfo{title}{{Roofline: An Insightful Visual Performance Model for
+  Multicore Architectures}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://doi.org/10.1145/1498765.1498785}{Communications
+  of the ACM 52(4), 65--76}}.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.1145/1498765.1498785}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Wong et~al\mbox{.}(2026)]%
+        {R002}
+\bibfield{author}{\bibinfo{person}{Jeffrey T.~H. Wong}, \bibinfo{person}{Cheng
+  Zhang}, \bibinfo{person}{Wayne Luk}, {and} \bibinfo{person}{Yiren Zhao}.}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{Quantization Scientist: Agent-Driven Discovery of
+  Optimized Quantization Recipes for LLM Serving}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2612.12957v1}{arXiv:2612.12957v1}}.
+\newblock
+
+
+\bibitem[Woo et~al\mbox{.}(2025)]%
+        {R072}
+\bibfield{author}{\bibinfo{person}{Jiin Woo}, \bibinfo{person}{Shaowei Zhu},
+  \bibinfo{person}{Allen Nie}, \bibinfo{person}{Zhen Jia}, {et~al\mbox{.}}}
+  \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{{TritonRL: Training LLMs to Think and Code Triton
+  Without Cheating}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2510.17891v2}{arXiv:2510.17891v2}}.
+\newblock
+
+
+\bibitem[Wu et~al\mbox{.}(2026b)]%
+        {R007}
+\bibfield{author}{\bibinfo{person}{Qi Wu}, \bibinfo{person}{Lohan Lemire},
+  \bibinfo{person}{Kai Meng}, \bibinfo{person}{Zhongmou Cai}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{b}.
+\newblock \bibinfo{title}{{FlashVector: Agent for Hierarchical Model Serving
+  Stack Optimization}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2609.17391v1}{arXiv:2609.17391v1}}.
+\newblock
+
+
+\bibitem[Wu et~al\mbox{.}(2026a)]%
+        {R003}
+\bibfield{author}{\bibinfo{person}{Tianyuan Wu}, \bibinfo{person}{Wei Gao},
+  \bibinfo{person}{Ruibo Fan}, \bibinfo{person}{Chaokun Chang},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{a}.
+\newblock \bibinfo{title}{{RSInfer: Rethinking Inference Infrastructure When AI
+  Agents Become the Systems Engineers}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2612.05815v3}{arXiv:2612.05815v3}}.
+\newblock
+
+
+\bibitem[Wu et~al\mbox{.}(2026c)]%
+        {S0518}
+\bibfield{author}{\bibinfo{person}{Yifan Wu}, \bibinfo{person}{Yufeng Zhang},
+  {and} \bibinfo{person}{Kenli Li}.} \bibinfo{year}{2026}\natexlab{c}.
+\newblock \bibinfo{title}{{SKS: Speculative Kernel Search with Budget-Aware
+  Backup Valuation}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2612.07459v1}{arXiv:2612.07459v1}}.
+\newblock
+
+
+\bibitem[Xi et~al\mbox{.}(2026)]%
+        {S0399}
+\bibfield{author}{\bibinfo{person}{Ningyuan Xi}, \bibinfo{person}{Yuhang Lai},
+  {and} \bibinfo{person}{Ning Miao}.} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{KernelMosaic: An Open Dataset and Agentic Framework
+  for CUDA Kernel Generation}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2611.14604v1}{arXiv:2611.14604v1}}.
+\newblock
+
+
+\bibitem[Xiao et~al\mbox{.}(2025)]%
+        {R145}
+\bibfield{author}{\bibinfo{person}{Guangxuan Xiao}, \bibinfo{person}{Junxian
+  Guo}, \bibinfo{person}{Kasra Mazaheri}, {and} \bibinfo{person}{Song Han}.}
+  \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{{Optimizing Mixture of Block Attention}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2511.11571v2}{arXiv:2511.11571v2}}.
+\newblock
+
+
+\bibitem[Xiao et~al\mbox{.}(2026)]%
+        {S0510}
+\bibfield{author}{\bibinfo{person}{Xinyu Xiao}, \bibinfo{person}{Zihe Song},
+  \bibinfo{person}{Dezhi Ran}, \bibinfo{person}{Wei Yang}, {and}
+  \bibinfo{person}{Tao Xie}.} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{TileCas: Cascading Kernel Development Across
+  Programming Abstractions}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2610.14740v2}{arXiv:2610.14740v2}}.
+\newblock
+
+
+\bibitem[Xing et~al\mbox{.}(2026)]%
+        {R015}
+\bibfield{author}{\bibinfo{person}{Shanli Xing}, \bibinfo{person}{Yiyan Zhai},
+  \bibinfo{person}{Alexander Jiang}, \bibinfo{person}{Yixin Dong},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{FlashInfer-Bench: Building the Virtuous Cycle for
+  AI-driven LLM Systems}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2601.00227v1}{arXiv:2601.00227v1}}.
+\newblock
+
+
+\bibitem[Xu et~al\mbox{.}(2026)]%
+        {R006}
+\bibfield{author}{\bibinfo{person}{Zhen Xu}, \bibinfo{person}{Jingyu Liu},
+  \bibinfo{person}{Zongze Li}, \bibinfo{person}{Tahseen Rabbani},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{SEIS: Self-Evolving Inference Systems}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2610.04646v1}{arXiv:2610.04646v1}}.
+\newblock
+
+
+\bibitem[Yadav et~al\mbox{.}(2026)]%
+        {R138}
+\bibfield{author}{\bibinfo{person}{Divakar~Kumar Yadav}, \bibinfo{person}{Tian
+  Zhao}, {and} \bibinfo{person}{Deepak Kumar}.}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{Evaluating CUDA Tile for AI Workloads on Hopper and
+  Blackwell GPUs}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2604.23466v2}{arXiv:2604.23466v2}}.
+\newblock
+
+
+\bibitem[Yan et~al\mbox{.}(2026b)]%
+        {S0710}
+\bibfield{author}{\bibinfo{person}{Minghao Yan}, \bibinfo{person}{Bo Peng},
+  \bibinfo{person}{Benjamin Coleman}, \bibinfo{person}{Ziqi Chen},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{b}.
+\newblock \bibinfo{title}{{PACEvolve: Enabling Progress-Aware Consistent
+  Evolution}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2601.10657v3}{arXiv:2601.10657v3}}.
+\newblock
+
+
+\bibitem[Yan et~al\mbox{.}(2026a)]%
+        {S0355}
+\bibfield{author}{\bibinfo{person}{Ran Yan}, \bibinfo{person}{Youhe Jiang},
+  \bibinfo{person}{Jiayi Nie}, \bibinfo{person}{Wenshuang Li}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{a}.
+\newblock \bibinfo{title}{{AReaL-TIK: Stateful Agentic Optimization of Unified
+  RL Kernels through an Optimization IR}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2609.35140v1}{arXiv:2609.35140v1}}.
+\newblock
+
+
+\bibitem[Yang et~al\mbox{.}(2026a)]%
+        {S0503}
+\bibfield{author}{\bibinfo{person}{Cheng Yang}, \bibinfo{person}{Jiayang Lyu},
+  \bibinfo{person}{Shangyuan Liu}, \bibinfo{person}{Guibin Zhang},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{a}.
+\newblock \bibinfo{title}{{iCoder-27B: Recursive AI-Led Development of Frontier
+  Industrial Coding Model}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2609.29626v1}{arXiv:2609.29626v1}}.
+\newblock
+
+
+\bibitem[Yang et~al\mbox{.}(2026c)]%
+        {R079}
+\bibfield{author}{\bibinfo{person}{Jian Yang}, \bibinfo{person}{Wei Zhang},
+  \bibinfo{person}{Jiajun Wu}, \bibinfo{person}{Junhang Cheng},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{c}.
+\newblock \bibinfo{title}{{InCoder-32B: Code Foundation Model for Industrial
+  Scenarios}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2603.16790v3}{arXiv:2603.16790v3}}.
+\newblock
+
+
+\bibitem[Yang et~al\mbox{.}(2026d)]%
+        {S0495}
+\bibfield{author}{\bibinfo{person}{Jian Yang}, \bibinfo{person}{Wei Zhang},
+  \bibinfo{person}{Jiajun Wu}, \bibinfo{person}{Junhang Cheng},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{d}.
+\newblock \bibinfo{title}{{InCoder-32B-Thinking: Industrial Code World Model
+  for Thinking}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2604.03144v1}{arXiv:2604.03144v1}}.
+\newblock
+
+
+\bibitem[Yang et~al\mbox{.}(2026b)]%
+        {R098}
+\bibfield{author}{\bibinfo{person}{Lingyun Yang}, \bibinfo{person}{Yuxiao
+  Wang}, \bibinfo{person}{Shenghao Liang}, \bibinfo{person}{Linfeng Yang},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{b}.
+\newblock \bibinfo{title}{{Are LLM-Generated GPU Kernels Production-Ready? A
+  Trace-Driven Benchmark and Optimization Agent}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2607.14541v1}{arXiv:2607.14541v1}}.
+\newblock
+
+
+\bibitem[Ye et~al\mbox{.}(2026a)]%
+        {S0452}
+\bibfield{author}{\bibinfo{person}{Xinwu Ye}, \bibinfo{person}{Ziyang Cheng},
+  \bibinfo{person}{Yuqi Guo}, \bibinfo{person}{Fan Zhang}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{a}.
+\newblock \bibinfo{title}{{VitaKernels: Unlocking Hidden Speedups in Scientific
+  AI via Agentic GPU Kernel Optimization}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2612.22237v1}{arXiv:2612.22237v1}}.
+\newblock
+
+
+\bibitem[Ye et~al\mbox{.}(2026b)]%
+        {R028}
+\bibfield{author}{\bibinfo{person}{Zihao Ye}, \bibinfo{person}{Yingyi Huang},
+  \bibinfo{person}{Hongyi Jin}, \bibinfo{person}{Bohan Hou}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{b}.
+\newblock \bibinfo{title}{{CAKE: Compiler-Agent Co-Design for Frontier Kernel
+  Evolution}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2608.12629v1}{arXiv:2608.12629v1}}.
+\newblock
+
+
+\bibitem[Yeon et~al\mbox{.}(2026)]%
+        {R109}
+\bibfield{author}{\bibinfo{person}{Jehyeok Yeon}, \bibinfo{person}{Ben Rank},
+  {and} \bibinfo{person}{Maksym Andriushchenko}.}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{InferenceBench: A Benchmark for Open-Ended LLM
+  Inference Optimization by AI Agents}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2607.20468v1}{arXiv:2607.20468v1}}.
+\newblock
+
+
+\bibitem[Yin et~al\mbox{.}(2026)]%
+        {R012}
+\bibfield{author}{\bibinfo{person}{Junyu Yin}, \bibinfo{person}{Vinod Grover},
+  {and} \bibinfo{person}{Keren Zhou}.} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{Warpline: Binary-Level Tracing and Unified Evidence
+  for Agentic GPU Kernel Optimization}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2611.04331v2}{arXiv:2611.04331v2}}.
+\newblock
+
+
+\bibitem[Yoo et~al\mbox{.}(2026)]%
+        {S0274}
+\bibfield{author}{\bibinfo{person}{Jason Yoo}, \bibinfo{person}{Rajarshi Saha},
+  \bibinfo{person}{Shaowei Zhu}, \bibinfo{person}{Tao Yu}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{MKEvolve: A Modular Multi-Agent Framework for Kernel
+  Code Generation}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2607.20501v1}{arXiv:2607.20501v1}}.
+\newblock
+
+
+\bibitem[Younesian et~al\mbox{.}(2026)]%
+        {S0247}
+\bibfield{author}{\bibinfo{person}{Sharareh Younesian}, \bibinfo{person}{Wenwen
+  Ouyang}, \bibinfo{person}{Sina Rafati}, \bibinfo{person}{Mehdi
+  Rezagholizadeh}, {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{AgentKernelArena: Generalization-Aware Benchmarking
+  of GPU Kernel Optimization Agents}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2605.16819v1}{arXiv:2605.16819v1}}.
+\newblock
+
+
+\bibitem[Yu et~al\mbox{.}(2026)]%
+        {R042}
+\bibfield{author}{\bibinfo{person}{Yang Yu}, \bibinfo{person}{Peiyu Zang},
+  \bibinfo{person}{Chi~Hsu Tsai}, \bibinfo{person}{Haiming Wu},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{Towards Automated Kernel Generation in the Era of
+  LLMs}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://ijcai.org/proceedings/2026/895}{IJCAI,
+  Survey Track, 8069--8077},
+  \href{https://arxiv.org/abs/2601.15727v3}{arXiv:2601.15727v3}}.
+\newblock
+
+
+\bibitem[Zang et~al\mbox{.}(2026)]%
+        {R123}
+\bibfield{author}{\bibinfo{person}{Peiyu Zang}, \bibinfo{person}{Jian Tao},
+  \bibinfo{person}{Jialing Zhang}, \bibinfo{person}{Yichen Yuan},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{KernelGenBench: Can LLMs and Agents Write Efficient
+  Kernels Across Operator Sources and Hardware Platforms?}}
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2607.27231v3}{arXiv:2607.27231v3}}.
+\newblock
+
+
+\bibitem[Zeng et~al\mbox{.}(2026b)]%
+        {S0511}
+\bibfield{author}{\bibinfo{person}{Chong Zeng}, \bibinfo{person}{Ziqian Zhong},
+  \bibinfo{person}{Kexun Zhang}, \bibinfo{person}{Ivan Bercovich},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{b}.
+\newblock \bibinfo{title}{{Scalable Weak-to-Strong Verifier Hardening for Agent
+  Environments}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2610.15924v1}{arXiv:2610.15924v1}}.
+\newblock
+
+
+\bibitem[Zeng et~al\mbox{.}(2026a)]%
+        {R009}
+\bibfield{author}{\bibinfo{person}{Hui Zeng}, \bibinfo{person}{Pengfei Yang},
+  \bibinfo{person}{Yanxin Chen}, \bibinfo{person}{Fusong Ju}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{a}.
+\newblock \bibinfo{title}{{LLM4LLM: Bridging Kernel Benchmarks and Real
+  Deployment via Closed-Loop Agentic Optimization}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2608.21836v1}{arXiv:2608.21836v1}}.
+\newblock
+
+
+\bibitem[Zhan et~al\mbox{.}(2026)]%
+        {R112}
+\bibfield{author}{\bibinfo{person}{Heshen Zhan}, \bibinfo{person}{Ziwei Zhu},
+  \bibinfo{person}{Jiahao Li}, \bibinfo{person}{Size Zheng}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{KACoBench: Kernel-Algorithm Co-Optimization for
+  Neural Network Inference}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2612.05286v2}{arXiv:2612.05286v2}}.
+\newblock
+
+
+\bibitem[Zhang et~al\mbox{.}(2026b)]%
+        {R122}
+\bibfield{author}{\bibinfo{person}{Genghan Zhang}, \bibinfo{person}{Yixin
+  Dong}, \bibinfo{person}{Chengze Fan}, \bibinfo{person}{Zhichen Zeng},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{b}.
+\newblock \bibinfo{title}{{PTXBench: Benchmarking and Adapting LLMs for GPU
+  Kernel Optimization with Architecture-specific PTX}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2608.17379v3}{arXiv:2608.17379v3}}.
+\newblock
+
+
+\bibitem[Zhang et~al\mbox{.}(2025b)]%
+        {R061}
+\bibfield{author}{\bibinfo{person}{Genghan Zhang}, \bibinfo{person}{Weixin
+  Liang}, \bibinfo{person}{Olivia Hsu}, {and} \bibinfo{person}{Kunle
+  Olukotun}.} \bibinfo{year}{2025}\natexlab{b}.
+\newblock \bibinfo{title}{{Adaptive Self-improvement LLM Agentic System for ML
+  Library Development}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2502.02534v2}{arXiv:2502.02534v2}}.
+\newblock
+
+
+\bibitem[Zhang et~al\mbox{.}(2026j)]%
+        {S0496}
+\bibfield{author}{\bibinfo{person}{Genrui Zhang}, \bibinfo{person}{Erle Zhu},
+  \bibinfo{person}{Jinfeng Zhou}, \bibinfo{person}{Caiyan Jia}, {and}
+  \bibinfo{person}{Hongning Wang}.} \bibinfo{year}{2026}\natexlab{j}.
+\newblock \bibinfo{title}{{SkillEvolver: Skill Learning as a Meta-Skill}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2605.10500v1}{arXiv:2605.10500v1}}.
+\newblock
+
+
+\bibitem[Zhang et~al\mbox{.}(2025d)]%
+        {R093}
+\bibfield{author}{\bibinfo{person}{Genghan Zhang}, \bibinfo{person}{Shaowei
+  Zhu}, \bibinfo{person}{Anjiang Wei}, \bibinfo{person}{Zhenyu Song},
+  {et~al\mbox{.}}} \bibinfo{year}{2025}\natexlab{d}.
+\newblock \bibinfo{title}{{AccelOpt: A Self-Improving LLM Agentic System for AI
+  Accelerator Kernel Optimization}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2511.15915v2}{arXiv:2511.15915v2}}.
+\newblock
+
+
+\bibitem[Zhang et~al\mbox{.}(2026a)]%
+        {S0423}
+\bibfield{author}{\bibinfo{person}{Lingqi Zhang}, \bibinfo{person}{Jens Domke},
+  \bibinfo{person}{Chen Zhuang}, \bibinfo{person}{Du Wu}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{a}.
+\newblock \bibinfo{title}{{Omokage: Understanding How Agents Develop and
+  Optimize HPC Kernels on GPUs}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2611.39217v2}{arXiv:2611.39217v2}}.
+\newblock
+
+
+\bibitem[Zhang et~al\mbox{.}(2025a)]%
+        {R147}
+\bibfield{author}{\bibinfo{person}{Lingqi Zhang}, \bibinfo{person}{Jiajun
+  Huang}, \bibinfo{person}{Sheng Di}, \bibinfo{person}{Satoshi Matsuoka},
+  {et~al\mbox{.}}} \bibinfo{year}{2025}\natexlab{a}.
+\newblock \bibinfo{title}{{Can Tensor Cores Benefit Memory-Bound Kernels?
+  (No!)}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2502.16851v2}{arXiv:2502.16851v2}}.
+\newblock
+
+
+\bibitem[Zhang et~al\mbox{.}(2026c)]%
+        {R108}
+\bibfield{author}{\bibinfo{person}{Ranran~Haoran Zhang},
+  \bibinfo{person}{Aysa~Xuemo Fan}, \bibinfo{person}{David~Munhá Correia},
+  \bibinfo{person}{Alex Cheema}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{c}.
+\newblock \bibinfo{title}{{SiliconBench: Speed, Memory, and Fidelity for LLM
+  Serving on Unified-Memory Desktops}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2609.19169v1}{arXiv:2609.19169v1}}.
+\newblock
+
+
+\bibitem[Zhang et~al\mbox{.}(2026h)]%
+        {S0467}
+\bibfield{author}{\bibinfo{person}{Shuoming Zhang}, \bibinfo{person}{Qiuchu
+  Yu}, \bibinfo{person}{Ruiyuan Xu}, \bibinfo{person}{Chenjing Zhang},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{h}.
+\newblock \bibinfo{title}{{KLineage: Recovering the Missing When of Kernel
+  Optimization by Deoptimizing Experts}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2605.28213v2}{arXiv:2605.28213v2}}.
+\newblock
+
+
+\bibitem[Zhang et~al\mbox{.}(2026i)]%
+        {arxiv260102045}
+\bibfield{author}{\bibinfo{person}{Shuoming Zhang}, \bibinfo{person}{Jiacheng
+  Zhao}, \bibinfo{person}{Qiuchu Yu}, \bibinfo{person}{Chunwei Xia},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{i}.
+\newblock \bibinfo{title}{{The New Compiler Stack: A Survey on the Synergy of
+  LLMs and Compilers}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2601.02045v1}{arXiv:2601.02045v1}}.
+\newblock
+
+
+\bibitem[Zhang et~al\mbox{.}(2026f)]%
+        {S0498}
+\bibfield{author}{\bibinfo{person}{Yining Zhang}, \bibinfo{person}{Mingyang
+  Yi}, \bibinfo{person}{Chen Wang}, \bibinfo{person}{Xuwen Xiang},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{f}.
+\newblock \bibinfo{title}{{HTAM: Hierarchical Transition-Attended Memory for
+  Operator Optimization}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2605.29734v2}{arXiv:2605.29734v2}}.
+\newblock
+
+
+\bibitem[Zhang et~al\mbox{.}(2026g)]%
+        {R128}
+\bibfield{author}{\bibinfo{person}{Yunxiang Zhang}, \bibinfo{person}{Ping Yu},
+  \bibinfo{person}{Jianyu Wang}, \bibinfo{person}{Max~(Xiangjun) Fan},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{g}.
+\newblock \bibinfo{title}{{KernelBench-Verified: Do LLM-Generated Kernels
+  Actually Beat PyTorch?}}
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2607.16241v1}{arXiv:2607.16241v1}}.
+\newblock
+
+
+\bibitem[Zhang et~al\mbox{.}(2026d)]%
+        {S0515}
+\bibfield{author}{\bibinfo{person}{Zijian Zhang}, \bibinfo{person}{Rizhen Hu},
+  \bibinfo{person}{Jiangweizhi Peng}, \bibinfo{person}{Shiyang Li},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{d}.
+\newblock \bibinfo{title}{{AutoScaffold: AI-Guided Scaffolding for
+  Reinforcement Learning of Language Models}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2611.14515v1}{arXiv:2611.14515v1}}.
+\newblock
+
+
+\bibitem[Zhang et~al\mbox{.}(2026e)]%
+        {R099}
+\bibfield{author}{\bibinfo{person}{Zixi Zhang}, \bibinfo{person}{Jiayi Nie},
+  \bibinfo{person}{Haoran Wu}, \bibinfo{person}{Yujie Yan}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{e}.
+\newblock \bibinfo{title}{{LARK: Lean-Assisted Reasoning for LLM-Generated GPU
+  Kernels}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2611.02028v1}{arXiv:2611.02028v1}}.
+\newblock
+
+
+\bibitem[Zhang et~al\mbox{.}(2025c)]%
+        {R056}
+\bibfield{author}{\bibinfo{person}{Zijian Zhang}, \bibinfo{person}{Rong Wang},
+  \bibinfo{person}{Shiyang Li}, \bibinfo{person}{Yuebo Luo}, {et~al\mbox{.}}}
+  \bibinfo{year}{2025}\natexlab{c}.
+\newblock \bibinfo{title}{{CudaForge: An Agent Framework with Hardware Feedback
+  for CUDA Kernel Optimization}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2511.01884v2}{arXiv:2511.01884v2}}.
+\newblock
+
+
+\bibitem[Zheng et~al\mbox{.}(2020)]%
+        {arxiv200606762}
+\bibfield{author}{\bibinfo{person}{Lianmin Zheng}, \bibinfo{person}{Chengfan
+  Jia}, \bibinfo{person}{Minmin Sun}, \bibinfo{person}{Zhao Wu},
+  {et~al\mbox{.}}} \bibinfo{year}{2020}\natexlab{}.
+\newblock \bibinfo{title}{{Ansor: Generating High-Performance Tensor Programs
+  for Deep Learning}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2006.06762v5}{arXiv:2006.06762v5}}.
+\newblock
+
+
+\bibitem[Zheng et~al\mbox{.}(2026a)]%
+        {S0376}
+\bibfield{author}{\bibinfo{person}{Yuhua Zheng}, \bibinfo{person}{Xueyi Chen},
+  \bibinfo{person}{Xinze Zou}, \bibinfo{person}{Xin Li}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{a}.
+\newblock \bibinfo{title}{{EdgeKernelBench: Unified LLM-Driven Kernel
+  Generation for Edge Backends}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2610.24648v1}{arXiv:2610.24648v1}}.
+\newblock
+
+
+\bibitem[Zheng et~al\mbox{.}(2026b)]%
+        {S0462}
+\bibfield{author}{\bibinfo{person}{Yujie Zheng}, \bibinfo{person}{Zhuo Li},
+  \bibinfo{person}{Shengtao Zhang}, \bibinfo{person}{Hanjing Wang},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{b}.
+\newblock \bibinfo{title}{{Towards Cold-Start Drafting and Continual Refining:
+  A Value-Driven Memory Approach with Application to NPU Kernel Synthesis}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2603.10846v1}{arXiv:2603.10846v1}}.
+\newblock
+
+
+\bibitem[Zhong et~al\mbox{.}(2024)]%
+        {distserve}
+\bibfield{author}{\bibinfo{person}{Yinmin Zhong}, \bibinfo{person}{Shengyu
+  Liu}, \bibinfo{person}{Junda Chen}, \bibinfo{person}{Jianbo Hu},
+  \bibinfo{person}{Yibo Zhu}, \bibinfo{person}{Xuanzhe Liu},
+  \bibinfo{person}{Xin Jin}, {and} \bibinfo{person}{Hao Zhang}.}
+  \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{{DistServe}: Disaggregating Prefill and Decoding
+  for Goodput-optimized Large Language Model Serving}. In
+  \bibinfo{booktitle}{\emph{18th USENIX Symposium on Operating Systems Design
+  and Implementation (OSDI 24)}}. \bibinfo{publisher}{USENIX Association},
+  \bibinfo{address}{Santa Clara, CA}, \bibinfo{pages}{193--210}.
+\newblock
+\urldef\tempurl%
+\url{https://www.usenix.org/conference/osdi24/presentation/zhong-yinmin}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Zhong et~al\mbox{.}(2026)]%
+        {S0499}
+\bibfield{author}{\bibinfo{person}{Ziqian Zhong}, \bibinfo{person}{Ivgeni
+  Segal}, \bibinfo{person}{Ivan Bercovich}, \bibinfo{person}{Shashwat Saxena},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{Hardening Agent Benchmarks with Adversarial
+  Hacker-Fixer Loops}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2606.08960v1}{arXiv:2606.08960v1}}.
+\newblock
+
+
+\bibitem[Zhou et~al\mbox{.}(2026a)]%
+        {S0476}
+\bibfield{author}{\bibinfo{person}{Chuansai Zhou}, \bibinfo{person}{Yanlin
+  Liu}, \bibinfo{person}{Bingning Huang}, \bibinfo{person}{Shidi Xi},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{a}.
+\newblock \bibinfo{title}{{Compaction-Aware Reinforcement Learning For Ascend
+  Triton Kernel Generation}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2610.23950v1}{arXiv:2610.23950v1}}.
+\newblock
+
+
+\bibitem[Zhou et~al\mbox{.}(2026b)]%
+        {S0512}
+\bibfield{author}{\bibinfo{person}{Wenhao Zhou}, \bibinfo{person}{Jiajun Song},
+  \bibinfo{person}{Haitao Wang}, \bibinfo{person}{Zipeng Qiu}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{b}.
+\newblock \bibinfo{title}{{AReaL-RSI: Adaptive Scaling and Coordination of
+  Recursive Self-Improvement}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2610.18083v1}{arXiv:2610.18083v1}}.
+\newblock
+
+
+\bibitem[Zhu et~al\mbox{.}(2026)]%
+        {R115}
+\bibfield{author}{\bibinfo{person}{Jiace Zhu}, \bibinfo{person}{Wentao Chen},
+  \bibinfo{person}{Qi Fan}, \bibinfo{person}{Zhixing Ren}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{CUDABench: Benchmarking LLMs for Text-to-CUDA
+  Generation}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2603.02236v1}{arXiv:2603.02236v1}}.
+\newblock
+
+
+\bibitem[Zhu et~al\mbox{.}(2025)]%
+        {R071}
+\bibfield{author}{\bibinfo{person}{Xinguo Zhu}, \bibinfo{person}{Shaohui Peng},
+  \bibinfo{person}{Jiaming Guo}, \bibinfo{person}{Yunji Chen}, {et~al\mbox{.}}}
+  \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{{QiMeng-Kernel: Macro-Thinking Micro-Coding Paradigm
+  for LLM-Based High-Performance GPU Kernel Generation}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2511.20100v1}{arXiv:2511.20100v1}}.
+\newblock
+
+
+\bibitem[Ziad et~al\mbox{.}(2026)]%
+        {R094}
+\bibfield{author}{\bibinfo{person}{Mohamed Tarek~Ibn Ziad},
+  \bibinfo{person}{Bodhisatwa Chatterjee}, \bibinfo{person}{Siva Kumar~Sastry
+  Hari}, \bibinfo{person}{Rajan Yadav}, {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{Correct but Unsafe: Memory- and Thread-Safety
+  Violations in LLM-Generated CUDA Kernels}}.
+\newblock
+  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2612.06798v1}{arXiv:2612.06798v1}}.
+\newblock
+
+
+\end{thebibliography}

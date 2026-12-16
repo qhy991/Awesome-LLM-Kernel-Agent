@@ -1,0 +1,14 @@
+__pycache__/
+.venv/
+.DS_Store
+*.aux
+*.blg
+*.build
+*.log
+*.out
+*.synctex.gz
+/main.txt
+/supplement.txt
+/raw/
+/ratings.csv
+/adjudication/

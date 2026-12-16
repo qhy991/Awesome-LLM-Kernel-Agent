@@ -1,0 +1,158 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="26.0.0" type="device" data-title="Feedback under a ten-call budget" data-description="Profiling lowers the win rate in three of nine matched cells." data-claim="Profiling lowers the win rate in three of nine matched cells." data-column="double" data-width-mm="178.0" data-academic-style-version="3" data-minimum-text-pt="7" data-semantic-colors="#15803D,#B91C1C" data-semantic-color-count="2" data-paper-palette-bound="1" data-paper-palette-schema="1" data-paper-palette-id="academic-paper-default-v1" data-paper-palette-sha256="f5780d3950c241abcf8cade403cd48b3124925a4f6e2b42db19962728b991db1" data-paper-palette-status="frozen" data-paper-id="kernel-agents-survey" data-icon-families="" data-icon-family-count="0">
+  <diagram id="plot-feedback" name="Feedback under a ten-call budget">
+    <mxGraphModel dx="1000" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="320" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="canvas-bounds" value="" style="rect;html=1;fillColor=#FFFFFF;strokeColor=none;pointerEvents=0;movable=0;resizable=0;connectable=0;" vertex="1" connectable="0" parent="1" data-canvas-boundary="1">
+          <mxGeometry as="geometry" x="0.0" y="0.0" width="1000.0" height="320" />
+        </mxCell>
+        <mxCell id="feedback-3" value="a    Reported win rates (%)" style="text;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#172033;fontSize=23;fontStyle=1;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;" vertex="1" parent="1" data-node="1" data-kind="chart-title">
+          <mxGeometry as="geometry" x="6" y="5" width="467" height="30" />
+        </mxCell>
+        <mxCell id="feedback-4" value="" style="rect;strokeColor=none;fillColor=#172033;fillOpacity=100;rotation=0.00000;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="6.0" y="43.0" width="467.0" height="2" />
+        </mxCell>
+        <mxCell id="feedback-5" value="b    Change from adding profiles (pp)" style="text;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#172033;fontSize=23;fontStyle=1;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="509" y="5" width="483" height="30" />
+        </mxCell>
+        <mxCell id="feedback-6" value="" style="rect;strokeColor=none;fillColor=#172033;fillOpacity=100;rotation=0.00000;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="509.0" y="43.0" width="483.0" height="2" />
+        </mxCell>
+        <mxCell id="feedback-7" value="Model" style="text;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#5B6472;fontSize=18;fontStyle=1;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="9" y="54" width="176" height="30" />
+        </mxCell>
+        <mxCell id="feedback-8" value="L1" style="text;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#5B6472;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="225" y="54" width="80" height="30" />
+        </mxCell>
+        <mxCell id="feedback-9" value="L2" style="text;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#5B6472;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="310" y="54" width="80" height="30" />
+        </mxCell>
+        <mxCell id="feedback-10" value="L3" style="text;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#5B6472;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="395" y="54" width="80" height="30" />
+        </mxCell>
+        <mxCell id="feedback-11" value="L1" style="text;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#5B6472;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="516" y="54" width="150" height="30" />
+        </mxCell>
+        <mxCell id="feedback-12" value="" style="rect;strokeColor=none;fillColor=#64748B;fillOpacity=100;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="590.0" y="88" width="2" height="184" />
+        </mxCell>
+        <mxCell id="feedback-13" value="L2" style="text;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#5B6472;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="678" y="54" width="150" height="30" />
+        </mxCell>
+        <mxCell id="feedback-14" value="" style="rect;strokeColor=none;fillColor=#64748B;fillOpacity=100;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="752.0" y="88" width="2" height="184" />
+        </mxCell>
+        <mxCell id="feedback-15" value="L3" style="text;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#5B6472;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="840" y="54" width="150" height="30" />
+        </mxCell>
+        <mxCell id="feedback-16" value="" style="rect;strokeColor=none;fillColor=#64748B;fillOpacity=100;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="914.0" y="88" width="2" height="184" />
+        </mxCell>
+        <mxCell id="feedback-17" value="Llama 3.1 70B" style="text;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#172033;fontSize=20;fontStyle=1;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="9" y="100" width="198" height="30" />
+        </mxCell>
+        <mxCell id="feedback-18" value="" style="rect;strokeColor=none;fillColor=#CBD5E1;fillOpacity=100;rotation=0.00000;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="8.0" y="145.0" width="465.0" height="2" />
+        </mxCell>
+        <mxCell id="feedback-19" value="5 → 7" style="text;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#172033;fontSize=18;fontStyle=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="221" y="100" width="84" height="30" />
+        </mxCell>
+        <mxCell id="feedback-20" value="" style="rect;strokeColor=none;fillColor=#15803D;fillOpacity=100;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="591" y="106" width="10" height="18" />
+        </mxCell>
+        <mxCell id="feedback-21" value="+2" style="text;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#15803D;fontSize=18;fontStyle=1;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="604" y="100" width="34" height="30" />
+        </mxCell>
+        <mxCell id="feedback-22" value="5 → 4" style="text;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#172033;fontSize=18;fontStyle=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="306" y="100" width="84" height="30" />
+        </mxCell>
+        <mxCell id="feedback-23" value="" style="rect;strokeColor=none;fillColor=#B91C1C;fillOpacity=100;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="748" y="106" width="5" height="18" />
+        </mxCell>
+        <mxCell id="feedback-24" value="−1" style="text;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#B91C1C;fontSize=18;fontStyle=1;align=right;verticalAlign=middle;spacing=0;whiteSpace=nowrap;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="711" y="100" width="34" height="30" />
+        </mxCell>
+        <mxCell id="feedback-25" value="8 → 2" style="text;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#172033;fontSize=18;fontStyle=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="391" y="100" width="84" height="30" />
+        </mxCell>
+        <mxCell id="feedback-26" value="" style="rect;strokeColor=none;fillColor=#B91C1C;fillOpacity=100;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="885" y="106" width="30" height="18" />
+        </mxCell>
+        <mxCell id="feedback-27" value="−6" style="text;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#B91C1C;fontSize=18;fontStyle=1;align=right;verticalAlign=middle;spacing=0;whiteSpace=nowrap;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="848" y="100" width="34" height="30" />
+        </mxCell>
+        <mxCell id="feedback-28" value="DeepSeek-V3" style="text;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#172033;fontSize=20;fontStyle=1;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="9" y="162" width="198" height="30" />
+        </mxCell>
+        <mxCell id="feedback-29" value="" style="rect;strokeColor=none;fillColor=#CBD5E1;fillOpacity=100;rotation=0.00000;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="8.0" y="207.0" width="465.0" height="2" />
+        </mxCell>
+        <mxCell id="feedback-30" value="13 → 19" style="text;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#172033;fontSize=18;fontStyle=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="221" y="162" width="84" height="30" />
+        </mxCell>
+        <mxCell id="feedback-31" value="" style="rect;strokeColor=none;fillColor=#15803D;fillOpacity=100;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="591" y="168" width="30" height="18" />
+        </mxCell>
+        <mxCell id="feedback-32" value="+6" style="text;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#15803D;fontSize=18;fontStyle=1;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="624" y="162" width="34" height="30" />
+        </mxCell>
+        <mxCell id="feedback-33" value="5 → 6" style="text;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#172033;fontSize=18;fontStyle=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="306" y="162" width="84" height="30" />
+        </mxCell>
+        <mxCell id="feedback-34" value="" style="rect;strokeColor=none;fillColor=#15803D;fillOpacity=100;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="753" y="168" width="5" height="18" />
+        </mxCell>
+        <mxCell id="feedback-35" value="+1" style="text;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#15803D;fontSize=18;fontStyle=1;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="761" y="162" width="34" height="30" />
+        </mxCell>
+        <mxCell id="feedback-36" value="22 → 14" style="text;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#172033;fontSize=18;fontStyle=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="391" y="162" width="84" height="30" />
+        </mxCell>
+        <mxCell id="feedback-37" value="" style="rect;strokeColor=none;fillColor=#B91C1C;fillOpacity=100;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="875" y="168" width="40" height="18" />
+        </mxCell>
+        <mxCell id="feedback-38" value="−8" style="text;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#B91C1C;fontSize=18;fontStyle=1;align=right;verticalAlign=middle;spacing=0;whiteSpace=nowrap;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="838" y="162" width="34" height="30" />
+        </mxCell>
+        <mxCell id="feedback-39" value="DeepSeek-R1" style="text;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#172033;fontSize=20;fontStyle=1;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="9" y="224" width="198" height="30" />
+        </mxCell>
+        <mxCell id="feedback-40" value="41 → 43" style="text;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#172033;fontSize=18;fontStyle=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="221" y="224" width="84" height="30" />
+        </mxCell>
+        <mxCell id="feedback-41" value="" style="rect;strokeColor=none;fillColor=#15803D;fillOpacity=100;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="591" y="230" width="10" height="18" />
+        </mxCell>
+        <mxCell id="feedback-42" value="+2" style="text;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#15803D;fontSize=18;fontStyle=1;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="604" y="224" width="34" height="30" />
+        </mxCell>
+        <mxCell id="feedback-43" value="62 → 72" style="text;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#172033;fontSize=18;fontStyle=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="306" y="224" width="84" height="30" />
+        </mxCell>
+        <mxCell id="feedback-44" value="" style="rect;strokeColor=none;fillColor=#15803D;fillOpacity=100;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="753" y="230" width="50" height="18" />
+        </mxCell>
+        <mxCell id="feedback-45" value="+10" style="text;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#15803D;fontSize=18;fontStyle=1;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="806" y="224" width="34" height="30" />
+        </mxCell>
+        <mxCell id="feedback-46" value="12 → 18" style="text;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#172033;fontSize=18;fontStyle=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="391" y="224" width="84" height="30" />
+        </mxCell>
+        <mxCell id="feedback-47" value="" style="rect;strokeColor=none;fillColor=#15803D;fillOpacity=100;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="915" y="230" width="30" height="18" />
+        </mxCell>
+        <mxCell id="feedback-48" value="+6" style="text;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#15803D;fontSize=18;fontStyle=1;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="948" y="224" width="34" height="30" />
+        </mxCell>
+        <mxCell id="feedback-49" value="Execution → execution with profiles" style="text;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#5B6472;fontSize=18;fontStyle=0;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="9" y="281" width="460" height="30" />
+        </mxCell>
+        <mxCell id="feedback-50" value="Left of zero indicates fewer wins" style="text;html=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#5B6472;fontSize=18;fontStyle=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="508" y="281" width="480" height="30" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

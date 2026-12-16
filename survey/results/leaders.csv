@@ -1,0 +1,16 @@
+source,level,eager,compiled,changed,unique_swap_min_gap_pp
+R119,1,DeepSeek R1,DeepSeek R1,0,
+R119,2,DeepSeek R1,DeepSeek R1,0,
+R119,3,OpenAI o1,GPT-4o | OpenAI o1,1,
+R064,1,Claude-Sonnet-4.5 (search),Claude-Sonnet-4.5 (search),0,
+R064,2,DRTriton,DRTriton,0,
+R064,3,Claude-Sonnet-4.5 (search),DRTriton,1,4
+R066,1,CUDA Agent,CUDA Agent,0,
+R066,2,CUDA Agent,CUDA Agent,0,
+R066,3,CUDA Agent,CUDA Agent,0,
+R067,1,Dr. Kernel 14B,GPT-5,1,0.8
+R067,2,Claude-4.5-Sonnet,Dr. Kernel 14B,1,0.8
+R067,3,GPT-5 | Claude-4.5-Sonnet,GPT-5,1,
+R078,1,MusaCoder 27B-RL,MusaCoder 27B-RL,0,
+R078,2,MusaCoder 27B-RL,MusaCoder 27B-RL,0,
+R078,3,Claude Opus 4.7,MusaCoder 27B-RL,1,0.1

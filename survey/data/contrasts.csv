@@ -1,0 +1,12 @@
+source,page,conditioning,measure,first,second,unit_1,unit_2
+R020,11 Tables 5-6,AccelOpt 25 tasks,hidden passes,21,25,raw CUDA,KCert
+R020,11 Table 5,AccelOpt 25 tasks,fast1 count,15,20,raw CUDA,KCert
+R020,11 Table 5,AccelOpt 25 tasks,effective geomean vs eager,1.76,1.63,raw CUDA,KCert
+R040,17 Table 2,Level 1,reported average speedup,6.98,3.47,original,audited
+R040,17 Table 2,Level 2,reported average speedup,7.89,3.92,original,audited
+R040,17 Table 2,Level 3,reported average speedup,1.94,1.94,original,audited
+R050,14 Table 6,paged GQA decode best 0.682 ms,speedup,18.17,0.15,vs eager,vs FlashInfer
+R062,7 Table 1,CANN-Bench v1.1,passing cases,1060,4185,standard of 1060,hidden of 4240
+R094,pp5 and 8 prevalence study,2876 admitted,safety violations,170,86,total,outside published workloads only
+R129,7-8 Fig. 3,GEAK,correct percent,18.2,30.7,Round 0,Round 2
+R129,7-8 Fig. 3,GEAK,correct-set mean speedup,1.58,1.44,Round 0,Round 2

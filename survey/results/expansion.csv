@@ -1,0 +1,10 @@
+cohort,n,B,D,H,I,S,R,BDH,kernel,kernel_I,BD
+Original coding,79,56,36,11,15,12,5,6,59,2,31
+Revised collection,79,57,37,11,15,12,5,6,58,2,32
+New reports,81,36,22,8,15,4,0,3,67,7,17
+Combined,160,93,59,19,30,16,5,9,125,9,49
+Timed only,153,93,59,18,30,16,5,9,118,9,49
+ML endpoints only,160,93,59,19,25,16,5,9,125,7,49
+Conservative H,160,93,59,15,30,16,5,7,125,9,49
+Excluding DPO,159,92,59,19,30,16,5,9,124,9,49
+No score-only second device,160,93,58,19,30,16,5,9,125,9,49

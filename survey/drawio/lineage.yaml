@@ -1,0 +1,116 @@
+claim: The field spans early HPC comparisons, tile abstractions, program search, megakernels, shared evaluation tasks and
+  serving engines. Technical adaptation and task reuse answer different questions.
+five_second_takeaway: KernelBench tasks feed several independent paths. Direct extensions include CUDA-L2 and
+  FleetRSI.
+audience: Readers of ACM Computing Surveys working on accelerator software or agents.
+venue:
+  name: ACM Computing Surveys
+  layout: full text width
+  target_width_mm: 178
+academic_style:
+  policy: assets/academic-style.yaml
+  exceptions: []
+paper_palette:
+  path: ../data/palette.json
+  palette_id: academic-paper-default-v1
+  status: frozen
+  role_assignments:
+    ours: accent
+    strong_baseline: secondary
+    other_baselines: neutral
+    upper_bound: ink
+    positive: success
+    negative: danger
+  cross_figure_audit_passed: true
+figure_archetype: Branching milestone diagram
+comparison_objects:
+- Conceptual families
+- Documented adaptations
+- Reuse of evaluation or training tasks
+- Audits of prior tests
+agent_evolution:
+  enabled: false
+evidence:
+  data_sources:
+  - ../data/matrix.csv
+  - ../data/lineage.tsv
+  - ../data/affiliations.tsv
+  metrics:
+  - Year of report from the chronological index
+  uncertainty: This is a selected set. A connection does not assert priority, replication, or a complete citation
+    graph.
+semantic_inventory:
+  entities:
+  - Reports
+  - Survey themes
+  - Author institutions and teams as identified in each report
+  transformations:
+  - Adapt an abstraction or algorithm
+  - Reuse benchmark inputs or an evaluation protocol
+  states:
+  - Reported contribution
+  boundaries:
+  - An experiment on a borrowed task is distinct from reusing the method.
+  evidence:
+  - Versioned articles with PDF locations in lineage.tsv
+  relations:
+  - Undirected theme
+  - Direct technical link
+  - Task reuse
+  - Audit of an existing test
+visual_anchor:
+  type: common benchmark fork
+  label: KernelBench
+reading_order: Left to right along each branch. Position across different branches does not encode time.
+panels:
+- id: a
+  purpose: Compare how tasks, methods and systems carry over to new work.
+semantic_encodings:
+  color:
+    accent: Infrastructure
+    secondary: Learning
+    warning: Search
+    success: Checks
+    ink: HPC comparisons and common trunk
+  shape:
+    circle: Report or branch junction
+    bold linked name: Paper
+    branch title: Research theme
+    italic line: Abbreviated byline affiliations or credited team
+  line_style:
+    plain: Thematic grouping
+    filled arrow: Technical reuse or adaptation
+    dashed arrow: Task reuse
+    open arrow: Audit of a previous test
+icon_system:
+  enabled: false
+  reason: Research articles are distinguished by their names. Branches and arrowheads carry relationship type.
+drawio:
+  enabled: true
+  layout: tree
+  direction: horizontal
+  editable_source: lineage.drawio
+  embed_vector_icons: false
+  label_source: ../data/affiliations.tsv
+accessibility:
+  grayscale_redundancy: Distinct arrowheads, dashing and direct labels.
+  color_vision_strategy: Relationships are legible without color.
+provenance:
+  data: data/matrix.csv, data/lineage.tsv and data/affiliations.tsv
+  visual_elements: Original native draw.io geometry. Branching inspired by Zou et al., Proceedings of the IEEE,
+    Fig. 2, doi 10.1109/JPROC.2023.3238524. Short milestone annotations inspired by Han et al., IEEE TPAMI,
+    Fig. 1, doi 10.1109/TPAMI.2022.3152247.
+deliverables:
+  editable_source: lineage.drawio
+  drawio_source: lineage.drawio
+  vector_master: ../exports/lineage.svg
+  pdf_master: ../figures/lineage.pdf
+  png_preview: ../exports/lineage.drawio.png
+validation:
+  final_size_checked: true
+  grayscale_checked: true
+  five_second_test: Visual inspection at manuscript width. KernelBench forks toward learning, evaluation and
+    an audit. No reader study.
+  caption_test: Caption and key both identify groupings, adaptation, task reuse and audit.
+caption_draft: Selected lineages in LLM kernel research. A filled arrow marks a documented technical adaptation,
+  a dashed arrow marks task reuse, and an open arrow points to an audit.

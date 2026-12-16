@@ -1,0 +1,20 @@
+query	request	reported_total	retrieved	status
+arXiv1	https://export.arxiv.org/api/query?search_query=%28ti%3Akernel+OR+ti%3Akernels+OR+ti%3ACUDA+OR+ti%3ATriton+OR+ti%3AGPU%29+AND+%28ti%3ALLM+OR+ti%3ALLMs+OR+ti%3A%22language+models%22+OR+ti%3A%22language+model%22+OR+ti%3Aagent+OR+ti%3Aagents+OR+ti%3Aagentic%29+AND+submittedDate%3A%5B202001010000+TO+202612162359%5D&start=0&max_results=750&sortBy=submittedDate&sortOrder=ascending	518	518	retrieved
+arXiv2	https://export.arxiv.org/api/query?search_query=%28ti%3A%22kernel+generation%22+OR+ti%3A%22kernel+optimization%22+OR+ti%3A%22kernel+synthesis%22+OR+ti%3A%22GPU+programming%22+OR+ti%3A%22CUDA+generation%22+OR+ti%3A%22GPU+code%22%29+AND+%28abs%3ALLM+OR+abs%3ALLMs+OR+abs%3A%22language+models%22+OR+abs%3A%22language+model%22+OR+abs%3Aagentic%29+AND+submittedDate%3A%5B202001010000+TO+202612162359%5D&start=0&max_results=750&sortBy=submittedDate&sortOrder=ascending	96	96	retrieved
+arXiv3	https://export.arxiv.org/api/query?search_query=%28abs%3AKernelBench+OR+abs%3ATritonBench+OR+abs%3A%22GPU+kernel+generation%22+OR+abs%3A%22CUDA+kernel+generation%22%29+AND+submittedDate%3A%5B202001010000+TO+202612162359%5D&start=0&max_results=750&sortBy=submittedDate&sortOrder=ascending	105	105	retrieved
+arXiv4	https://export.arxiv.org/api/query?search_query=%28ti%3A%22accelerator+optimization%22+OR+ti%3A%22inference+optimization%22+OR+ti%3A%22serving+optimization%22+OR+ti%3A%22GPU+code+generation%22+OR+ti%3A%22kernel+agents%22+OR+ti%3A%22GPU+programming%22+OR+ti%3A%22Triton+code%22+OR+ti%3A%22GPU+optimization%22%29+AND+%28abs%3Aagentic+OR+abs%3Aagents+OR+abs%3A%22large+language+model%22+OR+abs%3ALLMs%29+AND+submittedDate%3A%5B202001010000+TO+202612162359%5D&start=0&max_results=750&sortBy=submittedDate&sortOrder=ascending	39	39	retrieved
+HF1	https://huggingface.co/api/papers/search?q=LLM+GPU+kernel+generation&limit=100		100	retrieved
+HF2	https://huggingface.co/api/papers/search?q=GPU+kernel+optimization+language+models&limit=100		100	retrieved
+HF3	https://huggingface.co/api/papers/search?q=CUDA+code+generation+large+language+models&limit=100		100	retrieved
+HF4	https://huggingface.co/api/papers/search?q=Triton+kernel+generation&limit=100		100	retrieved
+HF5	https://huggingface.co/api/papers/search?q=kernelbench&limit=100		48	retrieved
+Crossref1	https://api.crossref.org/works?query.title=LLM+GPU+kernel+generation&rows=100&filter=from-pub-date%3A2020-01-01%2Cuntil-pub-date%3A2026-12-16&select=DOI%2Ctitle%2Cissued%2Cauthor%2Cabstract%2CURL%2Ctype	356068	100	retrieved
+Crossref2	https://api.crossref.org/works?query.title=GPU+kernel+optimization+language+models&rows=100&filter=from-pub-date%3A2020-01-01%2Cuntil-pub-date%3A2026-12-16&select=DOI%2Ctitle%2Cissued%2Cauthor%2Cabstract%2CURL%2Ctype	1320753	100	retrieved
+Crossref3	https://api.crossref.org/works?query.title=CUDA+code+generation+large+language+models&rows=100&filter=from-pub-date%3A2020-01-01%2Cuntil-pub-date%3A2026-12-16&select=DOI%2Ctitle%2Cissued%2Cauthor%2Cabstract%2CURL%2Ctype	1385332	100	retrieved
+Crossref4	https://api.crossref.org/works?query.title=Triton+kernel+generation&rows=100&filter=from-pub-date%3A2020-01-01%2Cuntil-pub-date%3A2026-12-16&select=DOI%2Ctitle%2Cissued%2Cauthor%2Cabstract%2CURL%2Ctype	315302	100	retrieved
+Crossref5	https://api.crossref.org/works?query.title=kernelbench&rows=100&filter=from-pub-date%3A2020-01-01%2Cuntil-pub-date%3A2026-12-16&select=DOI%2Ctitle%2Cissued%2Cauthor%2Cabstract%2CURL%2Ctype	0	0	retrieved
+OpenReview1	https://api2.openreview.net/notes/search?term=KernelBench&content=all&limit=100&offset=0	333	100	retrieved
+OpenReview2	https://api2.openreview.net/notes/search?term=TritonBench&content=all&limit=100&offset=0	38	38	retrieved
+OpenReview3	https://api2.openreview.net/notes/search?term=GPU+kernel+generation&content=all&limit=100&offset=0	10000	100	retrieved
+OpenReview4	https://api2.openreview.net/notes/search?term=CUDA+kernel+generation&content=all&limit=100&offset=0	10000	100	retrieved
+OpenReview5	https://api2.openreview.net/notes/search?term=kernel+optimization&content=all&limit=100&offset=0	10000	100	retrieved

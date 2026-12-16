@@ -1,0 +1,80 @@
+id	H_recode	reason_class	pdf_pages	review_depth	evidence_note
+R001	NR	selection	9	targeted	Exact greedy token and text checks on four batches of 48 requests gate every candidate.
+R002	Y	withheld	5, 7, 14-15	detail	Twelve separate validation sessions and withheld model units assess proxy quality. Trace access is restricted. No inference about a separate end-to-end run.
+R003	Y	withheld	16	detail	Greedy parity on 256 held-out AgentX cases excludes all 85 tuning sessions.
+R004	NR	access_unclear	5, 10	detail	A fresh reviewer and a GSM8K evaluation across frontier configurations do not specify withheld correctness inputs.
+R005	NR	selection	3-4, 6, 9	detail	A protected pre-merge runner controls candidate admission with registered checks. Restrictions on edits do not establish unexposed test cases.
+R006	Y	withheld	17-19	detail	The fixed 660-item GSM8K test split never supplies optimization feedback, separately from development examples.
+R007	NR	selection	5, 8	targeted	Shadow traffic gates adoption in the loop. No separate final numerical input split is established.
+R009	NR	selection	2, 4-5	targeted	In-model correctness precedes acceptance. Fresh allocation in standalone testing is distinct from a final input holdout.
+R010	NR	repeat	19, 21-22	detail	Independent clean replay uses the same benchmark inputs and a fixed seed for KernelBench.
+R016	NR	selection	5-6, 10	targeted	Generated data and output consistency define feasibility. Reintegration tests report performance without an explicit unseen correctness set.
+R018	NR	performance	3, 9-10	detail	Reference checks guide optimization. The additional size sweep mainly reports cache hit rates without a declared correctness holdout.
+R020	Y	withheld	11 Tables 5-6	detail	Search uses a fixed seed followed by explicit hidden correctness checks including two fresh seeds.
+R021	NR	selection	5-7, 9	targeted	Randomized differential tests and optional symbolic checks determine PTX eligibility. No distinct final inputs are specified.
+R024	NR	performance	7 Fig. 5	detail	Unseen shapes explicitly test performance generalization. The separate correctness verifier covers multiple settings but no withheld correctness check is specified.
+R025	NR	access_unclear	4, 11, 21, 24	targeted	Real inputs, AgentX evaluation and correctness tooling are described without a declared withheld correctness set.
+R026	NR	selection	3, 6-7, 22	targeted	Tests with specified seeds and tolerances gate replacements. An independent estimate of false acceptance is discussed as further work.
+R027	NR	access_unclear	6-8, 10 Table 2	detail	The milestone oracle is used during search. Deployment accuracy uses 200 GSM8K questions, with search access to these inputs unspecified.
+R028	Y	withheld	10	detail	Portfolio validation covers held-out inputs and expands through separate unseen shards. The reported separation applies to portfolio validation.
+R029	NR	selection	6-7, 10	targeted	Every trial passes a reference-based check before timing. Static validation experiments with mutants do not identify final held-out inputs for generated kernels.
+R030	NR	selection	4-5	targeted	Action 4 compares output tensors. Failures send the workflow back to generation and repair.
+R031	NR	selection	4-5, 8	targeted	Randomized tests guide iterative fixes. Deferral of profiling does not withhold correctness cases.
+R032	NR	selection	8-11	targeted	Candidate validity combines invariants, reference comparisons and manual inspection. No fresh final inputs are specified.
+R033	NR	selection	5-6, 9	targeted	Numerical verification via mpirun gates benchmarking and mismatches inform the feedback agent.
+R035	NR	selection	5, 7-8	targeted	Every step checks candidates. Aggregate scenario success and repeated batches do not establish an unseen correctness split.
+R036	NR	repeat	5, 10 Table 4	detail	Authors retest after generation under external standards. Whether input instances are fresh or were unavailable during optimization is unspecified.
+R037	NR	performance	15-17 Table 4	detail	The additional KDA shape gate accompanies development. Held-out serving workloads report speed without an explicit correctness breakdown. The hidden RoboDojo seeds concern robotics.
+R038	NR	selection	3, 5-7	targeted	A correctness guard controls retention of candidates and progression of the search.
+R039	Y	withheld	9 Sec. 5.3	detail	CUDABench data are explicitly unavailable during evolution. Some candidates pass synthetic tests and fail final benchmark tests.
+R040	NR	selection	7-8, 17 Table 2	detail	Official verification guides repair. A post hoc audit replaces two anomalous kernels without identifying withheld values.
+R041	NR	selection	4-6	targeted	Smoke tests and randomized L0 and L1 trials inform search rewards.
+R043	NR	access_unclear	5	targeted	KernelBench tests and different random inputs for 50 timed executions leave final correctness input access unclear.
+R044	NR	selection	2, 4-6	targeted	Execution feedback informs generation. The fast0 metric does not identify a separate sample.
+R046	NR	selection	7, 17	targeted	Evaluate returns correctness and logs during search. No isolation of the random tensors is reported.
+R047	Y	withheld	5-6	detail	Final checks of optimized kernels use manually designed cases separate from tests generated internally by the testing agent.
+R048	NR	selection	4	targeted	Comparisons on predefined inputs feed failures or accepted code into the next generation.
+R049	NR	access_unclear	7, 24-25	detail	Search cannot see site scores. The same benchmark workloads are checked locally. Pre-send stress tests and the 16-seed repeat do not specify new unseen seeds.
+R050	NR	task_split	2, 7, 19	targeted	Correctness on random tests and generalization to unseen problems do not document input isolation after optimization.
+R051	NR	selection	3-4, 9	targeted	Evolution evaluates candidate correctness against PyTorch. The integrated comparison does not describe withheld inputs.
+R052	NR	selection	5-6	targeted	Each iteration runs the complete five-stage check, including adversarial inputs and irregular shapes.
+R054	NR	selection	7, 10	targeted	The common correctness suite gates scoring and timing.
+R055	NR	access_unclear	3, 5	targeted	Runtime and numerical accuracy checks are described without a separate final input policy.
+R056	NR	selection	4, 6	targeted	The judge uses predefined tests for failure feedback and subsequent profiling.
+R057	NR	selection	4, 7	targeted	The fixed test set defines correctness against a reference in evolutionary evaluation.
+R058	NR	selection	3, 13-14	detail	The revised harness uses consistent seeds and tensor comparisons. Its coverage discussion proposes further cases as future work.
+R059	NR	access_unclear	1, 3-4	targeted	Competition feedback includes result status and timings. The correctness inputs for scored runs are unspecified.
+R061	NR	selection	6	targeted	Output comparison and affine typing verification contribute to adaptive rewards.
+R062	Y	withheld	6-7, 13	detail	The CANN-Bench submission reports 4,185 of 4,240 hidden cases separately from 1,060 standard cases. Applies only to this benchmark.
+R063	NR	access_unclear	7-8	targeted	Fast scores require correct Triton kernels. Withholding skill conditioning does not withhold correctness cases.
+R064	NR	task_split	5-7	targeted	Validation uses five random examples per program. Program separation from training does not establish a final input holdout.
+R065	NR	access_unclear	4-6	targeted	The verifier checks generated programs and evaluation draws random values and shapes. Final sample independence is unspecified.
+R066	NR	selection	5-6, 8	detail	File permissions protect scripts during scoring. Five random checks do not identify a fresh post-selection set.
+R067	NR	selection	6-7, 9	targeted	Per-turn correctness enters the reward. KernelBench evaluation does not establish a separate final draw.
+R068	NR	selection	4-5, 7-8	targeted	The critic and generator receive execution feedback from the case set including output correctness.
+R069	NR	performance	3, 5	targeted	The method retains TritonBench correctness cases while generating new tests for performance.
+R070	NR	repeat	4	targeted	Repeated random binary matrices check exact HGEMM results. Separate final draws after selection are unspecified.
+R071	NR	selection	4-5	targeted	Correct execution enters the reward and the benchmark metrics without a stated final input split.
+R072	NR	access_unclear	3-4, 7, 14-15	detail	The robust verifier uses five random examples. The appendix compares models on augmented tasks without documenting a frozen kernel retest on withheld shapes.
+R073	NR	task_split	3, 6-7, 29	detail	The 400 test matrices are distinct from training matrices, but the generator conditions on the matrix it optimizes.
+R074	NR	selection	4-6, 8	targeted	Test cases filter supervised pairs. The execution metrics and reward-hacking analysis do not specify a final input holdout.
+R075	NR	selection	4, 10-12	detail	The 1,000 random cases filter sampled code during self-supervision. Random order at evaluation concerns execution order.
+R076	NR	task_split	4, 7, 15	detail	The unseen KernelBench tasks are excluded from training. Evaluation still permits execution-guided refinement on those tasks.
+R077	Y	withheld	7, 18	detail	The official leaderboard checks undisclosed cases in a protected process. The 320-case experimental total alone does not identify the hidden subset.
+R078	NR	selection	10, 15-17	targeted	MooreEval compares randomized outputs and sends discrepancies and correctness status back to the agent.
+R079	NR	task_split	10, 30	targeted	The authors monitor held-out industrial benchmarks to adjust data. KernelBench and TritonBench lack a stated post-search input split.
+R080	NR	access_unclear	9, 14-16, 18	targeted	Scores use matches to precomputed reference outputs on fixed or dynamic shapes. No final input access policy is given.
+R081	NR	selection	6, 8	targeted	Functional checks contribute to the search reward and pass@k measures candidate validity.
+R082	NR	access_unclear	2, 4	targeted	A randomly generated example supports numerical comparison. Its separation from optimization is unspecified.
+R085	NR	selection	3, 6-7	targeted	The JAX reference test suite and isolated harness support fastest-correct sample selection.
+R086	NR	selection	3-6	targeted	A differential oracle checks the binary under matching launches before each timing and commit decision.
+R087	NR	selection	4, 6	detail	The independent numerical oracle uses the fixed workload inputs and returns validation results to the controller.
+R088	NR	selection	6, 10-12	targeted	The refinement loop receives diagnostics from numerical comparisons with the reference.
+R090	NR	access_unclear	7-9	targeted	Correctness compares candidate and reference outputs on benchmark tasks. Updated shapes are not described as withheld.
+R092	Y	withheld	5-7, especially Table 2B	detail	Production inputs from model runs first test existing OpInfo kernels before any adaptation. Count only the initial comparison since failures inform later refinement.
+R093	NR	repeat	5, 16	detail	Checks use several random seeds. A later partial-computation example exposes a weakness without identifying an isolated retest sample.
+R098	NR	access_unclear	5, 8, 16	detail	Generation sees the input generator and shapes. Hidden files provide provenance and scoring data. Neither five seeds nor a fresh environment establishes withheld inputs.
+R100	Y	withheld	5, 21-22 App. C.5	detail	JAXBench uses random seeds hidden from the agent on 13 shapes per kernel. Whether search and reporting share evaluator feedback on those seeds remains unclear.
+R101	NR	repeat	5-6, 13-15	detail	A post-submission replay on suspect workloads uses more distinct trials and informs fallback selection. The authors do not establish disjoint samples across search and final assessment.
+R105	NR	selection	7, 14-15, 17	detail	The unseen workload test concerns resource scheduling. Randomized checks guide kernel optimization, followed by expert review without a specified final test set.
+R121	NR	task_split	7-9	targeted	Evaluation excludes training tasks by source and ID. The execution-feedback loop still uses correctness on evaluation tasks.

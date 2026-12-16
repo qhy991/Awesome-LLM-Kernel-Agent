@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Study index · LLM kernel agents</title>
+<style>
+*{box-sizing:border-box}
+body{color:#152a40;background:#f7f9fb;font:15px/1.5 system-ui,sans-serif;margin:0}
+main{width:min(1320px,94%);margin:2rem auto}
+header{border-top:4px solid #154f7d;padding:18px 0 14px}
+small{font-size:12px;font-weight:650;color:#326088;letter-spacing:.07em}
+h1{font:600 clamp(26px,3vw,40px)/1.18 Georgia,serif;margin:7px 0}
+p{margin:.4rem 0;color:#41546a}
+form{display:flex;gap:10px;flex-wrap:wrap;align-items:end}
+label{font-size:13px;font-weight:600;flex:1 0 auto}
+label:first-child{flex:4 0 210px}
+button,select,input{font:14px system-ui;color:inherit;padding:9px;background:white;border:1px solid #b1c2d3;border-radius:5px;height:38px}
+button,select,summary{cursor:pointer}
+input,select{display:block;width:100%;margin-top:3px}
+button:hover,summary:hover{color:#135d97}
+:focus-visible{outline:3px solid #3784cf;outline-offset:2px}
+aside{margin:14px 0;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+#count{font-variant-numeric:tabular-nums;font-weight:650}
+#download{background:#145382;color:white;border-color:#145382}
+#download:disabled{opacity:.5;cursor:default}
+section{background:white;border:1px solid #d5dfeb;overflow:auto;max-height:61vh}
+table{border-spacing:0;width:100%;font-size:14px;text-align:left}
+th,td{padding:10px 9px;border-bottom:1px solid #e2e8ef;vertical-align:top;white-space:nowrap}
+th{position:sticky;top:0;background:#eaf0f6;z-index:1;font-size:13px}
+td:first-child,td:nth-child(2){font-variant-numeric:tabular-nums;color:#52677d}
+td:nth-child(3){width:42%;min-width:260px;white-space:normal}
+tbody tr:hover{background:#f6fafd}
+summary{font-weight:600;color:#164c7a}
+details[open]{padding-bottom:8px}
+details p{font-size:13px}
+a{color:#0d5187;text-underline-offset:2px}
+.yes{color:#096455;font-weight:700}
+.note{font-size:13px}
+#empty{text-align:center;padding:1em}
+@media(max-width:600px){main{margin:12px auto}header{padding:10px 0}th,td{padding:7px 6px}td:nth-child(3){min-width:210px}section{max-height:66vh}label:first-child{flex-basis:100%}}
+</style>
+<main>
+<header>
+<small>FROM KERNEL SYNTHESIS TO SERVING PERFORMANCE &nbsp; / &nbsp; 16 DEC 2026</small>
+<h1>LLM kernel agents · Study index</h1>
+<p>Search by paper, method, hardware, record key or poster number. Expand a report to see its source, finding and evidence location.</p>
+</header>
+<form id="filters" role="search">
+<label>Search<input type="search" id="q" placeholder="e.g. LEKA, MI250 or S0376"></label>
+<button type="button" id="clear">Reset</button>
+</form>
+<aside><span id="count" role="status"></span><button id="download">Save filtered CSV</button></aside>
+<section aria-label="Matching reports" tabindex="0">
+<table>
+<thead><tr><th>No.</th><th>Date</th><th>Report</th><th>ID</th><th>Role</th><th>Edit</th><th>Learning</th><th>Timer</th><th>B</th><th>D</th><th>H</th></tr></thead>
+<tbody></tbody>
+</table>
+<p id="empty" hidden>No matching reports. Clear a filter or try a different term.</p>
+</section>
+<p class="note"><b>B</b> optimized comparator · <b>D</b> multiple hardware targets · <b>H</b> separate correctness inputs.</p>
+<p class="note">Y documented · NR unconfirmed · NA inapplicable. Only optimizers receive these codes. Three positive flags can refer to different experiments.</p>
+<noscript>This offline view requires JavaScript. The same index is available in atlas.csv.</noscript>
+</main>
+<script type="application/json" id="data">__STUDIES__</script>
+<script>
+const studies=JSON.parse(document.getElementById('data').textContent);
+const byId=id=>document.getElementById(id);
+const form=byId('filters'), q=byId('q'), table=document.querySelector('tbody');
+const columns=['Role','Edit','Learning','Timer','B','D','H'];
+const selectors=columns.map(key=>{
+  const label=document.createElement('label'), menu=document.createElement('select');
+  label.textContent=key;
+  menu.id=key;
+  menu.add(new Option('All',''));
+  const values=new Set(studies.map(s=>s[key]).filter(Boolean));
+  for(const value of [...values].sort())menu.add(new Option(value,value));
+  label.append(menu);
+  form.insertBefore(label,byId('clear'));
+  return menu;
+});
+function add(parent,tag,text){
+  const child=document.createElement(tag);
+  child.textContent=text;
+  parent.append(child);
+  return child;
+}
+const rows=studies.map(s=>{
+  const row=table.insertRow();
+  row.insertCell().textContent=s.number;
+  const date=row.insertCell();
+  date.textContent=s.date; date.title=s.date_basis;
+  const info=add(row.insertCell(),'details','');
+  add(info,'summary',s.short);
+  const link=add(add(info,'p',''),'a',s.title);
+  link.href=s.link; link.target='_blank'; link.rel='noopener';
+  for(const key of ['method','target','finding','locator']){
+    if(s[key])add(info,'p',s[key]);
+  }
+  for(const key of ['id',...columns]){
+    const cell=row.insertCell(); cell.textContent=s[key];
+    if(s[key]==='Y')cell.className='yes';
+  }
+  return {row,s,terms:Object.values(s).join(' ').toLowerCase()};
+});
+let filtered=[];
+function filter(){
+  const terms=q.value.trim().toLowerCase().split(/\s+/);
+  filtered=[];
+  for(const {row,s,terms:haystack} of rows){
+    row.hidden=!(terms.every(term=>haystack.includes(term)) &&
+      selectors.every(el=>!el.value || s[el.id]===el.value));
+    if(!row.hidden)filtered.push(s);
+  }
+  byId('count').textContent=filtered.length+' of '+rows.length+' reports';
+  byId('empty').hidden=filtered.length!==0;
+  byId('download').disabled=filtered.length===0;
+  table.closest('section').scrollTop=0;
+}
+form.oninput=filter;
+form.onsubmit=event=>event.preventDefault();
+byId('clear').onclick=()=>{
+  form.reset();
+  table.querySelectorAll('details[open]').forEach(panel=>panel.open=false);
+  filter();
+};
+byId('download').onclick=()=>{
+  const keys=Object.keys(studies[0]);
+  const csv=[keys,...filtered.map(s=>keys.map(k=>s[k]))].map(row=>
+    row.map(value=>'"'+value.replaceAll('"','""')+'"').join(',')).join('\r\n');
+  const link=document.createElement('a');
+  link.href=URL.createObjectURL(new Blob(['\uFEFF',csv],{type:'text/csv;charset=utf-8'}));
+  link.download='kernel-agent-studies.csv';link.click();
+  setTimeout(()=>URL.revokeObjectURL(link.href),1000);
+};
+filter();
+</script>
+</html>

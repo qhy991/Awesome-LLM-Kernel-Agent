@@ -1,0 +1,83 @@
+{
+  "process": {
+    "compiler": "xelatex"
+  },
+  "sources": [
+    {
+      "filename": "main.tex",
+      "usage": "toplevel"
+    },
+    {
+      "filename": "figures/lineage.pdf",
+      "usage": "include"
+    },
+    {
+      "filename": "figures/workflow.pdf",
+      "usage": "include"
+    },
+    {
+      "filename": "figures/scopes.pdf",
+      "usage": "include"
+    },
+    {
+      "filename": "figures/coverage.pdf",
+      "usage": "include"
+    },
+    {
+      "filename": "figures/baseline.pdf",
+      "usage": "include"
+    },
+    {
+      "filename": "figures/feedback.pdf",
+      "usage": "include"
+    },
+    {
+      "filename": "figures/serving.pdf",
+      "usage": "include"
+    },
+    {
+      "filename": "figures/contexts.pdf",
+      "usage": "include"
+    },
+    {
+      "filename": "results/affiliations.tex",
+      "usage": "include"
+    },
+    {
+      "filename": "results/catalogue.tex",
+      "usage": "include"
+    },
+    {
+      "filename": "results/expansion.tex",
+      "usage": "include"
+    },
+    {
+      "filename": "results/hardware.tex",
+      "usage": "include"
+    },
+    {
+      "filename": "results/lineage.tex",
+      "usage": "include"
+    },
+    {
+      "filename": "results/quarters.tex",
+      "usage": "include"
+    },
+    {
+      "filename": "results/sources.tex",
+      "usage": "include"
+    },
+    {
+      "filename": "results/strata.tex",
+      "usage": "include"
+    },
+    {
+      "filename": "results/systems.tex",
+      "usage": "include"
+    },
+    {
+      "filename": "results/tiers.tex",
+      "usage": "include"
+    }
+  ]
+}

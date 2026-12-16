@@ -1,0 +1,159 @@
+{
+  "metadata": {
+    "title": "Search and evaluation",
+    "description": "Open-loop or adaptive search followed by independent validation and measurement.",
+    "claim": "Only development results may influence the selected artifact."
+  },
+  "figure": {
+    "column": "double",
+    "layout": "freeform",
+    "width": 1000,
+    "height": 328
+  },
+  "nodes": [
+    {
+      "id": "propose",
+      "label": "Propose",
+      "subtitle": "Edit or tune",
+      "icon": "lucide-code-xml",
+      "icon_position": "top",
+      "shape": "rect",
+      "tone": "accent",
+      "x": 8,
+      "y": 77,
+      "w": 168,
+      "h": 140
+    },
+    {
+      "id": "run",
+      "label": "Run",
+      "subtitle": "Test and profile",
+      "icon": "lucide-cpu",
+      "icon_position": "top",
+      "shape": "rect",
+      "tone": "accent",
+      "x": 223,
+      "y": 77,
+      "w": 170,
+      "h": 140
+    },
+    {
+      "id": "freeze",
+      "label": "Freeze",
+      "subtitle": "Select once",
+      "icon": "lucide-lock",
+      "icon_position": "top",
+      "shape": "rect",
+      "tone": "neutral",
+      "x": 432,
+      "y": 77,
+      "w": 142,
+      "h": 140
+    },
+    {
+      "id": "check",
+      "label": "Validate",
+      "subtitle": "Unseen cases",
+      "icon": "lucide-circle-check",
+      "icon_position": "top",
+      "shape": "rect",
+      "tone": "secondary",
+      "x": 617,
+      "y": 77,
+      "w": 171,
+      "h": 140
+    },
+    {
+      "id": "time",
+      "label": "Time",
+      "subtitle": "Paired runs",
+      "icon": "lucide-timer",
+      "icon_position": "top",
+      "shape": "rect",
+      "tone": "secondary",
+      "x": 831,
+      "y": 77,
+      "w": 158,
+      "h": 140
+    }
+  ],
+  "edges": [
+    {
+      "from": "propose",
+      "to": "run",
+      "relation": "candidate",
+      "exit": [
+        1,
+        0.5
+      ],
+      "entry": [
+        0,
+        0.5
+      ]
+    },
+    {
+      "from": "run",
+      "to": "freeze",
+      "relation": "selection",
+      "exit": [
+        1,
+        0.5
+      ],
+      "entry": [
+        0,
+        0.5
+      ]
+    },
+    {
+      "from": "freeze",
+      "to": "check",
+      "relation": "submission",
+      "exit": [
+        1,
+        0.5
+      ],
+      "entry": [
+        0,
+        0.5
+      ]
+    },
+    {
+      "from": "check",
+      "to": "time",
+      "relation": "admission",
+      "exit": [
+        1,
+        0.5
+      ],
+      "entry": [
+        0,
+        0.5
+      ]
+    },
+    {
+      "from": "run",
+      "to": "propose",
+      "relation": "feedback",
+      "style": "dashed",
+      "tone": "accent",
+      "exit": [
+        0.5,
+        1
+      ],
+      "entry": [
+        0.5,
+        1
+      ],
+      "points": [
+        [
+          308,
+          262
+        ],
+        [
+          92,
+          262
+        ]
+      ]
+    }
+  ]
+}

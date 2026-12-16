@@ -1,0 +1,18 @@
+axis,tag,reports
+platform,NVIDIA,118
+platform,Ascend,18
+platform,AMD,12
+platform,Trainium,4
+platform,Intel,3
+platform,Apple,3
+platform,TPU,3
+platform,MTIA,2
+language,CUDA,78
+language,Triton,39
+language,Ascend C,12
+language,HIP,8
+language,CuTe,4
+language,PTX,3
+language,Metal,2
+language,TileLang,2
+language,MUSA,1
