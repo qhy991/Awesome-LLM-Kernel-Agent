@@ -239,7 +239,8 @@ timeline
              : LARK
              : CompoundingKernel
              : EngineTailor
-    2026-12 : WeaveProfiler
+    2026-12 : KernelRank
+             : WeaveProfiler
              : μSmith
              : Correct but Unsafe
              : KACoBench
@@ -393,6 +394,7 @@ flowchart TB
         kernelbenchx["KernelBenchX<br/><i>Failure analysis</i>"]
         kernelcraft["KernelCraft<br/><i>Emerging hardware</i>"]
         kernelgenbench["KernelGenBench<br/><i>Multi-source and multi-chip evaluation</i>"]
+        kernelrank["KernelRank<br/><i>Cross-accelerator kernel optimization</i>"]
         metakernelbench["MetaKernelBench<br/><i>Kernel knowledge transfer</i>"]
         ptxbench["PTXBench<br/><i>Architecture-specific PTX evaluation and adaptation</i>"]
         rsi_inference_bench["RSI-Inference Bench<br/><i>Long-horizon self-improving inference systems</i>"]
@@ -664,6 +666,7 @@ cd llm_kernel_agent_landscape && make svg pptx drawio
 
 | Title | Venue | Date | Code | First Author | Last Author | Corresponding Author | Affiliation | Platforms |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [**KernelRank: Benchmarking LLM Kernel Optimization for RSI Infrastructure across GPU, PPU, and NPU**](https://arxiv.org/abs/2612.24105) | arXiv | 2026-12 | - | Yuheng Si | Yu Li | Yu Li | Zhejiang University; Li Auto; Nankai University; KAUST; HiRun | `Benchmark` `RSI` `Kernel-Optimization` `GPU` `Zhenwu-810E` `Ascend-950PR` |
 | [**AscendGYM: A Cost-Aware Kernel Optimization Benchmark for Real-World Workloads on Ascend NPUs**](https://arxiv.org/abs/2611.17621) | arXiv | 2026-11 | [GitHub](https://github.com/SLAI-AITP/AscendGYM) |AI Training Platform Team|Zhiquan Luo|-|Shenzhen Loop Area Institute| `Ascend-NPU` `Kernel-Optimization` `Real-Workload-Shapes` `Cost-Aware` `Agent-Benchmark` |
 | [**AMDKernelVault: Large-Scale Datasets and Agentic Training for AMD GPU Kernel Optimization**](https://arxiv.org/abs/2609.12471) | arXiv | 2026-09 | [Code](https://github.com/AMD-AGI/hip_kernel_llm_lab) · [Dataset](https://huggingface.co/datasets/amd/AIG-Datasets) | Ji Liu | Emad Barsoum |-| AMD | `HIP` `Triton` `ROCm` `Dataset` `Agentic-Generation` `Execution-Verified` `SFT` `RL` |
 | [**PTXBench: Benchmark and Adapt LLMs for GPU Kernel Optimization with Architecture-specific PTX**](https://arxiv.org/abs/2608.17379) | arXiv | 2026-08 | [GitHub](https://github.com/zhang677/PTXBench) | Genghan Zhang | Kunle Olukotun |-| Stanford University; Carnegie Mellon University; RadixArk; Independent Researchers | `CUDA` `PTX` `Benchmark` `H100` `B200` `Target-Instruction-Execution` `SFT` |
