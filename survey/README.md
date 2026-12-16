@@ -1,7 +1,7 @@
 # From Kernel Synthesis to Serving Performance
 
 **A Survey of LLM Kernel Agents and Their Evaluation**<br>
-Haiyan Qin and Wang Kang · Beihang University · 16 December 2026
+Haiyan Qin · Beihang University · 16 December 2026
 
 What can an agent edit, what does the evaluator time, and when does a different baseline change the winner? We trace 256 reports, including 160 optimizer studies. The data below use a fixed snapshot. Haiyan Qin maintains the [live collection](../README.md) and its [Chinese edition](../README.zh-CN.md). The survey uses [commit 25170ff](https://github.com/qhy991/Awesome-LLM-Kernel-Agent/tree/25170ff5bee4ff6164cd0fc553cd6edc0936fac8) and a separate search across four sources. Later changes to the collection do not alter the survey results.
 
@@ -46,7 +46,7 @@ uv run --with numpy python analyze.py
 
 ```bibtex
 @misc{qin2026kernelagents,
-  author = {Qin, Haiyan and Kang, Wang},
+  author = {Qin, Haiyan},
   title = {From Kernel Synthesis to Serving Performance: A Survey of {LLM} Kernel Agents and Their Evaluation},
   year = {2026},
   month = dec,

@@ -16,7 +16,7 @@ Research on **LLM-generated accelerator kernels** for CUDA, Triton, HIP, Metal, 
 ## 📘 [From Kernel Synthesis to Serving Performance](survey/main.pdf)
 
 **A Survey of LLM Kernel Agents and Their Evaluation**<br>
-Haiyan Qin and Wang Kang · Beihang University · Preprint · 16 December 2026
+Haiyan Qin · Beihang University · Preprint · 16 December 2026
 
 When does a faster kernel help users get a response sooner? We extended this collection with searches across four sources to study **256 reports** and compare **30 representative systems**. Of 125 studies that restrict edits to kernels, only nine measure a full application or service.
 

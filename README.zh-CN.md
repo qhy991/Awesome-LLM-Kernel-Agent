@@ -16,7 +16,7 @@
 ## 📘 [综述预印本｜从内核生成到推理服务性能](survey/main.pdf)
 
 **From Kernel Synthesis to Serving Performance · A Survey of LLM Kernel Agents and Their Evaluation**<br>
-Haiyan Qin、Wang Kang · 北京航空航天大学 · 2026 年 12 月 16 日
+Haiyan Qin · 北京航空航天大学 · 2026 年 12 月 16 日
 
 内核跑得更快，用户能更早收到响应吗？我们在本合集基础上补充检索了四个文献来源，梳理了 **256 篇研究**，横向比较了 **30 个代表系统**。在 125 篇只修改内核的研究中，仅有 9 篇测量了完整应用或服务的性能。
 
