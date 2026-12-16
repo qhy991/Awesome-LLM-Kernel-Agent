@@ -69,7 +69,23 @@ zh:
   papers_title: "研究论文"
   methods_title: "基于 LLM 的内核生成方法"
   methods_desc: "本节涵盖使用 LLM 在各平台上自动生成与优化 GPU 内核的方法。"
-  methods_summary: "查看全部方法（96 篇）"
+  paper_groups:
+    Serving and inference engines: 推理引擎与服务
+    Profiling and performance models: 性能分析与建模
+    Correctness and compiler checks: 正确性与编译验证
+    Fusion and scheduling: 融合与调度
+    Agent workflows and memory: 智能体协作与记忆
+    Search and evolution: 搜索与演化
+    Reinforcement learning: 强化学习
+    Training data and specialization: 训练数据与专用模型
+    Target accelerators and backends: 专用加速器与后端
+    Safety and proofs: 安全与证明
+    Agent design and transfer: 智能体设计与迁移
+    Serving workloads: 推理服务评测
+    Kernel synthesis tasks: 内核生成评测
+    Hardware coverage: 硬件覆盖
+    Verifier and performance limits: 验证器与性能上界
+    Related evaluation tasks: 相关评测任务
   agent_title: "智能体方法论与技术"
   agent_desc: "适用于内核生成与系统优化的通用智能体与推理技术。"
   benchmarks_title: "数据集与基准"
@@ -92,7 +108,7 @@ zh:
     - "确保论文/资源与 LLM 内核生成或 GPU 优化相关"
     - "提供完整引用：标题、venue、日期与链接"
     - "添加合适的 topic 标签"
-    - "保持时间倒序（最新在前）"
+    - "选择最相关的研究问题，在组内按时间倒序排列"
     - "提交前检查是否重复"
   citation_title: "引用"
   citation_lead: "若本仓库对你的研究有帮助，欢迎引用："

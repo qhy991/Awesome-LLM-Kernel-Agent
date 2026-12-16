@@ -52,24 +52,13 @@ def translate_papers_block(en_readme: str, zh: dict) -> str:
         "> This section covers methods that use LLMs to automatically generate and optimize GPU kernels across various platforms.",
         f"> {zh['methods_desc']}",
     )
-    papers_block = re.sub(
-        r"<summary><b>📋 View All Methods \(\d+ papers\)</b></summary>",
-        f"<summary><b>📋 {zh['methods_summary']}</b></summary>",
-        papers_block,
-        count=1,
-    )
+    for title, translated in zh["paper_groups"].items():
+        anchor = title.lower().replace(" ", "-")
+        papers_block = papers_block.replace(f"#### {title}\n", f"#### {translated}\n")
+        papers_block = papers_block.replace(f"[{title}](#{anchor})", f"[{translated}](#{translated.lower()})")
     papers_block = papers_block.replace(
         "| Title | Venue | Date | Code | First Author | Last Author | Corresponding Author | Affiliation | Topics |",
         "| " + " | ".join(th["methods"]) + " |",
-        1,
-    )
-    papers_block = re.sub(
-        r"\| :[-: ]+\| :[-: ]+\| :[-: ]+\| :[-: ]+\| :[-: ]+\| :[-: ]+\| :[-: ]+\| :[-: ]+\|",
-        "| "
-        + " | ".join(f":{'-' * max(3, len(h)-2)}" for h in th["methods"])
-        + " |",
-        papers_block,
-        count=1,
     )
 
     papers_block = papers_block.replace(
@@ -83,7 +72,6 @@ def translate_papers_block(en_readme: str, zh: dict) -> str:
     papers_block = papers_block.replace(
         "| Title | Venue | Date | Code | First Author | Corresponding Author | Affiliation | Topics |",
         "| " + " | ".join(th["agent"]) + " |",
-        1,
     )
 
     papers_block = papers_block.replace(
@@ -97,7 +85,6 @@ def translate_papers_block(en_readme: str, zh: dict) -> str:
     papers_block = papers_block.replace(
         "| Title | Venue | Date | Code | First Author | Last Author | Corresponding Author | Affiliation | Platforms |",
         "| " + " | ".join(th["benchmarks"]) + " |",
-        1,
     )
 
     papers_block = papers_block.replace(
@@ -185,7 +172,7 @@ def translate_papers_block(en_readme: str, zh: dict) -> str:
             "- Ensure the paper/resource is relevant to LLM-based kernel generation or GPU optimization",
             "- Include proper citation with title, venue, date, and links",
             "- Add appropriate topic tags",
-            "- Maintain chronological order (newest first)",
+            "- Choose the closest research question and sort by date within that group (newest first)",
             "- Check for duplicates before submitting",
         ],
         zh["guidelines"],
