@@ -1,0 +1,413 @@
+venue	screen	title
+osdi2025		Basilisk: Using Provenance Invariants to Automate Proofs of Undecidable Protocols
+osdi2025		Deriving Semantic Checkers from Tests to Detect Silent Failures in Production Distributed Systems
+osdi2025		Picsou: Enabling Replicated State Machines to Communicate Efficiently
+osdi2025		FineMem: Breaking the Allocation Overhead vs. Memory Waste Dilemma in Fine-Grained Disaggregated Memory Management
+osdi2025		To PRI or Not To PRI, That's the question
+osdi2025		Enabling Efficient GPU Communication over Multiple NICs with FuseLink
+osdi2025		Tigon: A Distributed Database for a CXL Pod
+osdi2025		Mako: Speculative Distributed Transactions with Geo-Replication
+osdi2025		Quake: Adaptive Indexing for Vector Search
+osdi2025		Achieving Low-Latency Graph-Based Vector Search via Aligning Best-First Search Algorithm with SSD
+osdi2025		Skybridge: Bounded Staleness for Distributed Caches
+osdi2025	kernel tools	KPerfIR: Towards a Open and Compiler-centric Ecosystem for GPU Kernel Performance Tooling on Modern AI Workloads
+osdi2025		Mirage: A Multi-Level Superoptimizer for Tensor Programs
+osdi2025		QiMeng-Xpiler: Transcompiling Tensor Programs for Deep Learning Systems with a Neural-Symbolic Approach
+osdi2025	serving or inference workload	WaferLLM: Large Language Model Inference at Wafer Scale
+osdi2025		BlitzScale: Fast and Live Large Model Autoscaling with O(1) Host Caching
+osdi2025		Bayesian Code Diffusion for Efficient Automatic Deep Learning Program Optimization
+osdi2025		Training with Confidence: Catching Silent Errors in Deep Learning Training with Automated Proactive Checks
+osdi2025	kernel tools	Neutrino: Fine-grained GPU Kernel Profiling via Programmable Probing
+osdi2025		Principles and Methodologies for Serial Performance Optimization
+osdi2025		Söze: One Network Telemetry Is All You Need for Per-flow Weighted Bandwidth Allocation at Scale
+osdi2025		Decouple and Decompose: Scaling Resource Allocation with DeDe
+osdi2025		Quantum Virtual Machines
+osdi2025		QOS: Quantum Operating System
+osdi2025		Scalio: Scaling up DPU-based JBOF Key-value Store with NVMe-oF Target Offload
+osdi2025		Low End-to-End Latency atop a Speculative Shared Log with Fix-Ante Ordering
+osdi2025		Understanding Stragglers in Large Model Training Using What-if Analysis
+osdi2025		Fork in the Road: Reflections and Optimizations for Cold Start Latency in Production Serverless Systems
+osdi2025		Kamino: Efficient VM Allocation at Scale with Latency-Driven Cache-Aware Scheduling
+osdi2025		ZEN: Empowering Distributed Training with Sparsity-driven Data Synchronization
+osdi2025		Extending Applications Safely and Efficiently
+osdi2025		Tintin: A Unified Hardware Performance Profiling Infrastructure to Uncover and Manage Uncertainty
+osdi2025		Building Bridges: Safe Interactions with Foreign Languages through Omniglot
+osdi2025	operating system or networking	KRR: Efficient and Scalable Kernel Record Replay
+osdi2025		Deterministic Client: Enforcing Determinism on Untrusted Machine Code
+osdi2025		Disentangling the Dual Role of NIC Receive Rings
+osdi2025		XSched: Preemptive Scheduling for Diverse XPUs
+osdi2025		OS Rendering Service Made Parallel with Out-of-Order Execution and In-Order Commit
+osdi2025		EMT: An OS Framework for New Memory Translation Architectures
+osdi2025		Tiered Memory Management Beyond Hotness
+osdi2025	serving or inference workload	NanoFlow: Towards Optimal Large Language Model Serving Throughput
+osdi2025		PipeThreader: Software-Defined Pipelining for Efficient DNN Execution
+osdi2025		WLB-LLM: Workload-Balanced 4D Parallelism for Large Language Model Training
+osdi2025		DecDEC: A Systems Approach to Advancing Low-Bit LLM Quantization
+osdi2025		Stripeless Data Placement for Erasure-Coded In-Memory Storage
+osdi2025		PoWER Never Corrupts: Tool-Agnostic Verification of Crash Consistency and Corruption Detection
+osdi2025		Fast and Synchronous Crash Consistency with Metadata Write-Once File System
+osdi2025		Decentralized, Epoch-based F2FS Journaling with Fine-grained Crash Recovery
+osdi2025		Okapi: Decoupling Data Striping and Redundancy Grouping in Cluster File Systems
+osdi2025		Compass: Encrypted Semantic Search with High Accuracy
+osdi2025		Weave: Efficient and Expressive Oblivious Analytics at Scale
+osdi2025		Paralegal: Practical Static Analysis for Privacy Bugs
+osdi2025		MettEagle: Costs and Benefits of Implementing Containers on Microkernels
+osdi2026	serving or inference workload	Strata: Hierarchical Context Caching for Long Context Language Model Serving
+osdi2026	serving or inference workload	ECHO: Efficient KV Cache Offloading with Lossless Prefetching for Serving Native Sparse Attention LLMs
+osdi2026		No Buffer, No Bottleneck: Efficient Zero-Copy KV Cache Offloading for Long-Context LLMs
+osdi2026		Simple Is Better: Multiplication May Be All You Need for LLM Request Scheduling
+osdi2026	serving or inference workload	Prism: Cost-Efficient Multi-LLM Serving via GPU Memory Ballooning
+osdi2026		Break On Through to the Other Side: Pooling Memory Elastically with RamRyder
+osdi2026		MAC: Metadata Acceleration for Sustainable Performance in Big-Data Systems with CXL DRAM
+osdi2026		Finding NEMO: Nimble and Expressive Memory Observability
+osdi2026		OBASE: Object-Based Address-Space Engineering to Improve Memory Tiering
+osdi2026		MDK: Rethinking the Data Center Memory Reclamation Problem
+osdi2026		USEC: A User-Requirement-Driven Mandatory Access Control Framework for Operating Systems (Operational Systems)
+osdi2026		Mohabi: Disaggregating and Sandboxing the Firefox JavaScript Engine
+osdi2026		Ichnaea: A Framework for Precise Tracking of Memory Objects
+osdi2026		Extracting Database Access-Control Policies from Web Applications
+osdi2026		iLand: An Instruction-Level Dynamic Binary Instrumentation Framework for iOS
+osdi2026		Tessera: A Holistic Pipeline Parallelism Framework for Trillion-Parameter Heterogeneous MoE Training (Operational Systems)
+osdi2026		Hetu v2: A General and Scalable Deep Learning System with Hierarchical and Heterogeneous Single Program Multiple Data Annotations
+osdi2026	kernel or compiler technique	Syncopate: Efficient Multi-GPU AI Kernels via Automatic Chunk-Centric Compute-Communication Overlap
+osdi2026		Teaching the Old Dog New Tricks: Building Efficient Data Pipelines for Large-Scale LLM Pre-Training (Operational Systems)
+osdi2026		Cocoon: A System Architecture for Differentially Private Training with Correlated Noises
+osdi2026		ValScope: Value-Semantics-Aware Metamorphic Testing for Detecting Logical Bugs in DBMSs
+osdi2026		The Abstention Protocol: RCA for Clos Fabrics (Operational Systems)
+osdi2026		When Sampling Lies: Trustworthy Performance Profiling for Flat Workloads with Blink (Operational Systems)
+osdi2026		Breaking the Reward Barrier: Accelerating Tree-of-Thought Reasoning via Speculative Exploration
+osdi2026		Controlling Opaque-Component Effects with Semisolates and Try
+osdi2026		SBB: Eliminating Centralized Bottlenecks in Userspace Network Runtime
+osdi2026	operating system or networking	Rakaia: Scalable In-Kernel Scheduling for TCP-Based RPCs
+osdi2026		kSTEP: Characterization and Deterministic Testing of Linux CPU Scheduler Bugs
+osdi2026		What Are You (M)Waiting For: The Hidden Cost of Idle in the Hyperscale Cloud (Operational Systems)
+osdi2026	operating system or networking	Xkernel: Principled Performance Tunability of Operating System Kernels
+osdi2026	agent workloads	Murakkab: Resource-Efficient Agentic Workflow Orchestration in Cloud Platforms
+osdi2026		ECO: An AI-Driven Code Efficiency Optimizer for Warehouse Scale Computers (Operational Systems)
+osdi2026	serving or inference workload	StriaTrace: Efficient Tracing and Diagnosis for Online LLM Inference (Operational Systems)
+osdi2026		Diagnosing Performance Issues in Application-Defined Resources
+osdi2026		hS: Speculative Script Reordering at Subprocess Granularity
+osdi2026		Incr: Faster Re-Execution via Bolt-On Incrementalization
+osdi2026		A Compilation-Based Under-Constrained Execution Engine
+osdi2026		Aletheia: Automated Detection of Data Integrity Violations in Microservices
+osdi2026		Arctic: A Practical Lock-Free Adaptive Radix Tree
+osdi2026		Efficient and Scalable Synchronization via Generalized Cache Coherence
+osdi2026		Shaving the Peaks: Taming Tail Latency for Managed Workloads via Disaggregated Garbage Collection
+osdi2026		DeLFS: A Decentralized Log-Structured File System for Manycores
+osdi2026		Weave: Efficient Co-Scheduling for Disaggregated RL Post-Training
+osdi2026		RLinf: Flexible and Efficient Large-Scale Reinforcement Learning via Macro-to-Micro Flow Transformation
+osdi2026		DynaRL: Flexible and Dynamic Scheduling of Large-Scale Reinforcement Learning Training
+osdi2026	agent workloads	RollArt: Disaggregated Multi-Task Agentic RL Training at Scale
+osdi2026		Seer: Online Context Learning for Fast Synchronous LLM Reinforcement Learning
+osdi2026		Harvesting Sub-Microsecond CXL Memory Stalls with LiteSwitch
+osdi2026		Duhu: Shared Disaggregated Memory for Distributed Data Processing Frameworks
+osdi2026		Blowfish: Elastic Virtual Machine Memory for Disaggregated Memory
+osdi2026		Espresso: Constructing Cost-Efficient CXL JBOF via Inter-SSD Computing Resource Sharing
+osdi2026		FORGE: Mitigating Synchronization Amplification for Memory-Disaggregated Caching Systems
+osdi2026		Accelerating Confidential Databases with Crypto-Free Mappings
+osdi2026		JANUS: Cross-World, Cooperative Nested Virtualization for Secure Containers
+osdi2026		Osprey: Transparent and Efficient Virtual Memory for Secure Computation
+osdi2026		Nested SEV: Secure and Generic SEV Support for Nested Virtualization
+osdi2026		μUSB: Practical and Safe USB Driver Reuse for Arm TrustZone
+osdi2026	serving or inference workload	Achieving Cloud-Grade SLOs for Local Mixture-of-Experts Inference through CPU–GPU Hybrid Design
+osdi2026		UEP: Portable Expert-Parallel Communication
+osdi2026	serving or inference workload	BatchGen: An Architecture for Scalable and Efficient Batch Inference
+osdi2026		UCCL-Tran: An Extensible Software Transport Layer for GPU Networking
+osdi2026		Hardware Lifecycle-Aware Power Planning in Commercial Hyperscale Datacenters (Operational Systems)
+osdi2026		Kareus: Joint Reduction of Dynamic and Static Energy in Large Model Training
+osdi2026		SPADE: Signal-Aware DAG Scheduling and Dynamic Provisioning for Data Processing Clusters
+osdi2026		Quota Marketplace: Dynamic Pricing for Efficient Allocation of ML Training Resources
+osdi2026		Bodega: Localized Linearizable Reads at Anywhere Anytime via Roster Leases
+osdi2026		Equal Opportunity: A Correctness Condition for Ordered Consensus
+osdi2026		Jetpack: Consensus Made Generally Fast
+osdi2026		Ambulance: Saving BFT through Racing
+osdi2026		SDCs in the Wild: Characterizing and Diagnosing SDC-Defective GPUs in Production LLM Training (Operational Systems)
+osdi2026		Safeguarding LLM Training at Scale: Online SDC Detection and Insights from 35 Million GPU Hours
+osdi2026		OpGuard: Bitwise Alignment for Precise and General Debugging of Production LLM Training
+osdi2026		RobustRL: Role-Based Fault Tolerance System for RL Post-Training
+osdi2026		Oxbow: A Coordinated Architecture for Multi-Component File Systems
+osdi2026		Scaling the IO Wall with Declarative IO
+osdi2026		Umap: Revisiting Memory-Mapped I/O on Distributed File Systems for Efficient Matrix Access (Operational Systems)
+osdi2026		CoPilotIO: CPU as a Co-Pilot for GPU I/O to Free GPU Compute
+osdi2026		RoCE BALBOA: Service-Enhanced RDMA Offload Engine for Data Center SmartNICs
+osdi2026		DPA-Store: An Ordered Network Data Path Key-Value Store
+osdi2026		FARLock: Asymmetric RDMA Locking Made Fair
+osdi2026		When DDIO Meets Page Coloring: Revisiting DDIO Performance with Sepia
+osdi2026		Disentangling Graph Dependencies for Efficient Billion-Scale GPU Vector Search
+osdi2026		Efficient GPU-Centric Evolving Graph Processing at Scale
+osdi2026		Pluto: High-Performance, Memory-Efficient Distributed Graph Analytics through Advanced Mirroring
+osdi2026		The Clustering Strikes Back: Building Cost-Effective and High-Performance ANNS at Scale with Helmsman (Operational Systems)
+osdi2026		WiseCode: Breaking the Scalability Barriers of Wide-Stripe Vector Codes
+osdi2026		The LogDrive: Composable Durability for Cloud-Based Shared Logs
+osdi2026		Timelock Drive: Isolated Time-Based Defense for Storage Systems
+osdi2026		High Fidelity Models for Large Scale Stateful Services (Operational Systems)
+osdi2026	operating system or networking	M3U: Scalable Kernel Memory Management for Efficient Post-Copy Live Migration of High-End Virtual Machines
+osdi2026		Compaction-Free Memory Defragmentation for Virtualization via Infinite Guest Physical Address Space
+osdi2026		Inside Out: A Paradigm Shift in VM Introspection
+osdi2026		vBOIDs: Taming Chaos via Coarse-Grained Scheduling Abstraction for Containers
+osdi2026	serving or inference workload	Efficient LLM Serving on Commodity GPU Clusters with Data-Reduced Cross-Instance Orchestration
+osdi2026	serving or inference workload	Revisiting Pipeline Parallelism for LLM Serving
+osdi2026	serving or inference workload	OpenTela: Unifying Decentralized Computing Resources for Heterogeneous LLM Serving (Operational Systems)
+osdi2026	serving or inference workload	Kairox: Adaptive GPU-CPU Hybrid LLM Inference via Online Neuron Balancing
+osdi2026		ADAngel: Accelerating Arbitrary-Precision Quantized LLMs with Adaptive Computing Mapping
+osdi2026		Optimal Software Pipelining and Warp Specialization for Tensor Core GPUs
+osdi2026		TileLoom: Automatic Dataflow Planning for Tile-Based Languages on Spatial Dataflow Accelerators
+osdi2026	serving or inference workload	MPK: A Compiler and Runtime for Mega-Kernelizing Tensor Programs
+osdi2026	kernel or compiler technique	GraCE: Unlocking CUDA Graphs with Compiler Support for ML Workloads
+osdi2026		VTC: DNN Compilation with Virtual Tensors for Data Movement Elimination
+osdi2026		Stop Pretending to Be Busy: A Case for Serverless Paradigms in Co-Located Batch Workloads (Operational Systems)
+osdi2026		Continuation-Centric Computing with Arca
+osdi2026		Rethinking Process Snapshots for Near-Warm Serverless Cold Starts
+osdi2026		Distributed Speculative Execution for Resilient Cloud Applications
+osdi2026		TrainMover: An Interruption-Resilient Runtime for ML Training
+osdi2026		MoonBright: A GPU Memory Allocator with Device-Side Page Table Materialization and Deferred TLB Coherence
+osdi2026		Nixie: Efficient, Transparent Temporal Multiplexing for Consumer GPUs
+osdi2026		μShell: A Microkernel-based FPGA Shell Architecture
+osdi2026		Virtualizing eBPF with Late-Binding
+osdi2026		DVLA: Dynamic VM Lifetime Aware Scheduling for Drifting Lifetime Distributions and Long-Lived VM Placement Debt (Operational Systems)
+osdi2026		PIMS: Fleet-Wide Datacenter Maintenance with Minimal Capacity Buffer and Predictable Latency (Operational Systems)
+osdi2026		Heterogeneity at Hyperscale: Characterization and Scheduling of Large Production AI Clusters at Alibaba (Operational Systems)
+osdi2026		Mimesys: Generating Realistic Executable Testing Environments from Resource Usage Traces
+osdi2026		Merlin: An Efficient Adaptive Cache Eviction Algorithm via Fine-Grained Characterization
+osdi2026		Learning-Augmented Heuristics: Simple Yet Smart, Robust and Interpretable Cache Eviction
+osdi2026		WriteGuards: Distributed Storage Support for Strongly Consistent Caches
+osdi2026		MEGALON: Efficient Data Sharing for Partly Coherent CXL Memory
+osdi2026	serving or inference workload	Inference in the Shadows: Taming Memory Bandwidth Contention in Mobile LLM Inference with Sereno
+osdi2026		LifeLine: An Object-Page Lifetime Alignment GC Enabling Minimal Memory Copying for Mobile Devices
+osdi2026	serving or inference workload	Unleash All Cores: Asymmetry-Aware Scalable DNN Inference on Mobile CPUs
+osdi2026		Surviving the Impossible Trinity: Revisiting CPU Scheduling Problem on Modern COTS Mobile Devices (Operational Systems)
+osdi2026		qTPU: Hybrid Tensor Networks for Quantum-Classical Acceleration
+osdi2026		Acumen: A Platform for Encrypted and Accountable Collaborative Editing
+osdi2026		Drs.NAS: Ultra-Efficient Neural Architecture Search for Recommendation Systems
+osdi2026		SMARTTalk: Teaching SMART Logs to Talk to LLMs
+osdi2026		Svalinn: Overload Control in Large-Scale Servers with Multiple Resource Bottlenecks
+osdi2026		PeeR: First-Class Scheduling for Latency-Critical eBPF Applications
+osdi2026		TypeCraft: A Lightweight Data Type Profiler with High Resolution
+osdi2026		All Along the Watchtower: Achieving the Trinity of Observability in Cloud with DiTing
+osdi2026		jwmalloc: A Verified Memory Allocator for Mobile Devices
+osdi2026		Neuro-Symbolic Proof Generation for Scaling Systems Software Verification
+osdi2026		Spain: Succinct Proofs for Numerical Computations
+osdi2026		RT: Regular Types for the Streaming Shell
+eurosys2025		Deft: A Scalable Tree Index for Disaggregated Memory
+eurosys2025		ParallelEVM: Operation-Level Concurrent Transaction Execution for EVM-Compatible Blockchains
+eurosys2025		Understanding and Detecting SQL Function Bugs: Using Simple Boundary Arguments to Trigger Hundreds of DBMS Bugs
+eurosys2025		Achieving Fairness Generalizability for Learning-based Congestion Control with Jury
+eurosys2025		FastIOV: Fast Startup of Passthrough Network I/O Virtualization for Secure Containers
+eurosys2025	serving or inference workload	Flex: Fast, Accurate DNN Inference on Low-Cost Edges Using Heterogeneous Accelerator Execution
+eurosys2025		Hey Hey, My My, Skewness Is Here to Stay: Challenges and Opportunities in Cloud Block Store Traffic
+eurosys2025		Multi-Grained Specifications for Distributed System Model Checking and Verification
+eurosys2025		Improving GPU Sharing Performance through Adaptive Bubbleless Spatial-Temporal Sharing
+eurosys2025	serving or inference workload	A House United Within Itself: SLO-Awareness for On-Premises Containerized ML Inference Clusters via Faro
+eurosys2025	serving or inference workload	Fast State Restoration in LLM Serving with HCache
+eurosys2025		Serverless Cold Starts and Where to Find Them
+eurosys2025		Multiplexing Dynamic Deep Learning Workloads with SLO-awareness in GPU Clusters
+eurosys2025		HybridFlow: A Flexible and Efficient RLHF Framework
+eurosys2025		Collaborative Text Editing with Eg-walker: Better, Faster, Smaller
+eurosys2025		Phantom: Virtualizing Switch Register Resources for Accurate Sketch-based Network Measurement
+eurosys2025		JABAS: Joint Adaptive Batching and Automatic Scaling for DNN Training on Heterogeneous GPUs
+eurosys2025		RoboRebound: Multi-Robot System Defense with Bounded-Time Interaction
+eurosys2025		Cheetah: Metadata Aggregation for Fast Object Storage without Distributed Ordering
+eurosys2025		SuperFE: A Scalable and Flexible Feature Extractor for ML-based Traffic Analysis Applications
+eurosys2025		Themis: Finding Imbalance Failures in Distributed File Systems via a Load Variance Model
+eurosys2025	operating system or networking	Pegasus: Transparent and Unified Kernel-Bypass Networking for Fast Local and Remote Communication
+eurosys2025		Introspective Congestion Control for Consistent High Performance
+eurosys2025		CAPSys: Contention-aware task placement for data stream processing
+eurosys2025	serving or inference workload	Stateful Large Language Model Serving with Pensieve
+eurosys2025		SpaceFusion: Advanced Deep Learning Operator Fusion via Space-Mapping Graph
+eurosys2025		FlowCheck: Decoupling Checkpointing and Training of Large-Scale Models
+eurosys2025		BESA: Extending Bugs Triggered by Runtime Testing via Static Analysis
+eurosys2025		RAKIS: Secure Fast I/O Primitives Across Trust Boundaries on Intel SGX
+eurosys2025		Towards Efficient Flash Caches with Emerging NVMe Flexible Data Placement SSDs
+eurosys2025		Optimizing Task Scheduling in Cloud VMs with Accurate vCPU Abstraction
+eurosys2025		Efeu: generating efficient, verified, hybrid hardware/software drivers for I2C devices
+eurosys2025	operating system or networking	eNetSTL: Towards an In-kernel Library for High-Performance eBPF-based Network Functions
+eurosys2025	operating system or networking	Understanding the Linux Kernel, Visually
+eurosys2025		DPack: Efficiency-Oriented Privacy Budget Scheduling
+eurosys2025		Pre-Stores: Proactive Software-guided Movement of Data Down the Memory Hierarchy
+eurosys2025	serving or inference workload	CacheBlend: Fast Large Language Model Serving for RAG with Cached Knowledge Fusion
+eurosys2025		T-MAC: CPU Renaissance via Table Lookup for Low-Bit LLM Deployment on Edge
+eurosys2025		Moko: Marrying Python with Big Data Systems
+eurosys2025		Fork: A Dual Congestion Control Loop for Small and Large Flows in Datacenters
+eurosys2025		Ladon: High-Performance Multi-BFT Consensus via Dynamic Global Ordering
+eurosys2025		Samoyeds: Accelerating MoE Models with Structured Sparsity Leveraging Sparse Tensor Cores
+eurosys2025		BINGO: Radix-based Bias Factorization for Random Walk on Dynamic Graphs
+eurosys2025		Achilles: Efficient TEE-Assisted BFT Consensus via Rollback Resilient Recovery
+eurosys2025		LOFT: A Lock-free and Adaptive Learned Index with High Scalability for Dynamic Workloads
+eurosys2025	serving or inference workload	SpotHedge: Serving AI Models on Spot Instances
+eurosys2025		Groot: Graph-Centric Row Reordering with Tree for Sparse Matrix Multiplications on Tensor Cores
+eurosys2025		Mist: Efficient Distributed Training of Large Language Models via Memory-Parallelism Co-Optimization
+eurosys2025		Chrono: Meticulous Hotness Measurement and Flexible Page Migration for Memory Tiering
+eurosys2025		Enabling Virtual Priority in Data Center Congestion Control
+eurosys2025		Erebor: A Drop-In Sandbox Solution for Private Data Processing in Untrusted Confidential Virtual Machines
+eurosys2025		SeBS-Flow: Benchmarking Serverless Cloud Function Workflows
+eurosys2025		Comprehensive Deadlock Prevention for GPU Collective Communication
+eurosys2025		Hourglass: Enabling Efficient Split Federated Learning with Data Parallelism
+eurosys2025	serving or inference workload	DeltaZip: Efficient Serving of Multiple Full-Model-Tuned LLMs
+eurosys2025		MEPipe: Democratizing LLM Training with Memory-Efficient Slice-Level Pipeline Scheduling on Cost-Effective Accelerators
+eurosys2025	operating system or networking	Empowering WebAssembly with Thin Kernel Interfaces
+eurosys2025		PET: Proactive Demotion for Efficient Tiered Memory Management
+eurosys2025		Empower Vision Applications with LoRA LMM
+eurosys2025		A Hardware-Software Co-Design for Efficient Secure Containers
+eurosys2025		OHMiner: An Overlap-centric System for Efficient Hypergraph Pattern Mining
+eurosys2025		Adios to Busy-Waiting for Microsecond-scale Memory Disaggregation
+eurosys2025		Towards VM Rescheduling Optimization Through Deep Reinforcement Learning
+eurosys2025		HawkSet: Automatic, Application-Agnostic, and Efficient Concurrent PM Bug Detection
+eurosys2025		Solid State Drive Targeted Memory-Efficient Indexing for Universal I/O Patterns and Fragmentation Degrees
+eurosys2025		Byte vSwitch: A High-Performance Virtual Switch for Cloud Networking
+eurosys2025		TUNA: Tuning Unstable and Noisy Cloud Applications
+eurosys2025	kernel or compiler technique	SpInfer: Leveraging Low-Level Sparsity for Efficient Large Language Model Inference on GPUs
+eurosys2025	operating system or networking	Daredevil: Rescue Your Flash Storage from Inflexible Kernel Storage Stack
+eurosys2025		Eva: Cost-Efficient Cloud-Based Cluster Scheduling
+eurosys2025		HyperAlloc: Efficient VM Memory De/Inflation via Hypervisor-Shared Page-Frame Allocators
+eurosys2025		Impeller: Stream Processing on Shared Logs
+eurosys2025		Marlin: Enabling High-Throughput Congestion Control Testing in Large-Scale Networks
+eurosys2025	operating system or networking	Seal: Towards Diverse Specification Inference for Linux Interfaces from Security Patches
+eurosys2025		Overcoming the Last Mile between Log-Structured File Systems and Persistent Memory via Scatter Logging
+eurosys2025	serving or inference workload	NeuStream: Bridging Deep Learning Serving and Stream Processing
+eurosys2025		AlloyStack: A Library Operating System for Serverless Workflow Applications
+eurosys2025		Jupiter: Pushing the Speed and Scalability Limitations for Subgraph Matching on Multi-GPUs
+eurosys2025		MetaHG: Enhancing HGNN Systems Leveraging Advanced Metapath Graph Abstraction
+eurosys2025		Garbage Collection Does Not Only Collect Garbage: Piggybacking-Style Defragmentation for Deduplicated Backup Storage
+eurosys2025		Atlas: Towards Real-Time Verification in Large-Scale Networks via a Native Distributed Architecture
+eurosys2025		Occamy: A Preemptive Buffer Management for On-chip Shared-memory Switches
+eurosys2025		Heimdall: Optimizing Storage I/O Admission with Extensive Machine Learning Pipeline
+eurosys2025	operating system or networking	Revealing the Unstable Foundations of eBPF-Based Kernel Extensions
+eurosys2025		CRAVE: Analyzing Cross-Resource Interaction to Improve Energy Efficiency in Systems-on-Chip
+eurosys2026	serving or inference workload	AdaServe: Accelerating Multi-SLO LLM Serving with SLO-Customized Speculative Decoding
+eurosys2026	serving or inference workload	FlexPipe: Adapting Dynamic LLM Serving Through Inflight Pipeline Refactoring in Fragmented Serverless Clusters
+eurosys2026		Learn-to-Probe: Achieving Signal Distinguishability in Learning-based Congestion Control
+eurosys2026		iRoute: Local Routing Table-based Workflow Management in Serverless Computing
+eurosys2026	serving or inference workload	Taming Latency-Memory Trade-Off in MoE-Based LLM Serving via Fine-Grained Expert Offloading
+eurosys2026		REPS: Recycled Entropy Packet Spraying for Adaptive Load Balancing and Failure Mitigation
+eurosys2026		TierScape: Harnessing Multiple Compressed Tiers to Tame Server Memory TCO
+eurosys2026		Handling Network Faults in Distributed AI Training: Failover is Now an Option
+eurosys2026		Chimera: Transparent and High-Performance ISAX Heterogeneous Computing via Binary Rewriting
+eurosys2026		Pyramid: A Secure, Resource-Efficient, and Pluggable Kubernetes for Multi-Tenancy
+eurosys2026		MegaScale-MoE: Large-Scale Communication-Efficient Training of Mixture-of-Experts Models in Production
+eurosys2026		Effective On-Hardware Fuzzing of Embedded Operating Systems
+eurosys2026		GeDES: GPU-Driven Discrete Event Network Simulator
+eurosys2026	serving or inference workload	TokenFlow: Responsive LLM Text Streaming Serving under Request Burst via Preemptive Scheduling
+eurosys2026		Federated Fine-Tuning of Sparsely-Activated Large Language Models on Resource-Constrained Devices
+eurosys2026		Multipath Collective Communication Beyond Scale-up Networks in GPU Clouds
+eurosys2026		LoRAFusion: Efficient LoRA Fine-Tuning for LLMs
+eurosys2026	operating system or networking	SKernel: An Elastic and Efficient Secure Container System at Scale with a Split-Kernel Architecture
+eurosys2026	power estimation	Untangling GPU Power Consumption: Job-Level Inference in Cloud Shared Settings
+eurosys2026		TZ-LLM: Protecting On-Device Large Language Models with Arm TrustZone
+eurosys2026		STAlloc: Enhancing Memory Efficiency in Large-Scale Model Training with Spatio-Temporal Planning
+eurosys2026	serving or inference workload	Efficient Data Passing for Serverless Inference Workflows: A GPU-Centric Approach
+eurosys2026		PatternSketch: General and Runtime Reconfigurable Time-series Network Traffic Pattern Detection
+eurosys2026		Concord: Learning Network Configuration Contracts
+eurosys2026		LLMFolder: Revisiting Constant Folding in Large Language Models
+eurosys2026		Ethane: Debloating State Data using Compact Trie for Account-based Blockchain
+eurosys2026		Scheduling Cloud Block Storage Proactively and Reactively with Omar
+eurosys2026		OptiLog: Assigning Roles in Byzantine Consensus
+eurosys2026		FUR: Fast and Unlimited Reads on Persistent Memory Transactions
+eurosys2026		Rearchitecting Programmable Networks For In-Network Computing: From Hardware To Language
+eurosys2026	serving or inference workload	AdaGen: Workload-Adaptive Cluster Scheduler for Latency-Optimal LLM Inference Serving
+eurosys2026	serving or inference workload	TailorLLM: Collaborative End-Cloud Inference of Large and Small Language Models Based on Low-Rank Adaptation
+eurosys2026		NecoFuzz: Effective Fuzzing of Nested Virtualization via Fuzz-Harness Virtual Machines
+eurosys2026	serving or inference workload	KUNSERVE: Parameter-centric Memory Management for Efficient Memory Overloading Handling in LLM Serving
+eurosys2026		SwitchFS: Asynchronous Metadata Updates for Distributed Filesystems with In-Network Coordination
+eurosys2026		DROPS: Managing Serverless Resource Pools in Microsoft Azure Functions
+eurosys2026		FlexiQ: Adaptive Mixed-Precision Quantization for Latency/Accuracy Trade-Offs in Deep Neural Networks
+eurosys2026		Turnstile: Hybrid Information Flow Control Framework for Managing Privacy in Internet-of-Things Applications
+eurosys2026	serving or inference workload	SkyWalker: A Locality-Aware Cross-Region Load Balancer for LLM Inference
+eurosys2026		PASS: A Power Adaptive Storage Server
+eurosys2026	serving or inference workload	MFS: An Efficient Model Family Serving System for LLMs
+eurosys2026		LightDSA: Enabling Efficient DSA Through Hardware-Aware Transparent Optimization
+eurosys2026		Squeezy: Rapid VM Memory Reclamation for Serverless Functions
+eurosys2026		FlexiWalker: Extensible GPU Framework for Efficient Dynamic Random Walks with Runtime Adaptation
+eurosys2026		PaCaR: Improved Buffered I/O Locality on NUMA Systems with Page Cache Replication
+eurosys2026		RLive: Robust Delivery System for Scaling Live Streaming Services
+eurosys2026		Carbon-Aware Continuous Learning for Sustainable Real-Time Machine Learning Analytics
+eurosys2026		Canopy: Property-Driven Learning for Congestion Control
+eurosys2026		Towards Improving Throughput and Scalability of DAG-based BFT SMR
+eurosys2026	kernel or compiler technique	SAS: Sparse Attention Synthesizer for Efficient Language Model Inference
+eurosys2026		Gopher: Efficient Dynamic Graph Pattern Mining via DAG-Driven Execution
+eurosys2026		Maya: Optimizing Deep Learning Training Workloads using GPU Runtime Emulation
+eurosys2026		Serverless Replication of Object Storage across Multi-Vendor Clouds and Regions
+eurosys2026		Fast and Parallelized Crash Consistency with Opportunistic Order Elimination
+eurosys2026		Zeppelin: Balancing Variable-length Workloads in Data Parallel Large Model Training
+eurosys2026		Efficient and Adaptable Overlapping for Computation and Communication via Signaling and Reordering
+eurosys2026		MTTM: Dynamic Fast Memory Partitioning with Bandwidth Optimization for Multi-tenant Cloud
+eurosys2026		BASK: Batch And SmartNIC-offloaded KSM
+eurosys2026		CSnake: Detecting Self-Sustaining Cascading Failure via Causal Stitching of Fault Propagations
+eurosys2026		Demystifying Serverless Costs on Public Platforms: Bridging Billing, Architecture, and OS Scheduling
+eurosys2026		E-Cube: Event Enhanced Efficient Video Streaming for Drones
+eurosys2026		MinatoLoader: Accelerating Machine Learning Training Through Efficient Data Preprocessing
+eurosys2026		In-Production Characterization of an Open Source Serverless Platform and New Scaling Strategies
+eurosys2026		Matrix‑PIC: Harnessing Matrix Outer-product for High‑Performance Particle‑in‑Cell Simulations
+eurosys2026		FlashPS: Efficient Generative Image Editing with Mask-aware Caching and Scheduling
+eurosys2026	serving or inference workload	Neuro-C: Neural Inference Shaped by Hardware Limits
+eurosys2026		Practical and Scalable RDMA Connection Sharing for HPC Workload
+eurosys2026		Scaling LLM Test-Time Compute with Mobile NPU on Smartphones
+eurosys2026		Garen: Reliable Cluster Management with Atomic State Reconciliation
+eurosys2026		ASIC-based Compression Accelerators for Storage Systems: Design, Placement, and Profiling Insights
+eurosys2026		ECCB: Boosting Block Propagation of Blockchain with Erasure-Coded Compact Block
+eurosys2026		Not A DPU in Name Only! Unleashing RDMA-capable DPUs in Multi-Tenant Serverless Clouds with NADINO
+eurosys2026		Fix: externalizing network I/O in serverless computing
+eurosys2026		ColdCode: Cold Data Encoding for Enhanced Reliability and Lifetime in 3D NAND Flash
+eurosys2026	serving or inference workload	Efficient Multimodal Serving via Module Multiplexing
+eurosys2026		CHARM: Chiplet Heterogeneity-Aware Runtime Mapping System
+eurosys2026		2DIO: Configurable and Cache-Accurate Trace Generation for Storage Benchmarking
+eurosys2026	kernel or compiler technique	Automated End-to-End Model Serving with Cooperative Compilation and Scheduling
+eurosys2026	serving or inference workload	PiLLM: Resource-Efficient LLM Inference Using Workload Prediction
+eurosys2026		MegaScale-Data: Scaling DataLoader for Multisource Large Foundation Model Training
+eurosys2026		CofferOS: Hardening OS-level Virtualization with Rust
+eurosys2026	serving or inference workload	High Throughput and Low Latency LLM Serving via Adaptive KV Caching
+eurosys2026		Arena: Efficiently Training Large Models via Dynamic Scheduling and Adaptive Parallelism Co-Design
+eurosys2026		On-device Semantic Selection Made Low Latency and Memory Efficient with Monolithic Forwarding
+eurosys2026		MesaFS: An I/O-Efficient Metadata Service for Distributed File Systems
+eurosys2026		Practical and Efficient x86-64 Emulation on RISC-V
+eurosys2026		RaidenSwap: A Multi-Swap Remote System for Multi-core Applications
+eurosys2026	operating system or networking	From Imperative to Declarative: Towards LLM-friendly OS Interfaces for Boosted Computer-Use Agents
+eurosys2026		Proteus: Heterogeneous FPGA Virtualization
+eurosys2026		Mitigating CDN Cache Misses with Scheduling: An Origin Shield for Billion-QPS Social Platforms
+eurosys2026		Bridging the GPU Utilization Gap: Predictive Multi-Dimensional Resource Scheduling for AI Workloads
+eurosys2026		Laminar: A Scalable Asynchronous RL Post-Training Framework
+eurosys2026	serving or inference workload	PARD: Enhancing Goodput for Inference Pipeline via Proactive Request Dropping
+eurosys2026		Fuzzing Enterprise-Grade Blockchain Systems: Industrial Practice and Solutions
+eurosys2026		Digital Hole: Bypassing Commercial Audio DRM Solutions with DReaMcatcher
+eurosys2026		A Case for Elastic Quantum Error Correction Decoders
+eurosys2026		EMVOD: Elastic Multi-Path QUIC Scheduling for CDN Video-on-Demand Service
+eurosys2026		TrustWeave: Integrity Measurement and Attestation For Multi-Cloud LLMs
+eurosys2026		MegaScale-Omni: A Hyper-Scale, Workload-Resilient System for MultiModal LLM Training in Production
+eurosys2026		Enabling Packet Spraying over Commodity RNICs with In-Network Support
+eurosys2026		Wayfinder: Automated Operating System Specialization
+eurosys2026		HetAuto: Cross-Cluster Auto-Parallelism for Heterogeneous Distributed Training
+eurosys2026		Low-Compilation-Cost Register Allocation in LLVM-Based Binary Translation
+eurosys2026		ECOTE: Priority-Aware Optical Restoration for WAN Traffic Engineering
+eurosys2026		LCMP: Distributed Long-Haul Cost-Aware Multi-Path Routing for Inter-Datacenter RDMA Networks
+eurosys2026		SmartNS: Enabling Line-rate and Flexible Network Stack with SmartNIC
+eurosys2026		Reducing the GPU Memory Bottleneck with Lossless Compression for ML
+eurosys2026		Once Rolling Hashing is Enough: Exploiting Rolling Hash Reuse in Delta Compression
+eurosys2026	kernel tools	Accurate and Ultra-Fast Launch-Time Validation of Idempotency for GPU Kernels
+eurosys2026		Scalable RDMA-accelerated Distributed Locks with Shared Stream Abstraction
+eurosys2026		TCO-driven Storage Provisioning for Exascale Data Centers
+eurosys2026		No More Translation at Runtime: LLM-Empowered Static Binary Translation
+eurosys2026		FicusDB: Scalable Multi-Versioned Authenticated Archival Storage
+eurosys2026		AEP: Achieving Hierarchical Fault Tolerance in DSM Through Atomic Execution Protection
+eurosys2026		HARP: Orchestrating Automated Parallel Training on Heterogeneous GPU Clusters
+eurosys2026		swKokkos: An Athread Backend for Enhanced Kokkos with the Sunway Heterogeneous Architecture
+eurosys2026		SwiftFL: Enabling Speculative Training for On-Device Federated Deep Learning
+eurosys2026		Crimson: Collaborative Parameter Updates for Efficient Pipeline Training of Large Language Models
+eurosys2026		Five Minutes of DDoS Brings down Tor: DDoS Attacks on the Tor Directory Protocol and Mitigations
+eurosys2026		A Logically Disaggregated Cache for Replicated Storage Systems
+eurosys2026		Everything You Need to Know About Virtual Machine Live Migration Between Heterogeneous Processors
+eurosys2026		Million-Scale Text-to-Video Retrieval with Hyperdimensional Computing
+eurosys2026		PointShuffler: Accelerating Point Cloud Neural Networks on General-Purpose GPUs
+eurosys2026		TAO: Tolerance-Aware Optimistic Verification for Floating-Point Neural Networks
+eurosys2026		Efficient ML Model Updates for Deeply Embedded Microcontrollers
+eurosys2026		Proactive Change Risk Detection in Production Cloud Systems: ByteDance’s Experience
+eurosys2026		Avicenna: Masking Slowdowns in Replicated State Machines with Counterfactual Evaluation
+eurosys2026		Yield Not Thy Core
+eurosys2026		Prediction-Informed Power Management for General-Purpose Compute Servers
+eurosys2026		NutCracker: A Compilation Framework for Hybrid DPU Architectures
+eurosys2026	serving or inference workload	viNPU: Optimizing Vision Transformer Inference on Mobile NPUs
+eurosys2026		RoPeerTo: A Datacenter-Scale Architecture for Peer-To-Peer DMA between GPUs and FPGAs
+eurosys2026		Accelerating Transactional Execution via Processing-In-Memory
+eurosys2026	agent workloads	AIMS: Cost-Efficient LLM-Based Agent Deployment in Hybrid Cloud-Edge Environments
+eurosys2026		Suika: Efficient and High-quality Re-scheduling of 3D-parallelized LLM Training Jobs in Shared Clusters
+eurosys2026		LifeFuzz: Lifecycle-Guided Fuzzing for Windows Driver Cross-Handler Vulnerabilities
+eurosys2026		Rose: Reproducing External-Fault-Induced Failures in Distributed Systems with Lightweight Instrumentation
+eurosys2026		Lessons Learned from Incorporating Formal Methods in Huawei Cloud Reliability

@@ -26,7 +26,8 @@ def sample():
     weights={k:Fraction(len(cells[c]),n) for c,n in counts.items() for k in rng.sample(cells[c],n)}
     joint={k for k,z in reports.items() if all(z[f]=='Y' for f in ('strong','multi','holdout'))}
     boundary={'R061','R092','R088','S0310'}
-    chosen=sorted(set(weights)|joint|boundary)
+    integrated={k for k,z in reports.items() if z['scope']=='kernel' and z['endpoint'] in ('model','service')}
+    chosen=sorted(set(weights)|joint|boundary|integrated)
     rng.shuffle(chosen)
     return {f'P{i:02}':(reports[k],weights.get(k,0),k in joint,k in boundary)
             for i,k in enumerate(chosen,1)}

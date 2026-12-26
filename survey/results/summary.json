@@ -21,8 +21,20 @@
   },
   "joined_sensitivity": {
     "eligible": 9,
-    "conditional": 1
+    "confirmed": 0,
+    "conditional": 1,
+    "unconfirmed": 8
   },
+  "benchmark_controls": {
+    "confirmed": 1,
+    "conditional": 0,
+    "unconfirmed": 0
+  },
+  "kernel_integrated_and_BDH": [
+    "R028",
+    "S0453",
+    "S0465"
+  ],
   "overlap": [
     0.11833721833721836,
     0.049950049950049945
@@ -38,6 +50,12 @@
   ],
   "ranking": {
     "leader_set_changes": 6,
+    "loss_counts": {
+      "always_zero": 10,
+      "tie_dependent": 1,
+      "always_positive": 4,
+      "always_over_2": 2
+    },
     "unique_replacements": 4,
     "unique_replacements_over_2": 1,
     "0": {

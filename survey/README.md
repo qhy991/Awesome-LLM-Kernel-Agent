@@ -1,9 +1,11 @@
 # From Kernel Synthesis to Serving Performance
 
 **A Survey of LLM Kernel Agents and Their Evaluation**<br>
-Haiyan Qin · Beihang University · 16 December 2026
+Haiyan Qin · Beihang University · [haiyanq@buaa.edu.cn](mailto:haiyanq@buaa.edu.cn) · Revised 26 December 2026
 
 What can an agent edit, what does the evaluator time, and when does a different baseline change the winner? We trace 256 reports, including 160 optimizer studies. The data below use a fixed snapshot. Haiyan Qin maintains the [live collection](../README.md) and its [Chinese edition](../README.zh-CN.md). The survey uses [commit 25170ff](https://github.com/qhy991/Awesome-LLM-Kernel-Agent/tree/25170ff5bee4ff6164cd0fc553cd6edc0936fac8) and a separate search across four sources. Later changes to the collection do not alter the survey results.
+
+Of 125 studies limited to kernel edits, [nine time an integrated path](results/endpoints.csv), including three with request-level timings. A separate set of nine studies across all 160 optimizers reports an optimized baseline, multiple devices and some separation of correctness tests. Three reports belong to both sets. [The evidence for Table 6](data/witness.tsv) shows which observations refer to the same workload.
 
 ## Read the survey
 
@@ -60,7 +62,7 @@ uv run --with numpy python analyze.py
 - **Locate a missing report.** We could not obtain complete copies of [17 reports](results/unretrieved.csv) during screening, including ParallelKernelBench (S1095), Hawkeye (S1084) and SynKer (S1083). Please provide a versioned public link and a page reference for the evaluation. These records remain outside the 256.
 - **Correct an annotation.** Give the report ID, field, proposed value and source location. The [pull request template](../.github/PULL_REQUEST_TEMPLATE/survey.md) lists the evidence needed to check a change. Edit the source record in the matrix or the relevant data file. The tables and poster are generated from these records.
 
-For a separate replication, give an independent reader only the [39-paper packet](exports/independent-review.zip) before they see the existing labels. See the [scoring protocol](#independent-human-check). No independent human ratings are included.
+For a separate replication, give an independent reader only the [43-paper packet](exports/independent-review.zip) before they see the existing labels. See the [scoring protocol](#independent-human-check). No independent human ratings are included.
 
 ## Build the paper
 
@@ -73,6 +75,7 @@ xelatex main.tex
 bibtex main
 xelatex main.tex
 xelatex main.tex
+xelatex main.tex
 ```
 
 Alternatively, use Tectonic.
@@ -83,6 +86,8 @@ tectonic supplement.tex
 ```
 
 The main PDF includes the appendices. To build a standalone appendix, compile [supplement.tex](supplement.tex) separately.
+
+To create a standalone XeLaTeX source ZIP after building the paper, run `python export_arxiv.py . ../kernel-agents-arxiv.zip`. It embeds the resolved bibliography and tables in the sole top-level TeX file.
 
 ## Recompute the evidence
 
@@ -130,14 +135,14 @@ To rerun acquisition, install requests and run [retrieve.py](retrieve.py) from a
 | kind | Main contribution, one of opt, bench, analysis, verify, support or context. |
 | scope | knob for fixed-template parameters, kernel for an operator or fixed chain, graph for choosing multiple-operation boundaries or schedules, engine for runtime or whole-program policy. |
 | learning | frozen for fixed weights, fit for supervised or auxiliary fitting and rl for reward or preference optimization, including R080. |
-| endpoint | none for no confirmed timer, local for isolated or simulated workloads, model for complete application timing and service for request-level measurement. |
+| endpoint | none for no confirmed timer, local for isolated or simulated workloads, model for an integrated application, model forward pass, training step or decode path and service for request-level measurement. |
 | strong, multi, holdout | B, D and H. Y means documented, NR unconfirmed and NA inapplicable. All optimizers remain in the primary denominator. |
 | replay, replay_source | Narrow service indicator for measured replay of recorded sessions or production traffic. |
 | method, feedback, target, workload, check, baseline, finding, locator, depth | Evidence and limitations. Locations refer to the consulted document. Sections means targeted examination of full text, not line-by-line reading. |
 
-The [recode](data/recode_independent.tsv), [seven differences](data/recode_differences.tsv) and [separate H check](data/holdout.tsv) concern the 79 original optimizer reports. They measure consistency across model-assisted readings. The [expansion analysis](results/expansion.csv) reconstructs the earlier coding, resolves three changes, then adds 81 optimizers. Its ML-only row removes non-ML application timings while retaining every report. The conservative H row drops R077, R092, R100 and S0465 from the positives.
+The [recode](data/recode_independent.tsv), [seven differences](data/recode_differences.tsv) and [separate H check](data/holdout.tsv) concern the 79 original optimizer reports. They measure consistency across model-assisted readings. The [expansion analysis](results/expansion.csv) reconstructs the earlier coding, resolves three changes, then adds 81 optimizers. Its ML-only row removes non-ML application timings while retaining every report. The conservative H row drops R077, R092, R100 and S0465 from the positives. The next row also removes R002, where the withheld examples validate a proxy.
 
-[Witnesses](data/witness.tsv) separate the nine optimizer reports with all three flags from benchmark S0484. [Target-specific rates](data/hardware.tsv) are the four published cells of its Table 14. [Device gaps](results/device_gap.csv) use the rounded percentages. [Policy screening](data/ranking_screen.tsv) records all 29 eligibility decisions. [Level 2](data/level2.csv) gives the two policy margins from R066. [Industry sources](data/industry.tsv) records the four WeChat references, the publisher reports and the pinned Chitu guide. These are contextual sources outside the research counts.
+[Witnesses](data/witness.tsv) separate the nine optimizer reports with all three flags from benchmark S0484. In [the summary](results/summary.json), the nine optimizers have zero confirmed matches, one conditional match under a relaxed task-quality criterion and eight unconfirmed cases. The positive benchmark control uses device-specific regeneration. [Target-specific rates](data/hardware.tsv) are the four published cells of its Table 14. [Device gaps](results/device_gap.csv) use the rounded percentages. [Policy screening](data/ranking_screen.tsv) records all 29 eligibility decisions. [Level 2](data/level2.csv) gives the two policy margins from R066. [Industry sources](data/industry.tsv) records the four WeChat references, the publisher reports and the pinned Chitu guide. These are contextual sources outside the research counts.
 
 ## Method comparison and coverage
 
@@ -147,9 +152,15 @@ The [recode](data/recode_independent.tsv), [seven differences](data/recode_diffe
 
 [Quarterly counts](results/quarters.csv) use the recorded dates, with R073 in its own year-only row. [Target tags](results/target_tags.csv) and [the plotted counts](results/target_counts.csv) cover all 160 optimizers. Tags summarize explicit platform and language mentions in the matrix target field. They are separate multi-label projections. A missing tag means the selected term was absent from this field. Hardware named solely as training infrastructure is excluded for S0186, S0468 and S0470. The matching expressions are in analyze.py. GPU models count toward their vendor. CUDA does not imply a particular GPU. Triton Inference Server does not imply the kernel language. No device by language pairing is inferred.
 
+### Additional systems titles
+
+On 26 December we checked the [OSDI 2025](https://www.usenix.org/conference/osdi25/technical-sessions) and [2026](https://www.usenix.org/conference/osdi26/technical-sessions) technical sessions and the EuroSys [2025](https://2025.eurosys.org/accepted-papers.html) and [2026](https://2026.eurosys.org/papers.html) lists. We used distinct presentation titles per OSDI program, excluding the keynote, and title cells from the EuroSys tables. [The ledger](data/systems_titles.tsv) retains 412 titles. The screen column gives the apparent topic of each hit. A blank means no keyword matched.
+
+The case-insensitive filter matches whole words serving, inference, kernel, kernels, agent, agents, agentic, CUDA, Triton, vLLM and SGLang. It also accepts megakernel with an optional space or hyphen. [The counts](results/systems_screen.csv) reproduce the 64 hits. We looked for titles that identify an LLM as the optimizer of an accelerator program or serving engine. None clearly qualified on title alone. This check cannot establish recall or exclude a relevant method described only in the text. It leaves the four-source search and all study denominators unchanged.
+
 ## Independent human check
 
-The [review script](manual_review.py) prepares a packet and scores a complete independent return. No human return is included. The seed is 20261216 with Python 3.12. Execute the preparation command once and give the reader only the resulting ZIP with its [instructions](reviewer-guide.md). The draw covers all nine occupied edit scope by endpoint cells in the 81 additions. One slot per cell precedes the allocation of 18 remaining slots by the largest remainders of residual cell counts. There are 27 probability cases, nine joint positives and four boundary cases (R061, R092, R088, S0310). One report overlaps, giving 39 unique papers. The packet masks labels and selection reasons. The papers themselves retain their authors and affiliations.
+The [review script](manual_review.py) prepares a packet and scores a complete independent return. No human return is included. The seed is 20261216 with Python 3.12. Execute the preparation command once and give the reader only the resulting ZIP with its [instructions](reviewer-guide.md). The draw covers all nine occupied edit scope by endpoint cells in the 81 additions. One slot per cell precedes the allocation of 18 remaining slots by the largest remainders of residual cell counts. The packet includes the 27 probability cases, all nine reports with B, D and H, all nine kernel studies with integrated measurements and four boundary cases (R061, R092, R088, S0310). After deduplication, 16 reports enter only through targeted selection. The expanded packet adds R051, S0255, S0460 and S0501 without changing the probability draw. Use the packet and scoring script from the same revision because the case codes are shuffled. The packet masks labels and selection reasons. The papers themselves retain their authors and affiliations.
 
 ~~~sh
 python manual_review.py --prepare reader.zip
@@ -199,6 +210,8 @@ python figures.py --charts --drawio "$D"
 For Ultrafast-Bench, consult the [task](https://github.com/ultrafast-bench/ultrafast-bench/blob/386cc8265c97b4a910caaf94bc313f7ede6aea7a/tasks/dpsk-v41f-single-stream-decode/instruction.md), [correctness gates](https://github.com/ultrafast-bench/ultrafast-bench/blob/386cc8265c97b4a910caaf94bc313f7ede6aea7a/starter/runtime/TESTS.md), [evaluator](https://github.com/ultrafast-bench/ultrafast-bench/blob/386cc8265c97b4a910caaf94bc313f7ede6aea7a/tasks/dpsk-v41f-single-stream-decode/tests/score.py), [timing arrays](https://github.com/ultrafast-bench/ultrafast-bench.github.io/blob/511f554bcdcb42274adba58ce7b62ebe54c25564/assets/js/data.js), [display logic](https://github.com/ultrafast-bench/ultrafast-bench.github.io/blob/511f554bcdcb42274adba58ce7b62ebe54c25564/assets/js/main.js) and [waiver notes](https://github.com/ultrafast-bench/ultrafast-bench.github.io/blob/511f554bcdcb42274adba58ce7b62ebe54c25564/index.html#L121). Hidden grades, per-run uncertainty and actual per-candidate accepted-token counts cannot be recovered from the table. The weighted comparison changes the weighting of log speed ratios. It does not change the published leaderboard.
 
 ## Reanalysis outputs
+
+* [Selection loss](results/leaders.csv) uses the same published rates as Section 7.3. Within a study and level, subtract the compiled rate of each eager winner from the best compiled rate. The last two columns give the minimum and maximum across tied choices in percentage points. Ten panels have zero loss, four have positive loss for every choice and one depends on the tie. [Table 8](results/selection.tex) lists every panel with a positive maximum. The rates measure success against a reference. They do not measure latency.
 
 * [Comparator pairs](results/ordering.csv) record 375 unordered comparisons on 15 panels. Gaps are first minus second within each reference. A margin is strict on both sides. The same-scale column uses a coarse common selection label, without assuming equal hardware budgets. [Sensitivity](results/sensitivity.csv) and [leaders](results/leaders.csv) separate stable orders, unresolved ties and swaps among leaders. [Bounds](results/bounds.csv) reports feasible counts for the intersection and exclusive wins.
 * [Scope mix](results/scope_mix.csv) records counts before standardization. [Endpoints](results/endpoints.csv) crosses edit authority with the broadest timer. [Summary](results/summary.json) includes study-weighted, leave-one-out and scale-restricted counts.

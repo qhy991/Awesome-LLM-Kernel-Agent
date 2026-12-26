@@ -42,8 +42,16 @@ with (D/'holdout.tsv').open() as fh:
 stats['H_review']=dict(Counter(e['holdout']+'_'+hc[e['id']] for e in o if e['id'] in hc))
 with (D/'witness.tsv').open() as fh:
     joined=list(csv.DictReader(fh,delimiter='\t'))
-assert sorted(e['id'] for e in joined if e['id'] in {x['id'] for x in o})==sorted(membership['111'])
-stats['joined_sensitivity']={'eligible':len(membership['111']),'conditional':sum(x['same_workload_two_target_join'].startswith('Conditional') for x in joined)}
+roles={r['id']:r['kind'] for r in m}
+assert sorted(r['id'] for r in joined if roles[r['id']]=='opt')==sorted(membership['111'])
+assert len({r['id'] for r in joined})==len(joined)
+verdicts={'Yes':'confirmed','Conditional':'conditional','Unconfirmed':'unconfirmed'}
+decisions=Counter((roles[r['id']],verdicts[r['same_workload_two_target_join']]) for r in joined)
+stats['joined_sensitivity']={'eligible':len(membership['111']),
+    **{v:decisions['opt',v] for v in verdicts.values()}}
+stats['benchmark_controls']={v:decisions['bench',v] for v in verdicts.values()}
+integrated={e['id'] for e in o if e['scope']=='kernel' and bits(e)[3]}
+stats['kernel_integrated_and_BDH']=sorted(integrated.intersection(membership['111']))
 print('H review',stats['H_review'])
 breadth=[]
 for scope in ['knob','kernel','graph','engine']:
@@ -70,17 +78,26 @@ with (D/'ranking_screen.tsv').open() as fh:
     screen=list(csv.DictReader(fh,delimiter='\t'))
 assert sorted(z['id'] for z in screen)==sorted(e['id'] for e in o if e['learning']=='rl')
 assert studies==['R119']+[z['id'] for z in screen if z['eligible']=='yes']
-pairs=[];summary=[];leaders=[]
+pairs=[];summary=[];leaders=[];selection=[]
+study_names={'R119':'KernelBench','R064':'DRTriton','R066':'CUDA Agent','R067':'Dr.~Kernel','R078':'MusaCoder (CUDA)'}
 for src in studies:
     sub=[e for e in a if e['source']==src]
     for lev in '123':
         keys=['eager'+lev,'compiled'+lev]
-        tops=[' | '.join(e['policy'] for e in sub if Decimal(e[k])==max(Decimal(t[k]) for t in sub)) for k in keys]
+        maxima=[max(Decimal(t[k]) for t in sub) for k in keys]
+        winners=[[e for e in sub if Decimal(e[k])==peak] for k,peak in zip(keys,maxima)]
+        tops=[' | '.join(e['policy'] for e in group) for group in winners]
+        scores=sorted({Decimal(e[keys[1]]) for e in winners[0]})
+        low,high=maxima[1]-scores[-1],maxima[1]-scores[0]
         min_gap=None
         if len(set(tops))==2 and all(' | ' not in t for t in tops):
             best=[next(t for t in sub if t['policy']==pol) for pol in tops]
             min_gap=min(abs(Decimal(best[0][k])-Decimal(best[1][k])) for k in keys)
-        leaders.append([src,lev,*tops,int(tops[0]!=tops[1]),min_gap])
+        leaders.append([src,lev,*tops,int(tops[0]!=tops[1]),min_gap,low,high])
+        if high:
+            loss=' or '.join(f'{maxima[1]-s:.1f}' for s in reversed(scores))
+            selection.append(row(study_names[src],lev,' or '.join(f'{s:.1f}' for s in reversed(scores)),
+                                 f'{maxima[1]:.1f}',loss))
         for i,j in combinations(sub,2):
             de,dc=[Decimal(i[k])-Decimal(j[k]) for k in keys]
             status=['unresolved' if min(abs(de),abs(dc))<=margin else ('reverse' if de*dc<0 else 'stable') for margin in [0,1,2]]
@@ -90,8 +107,13 @@ for src in studies:
         summary.append([src,margin,len(sub),sum(z.values()),z['reverse'],z['stable'],z['unresolved']])
 save('ordering','source level first second same_scale eager_pp compiled_pp margin0 margin1 margin2',pairs)
 save('sensitivity','source margin policies comparisons reversed stable unresolved',summary)
-save('leaders','source level eager compiled changed unique_swap_min_gap_pp',leaders)
+save('leaders','source level eager compiled changed unique_swap_min_gap_pp min_loss_pp max_loss_pp',leaders)
+tex('selection',selection)
 stats['ranking']={'leader_set_changes':sum(z[4] for z in leaders),
+    'loss_counts':{'always_zero':sum(z[7]==0 for z in leaders),
+                   'tie_dependent':sum(z[6]==0<z[7] for z in leaders),
+                   'always_positive':sum(z[6]>0 for z in leaders),
+                   'always_over_2':sum(z[6]>2 for z in leaders)},
     'unique_replacements':sum(z[5] is not None for z in leaders),
     'unique_replacements_over_2':sum(z[5] is not None and z[5]>2 for z in leaders)}
 for k,margin in enumerate([0,1,2]):
@@ -200,9 +222,11 @@ for k in ('scope','learning','endpoint','multi','strong'):
     agreements.append([k,*agreement(pairs)])
 save('recoding','field n exact observed expected kappa',agreements)
 expanded=[r for r in o if r['origin']=='search']
+conservative=[dict(r,holdout='NR') if r['id'] in {'R077','R092','R100','S0465'} else r for r in o]
 cohorts=[('Original coding',list(original.values())),('Revised collection',list(seed.values())),('New reports',expanded),('Combined',o),
          ('Timed only',[r for r in o if r['endpoint']!='none']),('ML endpoints only',[dict(r,endpoint='local') if r['id'] in {'S0410','S0442','S0460','S0465','S0544'} else r for r in o]),
-         ('Conservative H',[dict(r,holdout='NR') if r['id'] in {'R077','R092','R100','S0465'} else r for r in o]),
+         ('Conservative H',conservative),
+         ('Conservative H without proxy validation',[dict(r,holdout='NR') if r['id']=='R002' else r for r in conservative]),
          ('Excluding DPO',[r for r in o if r['id']!='R080']),('No score-only second device',[dict(r,multi='NR') if r['id']=='S0382' else r for r in o])]
 changes=[]
 for title,g in cohorts:
@@ -325,6 +349,14 @@ save('retrieval_sensitivity','set n engine service BDH',[
     (name,len(part),sum(r['scope']=='engine' for r in part),sum(bits(r)[4] for r in part),sum(bits(r)[6] for r in part))
     for name,part in [('seed',list(seed.values())),('missed',[r for r in seed.values() if not matched[r['id']]]),
                       ('electronic',[r for r in o if matched[r['id']]]),('union',o)]])
+
+systems=tsv('systems_titles')
+terms=re.compile(r'\b(serving|inference|kernels?|agents?|agentic|CUDA|Triton|vLLM|SGLang)\b|mega[- ]?kernel',re.I)
+assert len({(r['venue'],r['title']) for r in systems})==len(systems)
+assert all(bool(terms.search(r['title']))==bool(r['screen']) for r in systems)
+venues=Counter(r['venue'] for r in systems)
+hits_by_venue=Counter(r['venue'] for r in systems if r['screen'])
+save('systems_screen','venue titles hits',[(v,n,hits_by_venue[v]) for v,n in venues.items()])
 
 # A report can name several devices and several languages. A co-mention does not pair them.
 platforms={'NVIDIA':r'\b(NVIDIA|[HG]?B[23]00|GH200|GB10|H20|H[12]00|A[468]?00|A[468]0|A[18]00|A[56]000|V100|L40S?|RTX|GTX|Jetson|SM10[03])\b',

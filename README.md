@@ -16,9 +16,9 @@ Research on **LLM-generated accelerator kernels** for CUDA, Triton, HIP, Metal, 
 ## 📘 [From Kernel Synthesis to Serving Performance](survey/main.pdf)
 
 **A Survey of LLM Kernel Agents and Their Evaluation**<br>
-Haiyan Qin · Beihang University · Preprint · 16 December 2026
+Haiyan Qin · Beihang University · Preprint · Revised 26 December 2026
 
-When does a faster kernel help users get a response sooner? We extended this collection with searches across four sources to study **256 reports** and compare **30 representative systems**. Of 125 studies that restrict edits to kernels, only nine measure a full application or service.
+When does a faster kernel help users get a response sooner? We extended this collection with searches across four sources to study **256 reports** and compare **30 representative systems**. Of 125 studies limited to kernel edits, nine time an integrated path and three of those report request-level measurements. [The data for Section 7.3](survey/results/leaders.csv) show how much a choice based on eager PyTorch can cost when scored against compiled PyTorch.
 
 **[Read the PDF](survey/main.pdf) · [Browse 256 studies](survey/results/atlas.csv) · [Offline explorer (ZIP)](https://github.com/qhy991/Awesome-LLM-Kernel-Agent/raw/refs/heads/main/survey/exports/study-index.zip) · [Research tree](survey/figures/lineage.pdf) · [Timeline poster](survey/exports/panorama.pdf) · [Data and code](survey/)**
 

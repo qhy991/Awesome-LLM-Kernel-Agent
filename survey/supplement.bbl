@@ -872,14 +872,24 @@
 \newblock
 
 
-\bibitem[Hammond et~al\mbox{.}(2025)]%
+\bibitem[Hammond et~al\mbox{.}(2026)]%
         {R092}
-\bibfield{author}{\bibinfo{person}{Alec~M. Hammond}, \bibinfo{person}{Aram
+\bibfield{author}{\bibinfo{person}{Alec Hammond}, \bibinfo{person}{Aram
   Markosyan}, \bibinfo{person}{Aman Dontula}, \bibinfo{person}{Simon Mahns},
-  {et~al\mbox{.}}} \bibinfo{year}{2025}\natexlab{}.
+  \bibinfo{person}{Zacharias Fisches}, \bibinfo{person}{Dmitrii Pedchenko},
+  \bibinfo{person}{Keyur Muzumdar}, \bibinfo{person}{Natacha Supper},
+  \bibinfo{person}{Site Cao}, \bibinfo{person}{Haishan Zhu},
+  \bibinfo{person}{Mark Saroufim}, \bibinfo{person}{Joe Isaacson},
+  \bibinfo{person}{Laura Wang}, \bibinfo{person}{Warren Hunt},
+  \bibinfo{person}{Kaustubh Gondkar}, \bibinfo{person}{Roman Levenstein},
+  \bibinfo{person}{Gabriel Synnaeve}, \bibinfo{person}{Richard Li},
+  \bibinfo{person}{Jacob Kahn}, {and} \bibinfo{person}{Ajit Mathews}.}
+  \bibinfo{year}{2026}\natexlab{}.
 \newblock \bibinfo{title}{{Agentic Operator Generation for ML ASICs}}.
 \newblock
-  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2512.10977v1}{arXiv:2512.10977v1}}.
+  \bibinfo{howpublished}{\href{https://proceedings.mlsys.org/paper_files/paper/2026/hash/8c54e9bfed4119c873f575d1d1e2f0a0-Abstract-Conference.html}{Proceedings
+  of Machine Learning and Systems (MLSys) 8},
+  \href{https://arxiv.org/abs/2512.10977v1}{arXiv:2512.10977v1}}.
 \newblock
 
 
@@ -1227,11 +1237,11 @@
 \newblock
 
 
-\bibitem[Li et~al\mbox{.}(2025f)]%
+\bibitem[Li et~al\mbox{.}(2025e)]%
         {S0489}
 \bibfield{author}{\bibinfo{person}{Annan Li}, \bibinfo{person}{Chufan Wu},
   \bibinfo{person}{Zengle Ge}, \bibinfo{person}{Yee~Hin Chong},
-  {et~al\mbox{.}}} \bibinfo{year}{2025}\natexlab{f}.
+  {et~al\mbox{.}}} \bibinfo{year}{2025}\natexlab{e}.
 \newblock \bibinfo{title}{{The FM Agent}}.
 \newblock
   \bibinfo{howpublished}{\href{https://arxiv.org/abs/2510.26144v2}{arXiv:2510.26144v2}}.
@@ -1249,11 +1259,11 @@
 \newblock
 
 
-\bibitem[Li et~al\mbox{.}(2026i)]%
+\bibitem[Li et~al\mbox{.}(2026j)]%
         {S0410}
 \bibfield{author}{\bibinfo{person}{Chengxi Li}, \bibinfo{person}{Liang Xiao},
   \bibinfo{person}{Yutao Wang}, \bibinfo{person}{Wenhao Lin}, {et~al\mbox{.}}}
-  \bibinfo{year}{2026}\natexlab{i}.
+  \bibinfo{year}{2026}\natexlab{j}.
 \newblock \bibinfo{title}{{EDAGoat: An EDA-Aware Agent for Project-Level GPU
   Optimization}}.
 \newblock
@@ -1297,11 +1307,11 @@
 \newblock
 
 
-\bibitem[Li et~al\mbox{.}(2026m)]%
+\bibitem[Li et~al\mbox{.}(2026n)]%
         {R027}
 \bibfield{author}{\bibinfo{person}{Leshan Li}, \bibinfo{person}{Zhui Zhu},
   \bibinfo{person}{Xianglong Deng}, \bibinfo{person}{Yaojian Chen},
-  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{m}.
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{n}.
 \newblock \bibinfo{title}{{ForgeMegakernel: A General Framework for Efficient
   Auto-Regressive Model Decode Megakernels}}.
 \newblock
@@ -1345,11 +1355,11 @@
 \newblock
 
 
-\bibitem[Li et~al\mbox{.}(2026k)]%
+\bibitem[Li et~al\mbox{.}(2026l)]%
         {R065}
 \bibfield{author}{\bibinfo{person}{Shiyang Li}, \bibinfo{person}{Zijian Zhang},
   \bibinfo{person}{Winson Chen}, \bibinfo{person}{Yuebo Luo}, {et~al\mbox{.}}}
-  \bibinfo{year}{2026}\natexlab{k}.
+  \bibinfo{year}{2026}\natexlab{l}.
 \newblock \bibinfo{title}{{StitchCUDA: An Automated Multi-Agents End-to-End GPU
   Programing Framework with Rubric-based Agentic Reinforcement Learning}}.
 \newblock
@@ -1357,11 +1367,11 @@
 \newblock
 
 
-\bibitem[Li et~al\mbox{.}(2026l)]%
+\bibitem[Li et~al\mbox{.}(2026m)]%
         {S0240}
 \bibfield{author}{\bibinfo{person}{Shiyang Li}, \bibinfo{person}{Zijian Zhang},
   \bibinfo{person}{Guangyan Sun}, \bibinfo{person}{Yuebo Luo}, {et~al\mbox{.}}}
-  \bibinfo{year}{2026}\natexlab{l}.
+  \bibinfo{year}{2026}\natexlab{m}.
 \newblock \bibinfo{title}{{CUDAHercules: Benchmarking Hardware-Aware
   Expert-level CUDA Optimization for LLMs}}.
 \newblock
@@ -1404,23 +1414,25 @@
 \newblock
 
 
-\bibitem[Li et~al\mbox{.}(2025e)]%
+\bibitem[Li et~al\mbox{.}(2026h)]%
         {R075}
 \bibfield{author}{\bibinfo{person}{Xiaoya Li}, \bibinfo{person}{Albert Wang},
   \bibinfo{person}{Guoyin Wang}, \bibinfo{person}{Jiwei Li}, {et~al\mbox{.}}}
-  \bibinfo{year}{2025}\natexlab{e}.
+  \bibinfo{year}{2026}\natexlab{h}.
 \newblock \bibinfo{title}{{CUDA-L1: Improving CUDA Optimization via Contrastive
   Reinforcement Learning}}.
 \newblock
-  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2507.14111v13}{arXiv:2507.14111v13}}.
+  \bibinfo{howpublished}{\href{https://proceedings.iclr.cc/paper_files/paper/2026/hash/c94bbbef466ab1b2cfa100e41413b3a8-Abstract-Conference.html}{International
+  Conference on Learning Representations (ICLR)},
+  \href{https://arxiv.org/abs/2507.14111v13}{arXiv:2507.14111v13}}.
 \newblock
 
 
-\bibitem[Li et~al\mbox{.}(2026h)]%
+\bibitem[Li et~al\mbox{.}(2026i)]%
         {S0257}
 \bibfield{author}{\bibinfo{person}{Xuanzhe Li}, \bibinfo{person}{Ziyan Weng},
   \bibinfo{person}{Zhiyu Zhu}, {and} \bibinfo{person}{Junhui Hou}.}
-  \bibinfo{year}{2026}\natexlab{h}.
+  \bibinfo{year}{2026}\natexlab{i}.
 \newblock \bibinfo{title}{{AgentCompile: An LLM-Guided Compiler for Direct CUDA
   Inference}}.
 \newblock
@@ -1440,11 +1452,11 @@
 \newblock
 
 
-\bibitem[Li et~al\mbox{.}(2026j)]%
+\bibitem[Li et~al\mbox{.}(2026k)]%
         {S0454}
 \bibfield{author}{\bibinfo{person}{Zenan Li}, \bibinfo{person}{Ziran Yang},
   \bibinfo{person}{Mike He}, \bibinfo{person}{Zhaoyu Li}, {et~al\mbox{.}}}
-  \bibinfo{year}{2026}\natexlab{j}.
+  \bibinfo{year}{2026}\natexlab{k}.
 \newblock \bibinfo{title}{{VeriTile: Machine-Checked Verification of Triton
   Kernels with LLM Agents}}.
 \newblock
@@ -1794,13 +1806,18 @@
         {R119}
 \bibfield{author}{\bibinfo{person}{Anne Ouyang}, \bibinfo{person}{Simon Guo},
   \bibinfo{person}{Simran Arora}, \bibinfo{person}{Alex~L. Zhang},
-  {et~al\mbox{.}}} \bibinfo{year}{2025}\natexlab{}.
-\newblock \bibinfo{title}{{KernelBench: Can LLMs Write Efficient GPU Kernels?}}
+  \bibinfo{person}{William Hu}, \bibinfo{person}{Christopher Re}, {and}
+  \bibinfo{person}{Azalia Mirhoseini}.} \bibinfo{year}{2025}\natexlab{}.
+\newblock \showarticletitle{{KernelBench: Can LLMs Write Efficient GPU
+  Kernels?}}. In
+  \bibinfo{booktitle}{\emph{\href{https://proceedings.mlr.press/v267/ouyang25a.html}{Proceedings
+  of the 42nd International Conference on Machine Learning}}}
+  \emph{(\bibinfo{series}{Proceedings of Machine Learning Research},
+  Vol.~\bibinfo{volume}{267})}. \bibinfo{publisher}{PMLR},
+  \bibinfo{address}{Vancouver, Canada}, \bibinfo{pages}{47356--47415}.
 \newblock
-  \bibinfo{howpublished}{\href{https://proceedings.mlr.press/v267/ouyang25a.html}{ICML,
-  PMLR 267, 47356--47415},
-  \href{https://arxiv.org/abs/2502.10517v1}{arXiv:2502.10517v1}}.
 \newblock
+\shownote{\href{https://arxiv.org/abs/2502.10517v1}{arXiv:2502.10517v1}}.
 
 
 \bibitem[Pan et~al\mbox{.}(2026)]%
@@ -2067,16 +2084,18 @@
 \newblock
 
 
-\bibitem[Spector et~al\mbox{.}(2024)]%
+\bibitem[Spector et~al\mbox{.}(2025)]%
         {R148}
 \bibfield{author}{\bibinfo{person}{Benjamin~F. Spector},
   \bibinfo{person}{Simran Arora}, \bibinfo{person}{Aaryan Singhal},
   \bibinfo{person}{Daniel~Y. Fu}, {et~al\mbox{.}}}
-  \bibinfo{year}{2024}\natexlab{}.
-\newblock \bibinfo{title}{{ThunderKittens: Simple, Fast, and Adorable AI
+  \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{{ThunderKittens: Simple, Fast, and Adorable
   Kernels}}.
 \newblock
-  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2410.20399v1}{arXiv:2410.20399v1}}.
+  \bibinfo{howpublished}{\href{https://proceedings.iclr.cc/paper_files/paper/2025/hash/05dc08730e32441edff52b0fa6caab5f-Abstract-Conference.html}{International
+  Conference on Learning Representations (ICLR)},
+  \href{https://arxiv.org/abs/2410.20399v1}{arXiv:2410.20399v1}}.
 \newblock
 
 
@@ -2385,12 +2404,9 @@
 \newblock \bibinfo{title}{{Mastering Sparse CUDA Generation through Pretrained
   Models and Deep Reinforcement Learning}}.
 \newblock
-  \bibinfo{howpublished}{\href{https://proceedings.iclr.cc/paper_files/paper/2026/file/32400dbdd8b99abe47a49e43dcb1fcf5-Paper-Conference.pdf}{ICLR}}.
+  \bibinfo{howpublished}{\href{https://proceedings.iclr.cc/paper_files/paper/2026/file/32400dbdd8b99abe47a49e43dcb1fcf5-Paper-Conference.pdf}{International
+  Conference on Learning Representations (ICLR)}}.
 \newblock
-\urldef\tempurl%
-\url{https://proceedings.iclr.cc/paper_files/paper/2026/file/32400dbdd8b99abe47a49e43dcb1fcf5-Paper-Conference.pdf}
-\showURL{%
-\tempurl}
 
 
 \bibitem[Wang et~al\mbox{.}(2026e)]%
@@ -2788,14 +2804,21 @@
         {R042}
 \bibfield{author}{\bibinfo{person}{Yang Yu}, \bibinfo{person}{Peiyu Zang},
   \bibinfo{person}{Chi~Hsu Tsai}, \bibinfo{person}{Haiming Wu},
-  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{}.
+  \bibinfo{person}{Yixin Shen}, \bibinfo{person}{Jialing Zhang},
+  \bibinfo{person}{Haoyu Wang}, \bibinfo{person}{Zhiyou Xiao},
+  \bibinfo{person}{Jingze Shi}, \bibinfo{person}{Yuyu Luo},
+  \bibinfo{person}{Wentao Zhang}, \bibinfo{person}{Chunlei Men},
+  \bibinfo{person}{Guang Liu}, {and} \bibinfo{person}{Yonghua Lin}.}
+  \bibinfo{year}{2026}\natexlab{}.
 \newblock \bibinfo{title}{{Towards Automated Kernel Generation in the Era of
   LLMs}}.
 \newblock
-  \bibinfo{howpublished}{\href{https://ijcai.org/proceedings/2026/895}{IJCAI,
-  Survey Track, 8069--8077},
+  \bibinfo{howpublished}{\href{https://ijcai.org/proceedings/2026/895}{Proceedings
+  of the 35th International Joint Conference on Artificial Intelligence
+  (IJCAI), Survey Track, 8069--8077},
   \href{https://arxiv.org/abs/2601.15727v3}{arXiv:2601.15727v3}}.
 \newblock
+\href{https://doi.org/10.24963/ijcai.2026/895}{doi:\nolinkurl{10.24963/ijcai.2026/895}}
 
 
 \bibitem[Zang et~al\mbox{.}(2026)]%
@@ -2870,26 +2893,30 @@
 \newblock
 
 
-\bibitem[Zhang et~al\mbox{.}(2026i)]%
+\bibitem[Zhang et~al\mbox{.}(2026j)]%
         {S0496}
 \bibfield{author}{\bibinfo{person}{Genrui Zhang}, \bibinfo{person}{Erle Zhu},
   \bibinfo{person}{Jinfeng Zhou}, \bibinfo{person}{Caiyan Jia}, {and}
-  \bibinfo{person}{Hongning Wang}.} \bibinfo{year}{2026}\natexlab{i}.
+  \bibinfo{person}{Hongning Wang}.} \bibinfo{year}{2026}\natexlab{j}.
 \newblock \bibinfo{title}{{SkillEvolver: Skill Learning as a Meta-Skill}}.
 \newblock
   \bibinfo{howpublished}{\href{https://arxiv.org/abs/2605.10500v1}{arXiv:2605.10500v1}}.
 \newblock
 
 
-\bibitem[Zhang et~al\mbox{.}(2025d)]%
+\bibitem[Zhang et~al\mbox{.}(2026i)]%
         {R093}
 \bibfield{author}{\bibinfo{person}{Genghan Zhang}, \bibinfo{person}{Shaowei
   Zhu}, \bibinfo{person}{Anjiang Wei}, \bibinfo{person}{Zhenyu Song},
-  {et~al\mbox{.}}} \bibinfo{year}{2025}\natexlab{d}.
+  \bibinfo{person}{Allen Nie}, \bibinfo{person}{Zhen Jia},
+  \bibinfo{person}{Nandita Vijaykumar}, \bibinfo{person}{Yida Wang}, {and}
+  \bibinfo{person}{Kunle Olukotun}.} \bibinfo{year}{2026}\natexlab{i}.
 \newblock \bibinfo{title}{{AccelOpt: A Self-Improving LLM Agentic System for AI
   Accelerator Kernel Optimization}}.
 \newblock
-  \bibinfo{howpublished}{\href{https://arxiv.org/abs/2511.15915v2}{arXiv:2511.15915v2}}.
+  \bibinfo{howpublished}{\href{https://proceedings.mlsys.org/paper_files/paper/2026/hash/0f8426558905746fc38da5e335700aec-Abstract-Conference.html}{Proceedings
+  of Machine Learning and Systems (MLSys) 8},
+  \href{https://arxiv.org/abs/2511.15915v2}{arXiv:2511.15915v2}}.
 \newblock
 
 

@@ -12,7 +12,7 @@ An agent can edit a single kernel while an evaluator times the whole application
 A study may compare against a tuned library on one device and run held-out tests on another. We trace each combination of these observations to the workload and implementations tested (Section~\ref{sec:map}).
 
 \paragraph{RQ3. When does the preferred method change?}
-We compare configurations within each published table, derive bounds from aggregate rates and vary the workload mix while keeping the measured times fixed (Sections~\ref{sec:quant}--\ref{sec:ub}).
+We ask how far the winner under one reference falls behind the best method under another. We also derive bounds from aggregate rates and vary the workload mix with measured times held fixed (Sections~\ref{sec:quant}--\ref{sec:ub}).
 
 \subsection{Relation to prior surveys and measurement studies}
 \begin{table}[tbp]
@@ -60,7 +60,7 @@ We queried arXiv, Crossref, OpenReview and Hugging Face Papers on 16 December 20
 \paragraph{Screening.}
 We removed 295 non-submissions or incomplete records and 17 date failures from 2,044 hits. We matched identifiers without arXiv version suffixes, normalized titles by removing punctuation, spaces and case, and inspected likely version pairs. Removing 573 repeated hits left 1,159 reports, including 89 already mapped. Of the other 1,070, title and available abstract screening retained 150 for retrieval. We obtained 133 complete reports and excluded 14 after inspection. The remaining 17 lacked a complete accessible copy in this search. Indexed passages for some inform the appendix only. Thus $137+119=256$ reports entered the map. Of the 119 additions, 114 appeared in the arXiv queries (Table~\ref{tab:search}). The marginal yield of the other sources depends on query choice and truncation. The searches recovered only $89/137$ of the collection, a check on overlap with a convenience sample rather than an estimate of population recall.
 
-The missing 48 reports include 20 optimizers. The searches missed 9 of 10 engine optimizers and 10 of 12 reports with service timings in the seed set, compared with 7 of 62 with local timings. Restricting the map to the 140 electronically retrieved optimizers lowers the service share from $16/160$ (10.0\%) to $6/140$ (4.3\%) and the three-way evidence intersection from nine to six. Twelve of 14 seed titles containing \emph{serving} or \emph{inference} and all four mentioning \emph{megakernel} were missed. Our title queries relied on narrower phrases such as \emph{serving optimization}. This vocabulary mismatch helps explain why curation matters for systems work. The returned records do not identify the effects of indexing and rank limits separately.
+The missing 48 reports include 20 optimizers. The searches missed 9 of 10 engine optimizers and 10 of 12 reports with service timings in the seed set, compared with 7 of 62 with local timings. Restricting the map to the 140 electronically retrieved optimizers lowers the service share from $16/160$ (10.0\%) to $6/140$ (4.3\%) and the three-way evidence intersection from nine to six. Twelve of 14 seed titles containing \emph{serving} or \emph{inference} and all four mentioning \emph{megakernel} were missed. Our title queries relied on narrower phrases such as \emph{serving optimization}. This vocabulary mismatch helps explain why curation matters for systems work. Indexing and rank limits can also affect retrieval. Appendix~\ref{app:robust} reports a separate title screen of systems venues.
 
 \paragraph{Scope and exclusions.}
 The extension targets LLM-guided construction or optimization of accelerator programs, including compilation, execution systems and benchmarks, tests, diagnostics or tools for these tasks. We excluded operating-system kernels, CPU-only targets, acceleration of an LLM without language-model involvement in optimization, and translation without a performance objective. Compiler-assisted C-to-Triton translation with explicit optimization and timing qualifies \cite{S0722}. The starting set also preserves five contextual reports and adjacent enabling technologies, including conventional tools. Accordingly, 256 is a reading index with broader boundaries than the optimizer population. Targeted consultation of reviews, blogs, leaderboards, code changes and Chinese-language engineering announcements contributes no extra observations to the map.
@@ -109,7 +109,7 @@ Let $\tau_e(p,x,d)$ denote a positive time for a fixed unit of work at endpoint 
  U_e(p;W)=\E_{(x,d)\sim W}
  \left[\log\frac{\tau_e(p_0,x,d)}{\tau_e(p,x,d)}\right].
 \end{equation}
-An agent returns $\hat p=\mathcal S(h_T)$, the selected executable or dispatch policy. At fixed resources the design problem is to maximize expected utility over feasible policies, subject to a declared correctness contract and any operational constraints. Search uses a development estimate. The evaluator then checks $\widehat C_{S_{\rm final}}(\hat p)$ and measures held-out utility. Reporting the best final-test observation over multiple revisions turns the test into a selection resource. A deployment that tolerates no invalid responses may reject an otherwise fast candidate. A deployment with a validated per-shape fallback can instead time the complete dispatch policy, including guard overhead.
+An agent returns $\hat p=\mathcal S(h_T)$, the selected executable or dispatch policy. At fixed resources the design problem is to maximize expected utility in Eq.~\eqref{eq:objective} over feasible policies, subject to a declared correctness contract and any operational constraints. Search uses a development estimate. The evaluator then checks $\widehat C_{S_{\rm final}}(\hat p)$ and measures held-out utility. Reporting the best final-test observation over multiple revisions turns the test into a selection resource. A deployment that tolerates no invalid responses may reject an otherwise fast candidate. A deployment with a validated per-shape fallback can instead time the complete dispatch policy, including guard overhead.
 
 For a service, optimizing mean log time may obscure first-token latency, tail latency or power. An alternative is to maximize completed tokens per second under fixed arrival conditions and a specified tail constraint, reporting the quality and memory limits separately. A composite score requires its weights and direction for every component. In DuoDiscover's hour-20 rising-rate vLLM sweep, the reported composite is $1.92\times$ while throughput is $1.01\times$ \cite[App.~D.1, Fig.~8a and discussion following Table~12]{R100}. Table~12 itself holds the arrival rate fixed. Using its load conditions to interpret the sweep would attach the composite to the wrong workload.
 
@@ -216,7 +216,7 @@ Fixed LM means that the study fits no task model. Fitted covers supervised gener
 \item[$B$] An optimized comparator such as a specialist library, tuned expert implementation, optimizing compiler, optimized starter or established engine. An eager framework call alone is insufficient. This is a comparator class, with no presumption that precision or tuning effort is matched.
 \item[$D$] Candidate runtime or efficiency on at least two named physical accelerator models or distinguishable target variants. Repeated instances of one model, simulator-only results and use of another device solely for training do not qualify. Different programs or tuning runs may supply the two observations.
 \item[$H$] A check with some documented separation of input information from the optimizer. This includes hidden seeds, withheld inputs and fresh cases before repair, even when the optimizer may receive aggregate feedback. A training split, ordinary random testing or unseen shapes tested only for speed are insufficient. This broad disclosure indicator does not guarantee a fresh final test.
-\item[$I$, $S$, $R$] $I$ denotes direct candidate timing in a complete model, application or serving workload. $S\subseteq I$ requires an actual serving path or serving component with a request-level measure. $R\subseteq S$ further requires recorded sessions or production traffic in a timed service evaluation. Fixed-length requests can satisfy $S$. A benchmark-derived operator, production shape or proxy trace alone cannot satisfy $R$.
+\item[$I$, $S$, $R$] $I$ denotes direct candidate timing within an integrated model, application or serving path. $S\subseteq I$ requires an actual serving path or serving component with a request-level measure. $R\subseteq S$ further requires recorded sessions or production traffic in a timed service evaluation. Fixed-length requests can satisfy $S$. A benchmark-derived operator, production shape or proxy trace alone cannot satisfy $R$.
 \end{description}
 The endpoint for a standalone KernelBench program, including Level 3, is local unless the candidate is also measured in an integrated model or serving path. A simulated arrival pattern driving a single GEMM remains local \cite{R070}. Results for a model forward pass with one query can count toward $I$ even when the evidence for workload diversity is weak \cite{R051}. These rules separate ascertainable facts about execution from judgments about generality.
 
@@ -255,7 +255,7 @@ The change in the sample matters more than the three coding corrections (Table~\
 \subsection{Can the evidence be combined?}
 An optimized comparator appears in 93 of 160 papers (58.1\%), multiple accelerator targets in 59 (36.9\%) and a separated correctness check in 19 (11.9\%). Forty-nine papers report both $B$ and $D$. Only nine of those also document $H$ (Table~\ref{tab:map}). The comparator class alone does not establish baseline quality. A repository implementation can be a specialist comparator and still be weak for a particular problem. TritonForge, for example, flags a $95\times$ outlier associated with a weak reference \cite[pp.~5--7]{R069}.
 
-For each of the nine optimizer papers we sought one workload with a specified input regime, a common numerical or task contract, a report of correctness cases explicitly withheld from search, and candidate and optimized-reference performance on each of at least two hardware targets. We allowed separate tuning on each target. We required the checks to apply to the variants being timed. Table~\ref{tab:join} shows the closest observations and the missing link in each case. None of the nine establishes this combination in the material we inspected. A failure to confirm the combination leaves the individual measurements intact.
+For each of the nine optimizer papers we sought one workload with a specified input regime, a common numerical or task contract, a report of correctness cases explicitly withheld from search, and candidate and optimized-reference performance on each of at least two hardware targets. We allowed separate tuning on each target. We required the checks to apply to the variants being timed. Table~\ref{tab:join} shows the closest observations and the missing link in each case. None of the nine reports supplies enough evidence to confirm the full combination. One study supplies a comparison under a weaker quality criterion. The other eight remain unconfirmed. A failure to confirm the combination leaves the individual measurements intact.
 
 \begin{table}[tbp]
 \centering\topp
@@ -281,7 +281,7 @@ Relaxing just the correctness requirement to accept post-search task quality mak
 
 \subsection{How does integrated timing vary with edit scope?}
 
-The endpoint depends strongly on what the agent can change. All 15 engine studies time a complete workload, versus 6 of 18 graph studies and 9 of 125 kernel studies. The latter include AReaL-TIK's training measurements and AgenticCANN's insertion of 53 normalization operators into Pangu \cite{S0355,S0501}. Restricting the map to non-engine edits leaves $15/145$ integrated measurements. Five studies time complete applications in electronic design or scientific computing \cite{S0410,S0442,S0460,S0465,S0544}. Restricting $I$ to machine learning models and services lowers coverage from $30/160$ to $25/160$ overall and from $9/125$ to $7/125$ at kernel scope. A kernel measured after reintegration without a clearly identified application timer remains local \cite[Table~4]{R016}.
+The endpoint depends strongly on what the agent can change. All 15 engine studies time an integrated path, as do 6 of 18 graph studies and 9 of 125 kernel studies. Of the latter nine, six measure a model or application path and three report request-level timings. None documents timed replay of recorded sessions or production traffic. Of the nine kernel studies, only CAKE, MEAKO and Record-Remix-Replay also appear in Table~\ref{tab:join} \cite{R028,S0453,S0465}. MEAKO, for example, times decoding on A100 while excluding prefill and host transfers \cite[Tables~10--11]{S0453}. Other examples include AReaL-TIK's training measurements and AgenticCANN's insertion of 53 normalization operators into Pangu \cite{S0355,S0501}. Restricting the map to non-engine edits leaves $15/145$ integrated measurements. Five studies time complete applications in electronic design or scientific computing \cite{S0410,S0442,S0460,S0465,S0544}. Restricting $I$ to machine learning models and services lowers coverage from $30/160$ to $25/160$ overall and from $9/125$ to $7/125$ at kernel scope. A kernel measured after reintegration without a clearly identified application timer remains local \cite[Table~4]{R016}.
 
 The unadjusted integrated fractions are $28/122$ (23.0\%) for fixed models and $2/38$ (5.3\%) for studies with weight updates. The two exceptions measure a hydrodynamics application \cite{S0460} and a serving system \cite{S0464}. The Kernel-Smith report includes policy training and serving measurements, but the deployed change cannot be attributed to a particular trained checkpoint from the evidence inspected. There are no weight-updating papers at engine or knob scope. Restricting attention to the two shared scopes and averaging both groups under the same scope weights gives
 \begin{equation}
@@ -291,7 +291,7 @@ The unadjusted integrated fractions are $28/122$ (23.0\%) for fixed models and $
 The gap contracts from 17.7 to 6.8 percentage points (pp). Under the updated group's own mix, the fractions become 10.32\% and 5.26\%. With only three graph studies in that group, the contrast is sensitive to a single paper. These calculations describe where authors report measurements. They cannot identify an effect of training.
 
 \paragraph{Sensitivity to difficult cases.}
-The broad $H$ rule includes partially hidden leaderboard data, unseen inputs later used for repair, hidden seeds of uncertain independence and additional states tested only when available \cite{R077,R092,R100,S0465}. Removing those four positives lowers $H$ from 19 to 15 and $BDH$ from nine to seven. Counting only directly timed reports gives $93/153$ for $B$ and $18/153$ for $H$. Requiring an explicit timing rather than a performance component of a second-device score removes one $D$ case \cite{S0382}. Excluding the preference-only case leaves 28 policy reports and the same eligible comparisons \cite{R080}.
+The broad $H$ rule includes partially hidden leaderboard data, unseen inputs later used for repair, hidden seeds of uncertain independence and additional states tested only when available \cite{R077,R092,R100,S0465}. Removing those four positives lowers $H$ from 19 to 15 and $BDH$ from nine to seven. If we also exclude the proxy validation in Quantization Scientist \cite{R002}, the counts fall to 14 and six. Counting only directly timed reports gives $93/153$ for $B$ and $18/153$ for $H$. Requiring an explicit timing rather than a performance component of a second-device score removes one $D$ case \cite{S0382}. Excluding the preference-only case leaves 28 policy reports and the same eligible comparisons \cite{R080}.
 
 \subsection{What cross-device evidence can establish}
 A cross-device study may ask at least three questions. Can the system produce any legal target program? Can a selected implementation transfer? How much performance can be recovered by retuning? KForge compares a CUDA and Metal workflow across a retained subset. Xe-Forge targets Intel-specific transformations, and MaxKernel searches over Pallas on a TPU \cite{R044,R088,R085}. They characterize different parts of the retargeting problem. In AMDKernelVault, a separate experiment takes HIP kernels optimized on MI325 to MI250 \cite[p.~18]{R121}. This directly probes a transfer direction that comparing independently optimized programs leaves unanswered.
@@ -312,7 +312,7 @@ System & Correct & Pass & Correct & Pass\\
 \bottomrule\end{tabular*}
 \end{table}
 
-On A100, GPT-5.6 Sol leads by 15~pp in pass rate. On H100 it trails by 19~pp. The 34~pp swing from rounded rates exceeds the 9~pp swing in correctness. The contrast compares complete agent systems on common tasks. Device-specific generation, harness and model all enter the result. The table establishes neither the portability of one selected binary nor a causal hardware effect. Aggregate rates also leave the overlap of successful tasks unknown.
+In Table~\ref{tab:gpu}, GPT-5.6 Sol leads on A100 by 15~pp in pass rate. On H100 it trails by 19~pp. The 34~pp swing from rounded rates exceeds the 9~pp swing in correctness. The contrast compares complete agent systems on common tasks. Device-specific generation, harness and model all enter the result. The table establishes neither the portability of one selected binary nor a causal hardware effect. Aggregate rates also leave the overlap of successful tasks unknown.
 
 \section{How evaluation changes the ordering of methods}\label{sec:quant}
 \subsection{The denominator determines the question}
@@ -346,13 +346,35 @@ There are $3\sum_s\binom{n_s}{2}=375$ comparisons. At printed precision 306 pres
 \paragraph{Weight and protocol sensitivity.}
 MusaCoder supplies 165 comparisons. Giving each study equal weight instead gives a mean within-study reversal fraction of 12.6\% at zero margin and 6.9\% at 1~pp. Removing MusaCoder leaves $25/210$ reversals at zero margin and $16/210$ at 1~pp. Removing Dr.~Kernel instead leaves $27/357$ and $15/357$. Restricting pairs to the same recorded selection category within a study leaves $27/318$ and $16/318$. These categories do not equalize device time or tokens. Pairs share rows, levels and evaluation infrastructure, and the data do not provide independent task replicates. We therefore attach no binomial confidence interval to the pooled fraction.
 
-\paragraph{What can be inferred without per-task outcomes?}
+\subsection{What does a choice based on eager PyTorch cost?}
+Suppose a developer chooses the configuration with the highest reported success rate against eager PyTorch and later evaluates that choice against compiled PyTorch. Within one study and level, let $W_E=\arg\max_i r_{i,E}$ contain every eager leader. For $i\in W_E$, the loss in percentage points is
+\begin{equation}
+ L_{E\to C}(i)=\max_j r_{j,C}-r_{i,C}.
+\end{equation}
+For tied leaders we report the loss for each choice. In ten of the 15 panels every eager leader also leads against compiled PyTorch. In four panels the loss is unavoidable, and in one it depends on how the tie is broken (Table~\ref{tab:selection}).
+
+\begin{table}[tbp]
+\centering\topp
+\caption{Choosing against eager PyTorch and scoring against compiled PyTorch. Both rate columns use the compiled reference and the study's own success definition. The ten other panels have zero loss. For Dr.~Kernel Level~3 the tied eager leaders are GPT-5 and Claude, in that order.}
+\label{tab:selection}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Study & Level & Chosen rate (\%) & Best rate (\%) & Loss (pp)\\
+\midrule
+\tabinput{results/selection}
+\bottomrule
+\end{tabular*}
+\end{table}
+
+A small initial lead can hide a larger loss. At Dr.~Kernel Level~2, Claude leads the 14B model by just $0.8$~pp against eager PyTorch ($50.0$ versus $49.2$), yet trails by $3.0$~pp against compiled PyTorch \cite[Tables~1--2]{R067}. A two-sided margin of 2~pp leaves this pair unresolved. The directional loss exceeds 2~pp here and at DRTriton Level~3. Since Dr.~Kernel mixes turn-selection rules, we also removed all three of its panels. Two of the remaining twelve incur a loss, of $4.0$ and $0.2$~pp. These gaps describe choices among published configurations. They do not estimate a change in runtime or isolate the effect of compilation under equal search budgets.
+
+\subsection{What can be inferred without per-task outcomes?}
 CUDA Agent selects a solution per task by maximum speedup over compiled PyTorch \cite[pp.~7--8]{R066}. On 100 Level~2 tasks Opus passes 98, beats eager on 97 and beats compiled on 69. Gemini passes 93 and wins on 91 and 76, respectively. Treat the two win sets as subsets of the same $m$ passing tasks for each policy, with sizes $e,c$. The size $k$ of their intersection satisfies the Fr\'echet bounds
 \begin{equation}
  \max(0,e+c-m)\leq k\leq\min(e,c).
  \label{eq:bound}
 \end{equation}
-The lower limit follows from the union fitting inside $m$ and the upper limit from nesting. Both extremes are attainable from these margins alone. Opus therefore wins against eager alone on 28--29 tasks and Gemini on 15--17. The difference is at least 11 tasks. This identifies an asymmetry behind the reversal without identifying the tasks or attributing it to a specific compiler optimization. The calculation would be invalid if the benchmark chose a different candidate for each reference or conditioned rates on different sets of examples.
+The lower limit in Eq.~\eqref{eq:bound} follows from the union fitting inside $m$ and the upper limit from nesting. Both extremes are attainable from these margins alone. Opus therefore wins against eager alone on 28--29 tasks and Gemini on 15--17. The difference is at least 11 tasks. This identifies an asymmetry behind the reversal without identifying the tasks or attributing it to a specific compiler optimization. The calculation would be invalid if the benchmark chose a different candidate for each reference or conditioned rates on different sets of examples.
 
 \paragraph{Absolute rates can move in either direction.}
 In the original L40S study all seven Level~1 rates rise against compiled PyTorch. The median changes across models are $+14$, $-1$ and $0$~pp at Levels~1, 2 and 3. By contrast, the Level~1 changes for DRTriton with search on H100, CUDA Agent on H20 and Dr.~Kernel 14B on H100 are $-5$, $-2$ and $-2.5$~pp. Compiling a single operator can introduce overhead. Cross-paper differences cannot isolate that mechanism. We use CUDA Agent's Table~1 compiled rates of 97/100/90\% across the three levels, which differ from the abstract's 100/100/92\%. The table supplies both references under one stated selection rule.
@@ -414,7 +436,7 @@ If the optimized computation occupies a fraction $f$ of the baseline critical pa
 \begin{equation}\label{eq:amdahl}
  \frac{T'}{T}=1-f(1-1/s)+\Delta/T .
 \end{equation}
-For $s=4.78$ and no overhead, a 1\% overall reduction requires $f$ of at least $1.26\%$. This is a break-even calculation for a hypothetical matched workload. A sum of GPU durations from overlapping streams cannot supply $f$. On a dependency graph, shortening one branch may expose a different critical path. At saturation, queueing can also amplify a small change in service time.
+By Eq.~\eqref{eq:amdahl}, for $s=4.78$ and no overhead, a 1\% overall reduction requires $f$ of at least $1.26\%$. This is a break-even calculation for a hypothetical matched workload. A sum of GPU durations from overlapping streams cannot supply $f$. On a dependency graph, shortening one branch may expose a different critical path. At saturation, queueing can also amplify a small change in service time.
 
 \paragraph{The unit of work changes during serving.}
 Continuous batching replaces completed requests while others retain their cache state. A faster attention kernel may require repacking key and value pages on every admission. If prefill and decode run on different devices, the representation also determines the bytes transferred and when the decoder can start. DistServe illustrates how placement and bandwidth interact with distinct first-token and per-token targets \cite{distserve}. A controlled comparison replays the same arrivals, prompt lengths and output limits, recording queue delay, host scheduling time, cache occupancy and transfer stalls alongside both latencies.
@@ -466,7 +488,7 @@ For positive candidate times $t_{ij}$, a common reference $b_j$ and weights $q$ 
  \rho^*=\min_{q\in\Delta,\,q^\top d=0}\tfrac12\|q-u\|_1 .
  \label{eq:mass}
 \end{equation}
-Set $\rho^*=\infty$ if the tie is infeasible. Orient the pair so $u^\top d\geq0$. Transfer weight from the largest occupied coefficient to the minimum until the gap closes. Each unit reduces the gap by their difference. No alternative transfer can reduce it more, and repeating after each exhausted donor gives the minimum. For restricted mixes, minimize over the admissible subset instead.
+If Eq.~\eqref{eq:mass} has no feasible solution, set $\rho^*=\infty$. Orient the pair so $u^\top d\geq0$. Transfer weight from the largest occupied coefficient to the minimum until the gap closes. Each unit reduces the gap by their difference. No alternative transfer can reduce it more, and repeating after each exhausted donor gives the minimum. For restricted mixes, minimize over the admissible subset instead.
 
 Now hold $u$ fixed and allow each time to vary by a factor in $[1-\eta,1+\eta]$ for $0\leq\eta<1$. Opposite perturbations shift the gap by at most $\log((1+\eta)/(1-\eta))$. Thus the smallest radius permitting a tie is
 \begin{equation}
@@ -484,7 +506,7 @@ We reconstructed all 23 public scores to within $10^{-6}$ from the published fou
 
 The two largest primary scores, Fable~5.2 at 1.733611 and GPT-6.3 Astra at 1.733449, differ by 0.0093\%. Fable wins the two longer contexts. Their combined weight need only fall from 50\% to 48.635\% to reach a tie if each pair splits its weight equally. Without that restriction, the minimum transfer is about 1.14 percentage points. Starting from equal weights, decrease the weight on 131,072 tokens to 23.858\% and increase that on 8,192 tokens to 26.142\%, leaving the other two at 25\% each. At this mix both scores round to 1.733830. The next closest reversible pair requires 19.92 points (Fig.~\ref{fig:contexts}).
 
-At equal weights the leading pair has $\eta^*=0.00467\%$. Across all pairs, 2 admit ties at 0.1\%, 7 at 0.5\% and 12 at 1\%. The site's separate cost frontier already treats the converted rates of 944.43 and 944.38 tokens/s as tied within 0.05\%, and Astra received a T1.4 waiver \cite{site}. Most pairs remain ordered across mixes. The lead remains unresolved. A decisive comparison would apply identical validation, interleave repeated trials on matched hardware and report uncertainty for the paired log gaps.
+At equal weights, Eq.~\eqref{eq:radius} gives $\eta^*=0.00467\%$ for the leading pair. Across all pairs, 2 admit ties at 0.1\%, 7 at 0.5\% and 12 at 1\%. The site's separate cost frontier already treats the converted rates of 944.43 and 944.38 tokens/s as tied within 0.05\%, and Astra received a T1.4 waiver \cite{site}. Most pairs remain ordered across mixes. The lead remains unresolved. A decisive comparison would apply identical validation, interleave repeated trials on matched hardware and report uncertainty for the paired log gaps.
 
 
 \section{Research agenda and reporting recommendations}
@@ -518,15 +540,16 @@ Integration & Local and integrated measurements, rejected changes, dispatch cost
 \paragraph{Optimize on the critical path.}
 Give developers a trace for diagnosis and reserve a separate replay for grading. Measure each patch alone and then jointly. A gap between joint savings and the sum of individual savings exposes interactions, such as batching gains at the expense of single-request latency \cite{ub,R110,R109}.
 
+\newpage
 \section{Limitations}
 Three services truncate ranked results. OpenReview replies consume search positions, databases share records, and 17 candidate texts were unavailable. The collection overrepresents some systems topics relative to the queries. Neither route systematically covers private deployments. Source dates mix preprints with proceedings. Apparent growth can reflect indexing delays and selection.
 
 Hybrid approaches receive one primary role. The two model-assisted coding passes share potential errors, and a missed appendix could change Table~\ref{tab:join}. We chose the reference screen and thresholds after inspection. Shared tasks and model families, overlapping authors and rounding prevent inference to a population ranking. Ultrafast-Bench represents one snapshot. We did not replicate accelerator experiments or independently validate industrial claims.
 
 \section{Conclusion}
-Which kernel to deploy depends on what it replaces and what requests it will serve. Switching from eager to compiled PyTorch changes the outright winner in four of 15 study--level comparisons. On Ultrafast-Bench, shifting about 1.14 percentage points of weight between context lengths brings the top two configurations to a tie.
+A developer choosing a kernel agent needs to know which implementation the generated code will replace. In four of 15 KernelBench panels, the winner against eager PyTorch trails the best configuration against compiled PyTorch by $0.2$ to $4.0$ percentage points when both are scored against the compiled reference. Even with a fixed reference, changing the mix of context lengths can erase a narrow lead on Ultrafast-Bench.
 
-Only nine of 125 studies that limit edits to kernels time an application or service. To connect a local gain to a user benefit, freeze the selected program and fallback policy, test them on reserved inputs, then replay the same requests with and without the change. Paired local and request timings reveal how much of the improvement reaches the user.
+Only three of the 125 studies confined to kernel edits report request-level measurements. In the SGLang case, latency fell in 23 of 24 configurations, yet the median reduction was only $0.53\%$. To judge whether a change is worth deploying, freeze the selected program and its fallback policy, test both on reserved inputs, then replay matched requests against the incumbent. Report the local timing alongside the request latency so readers can see where the gain reaches users.
 
 \phantomsection\pdfbookmark[1]{Data and research materials}{materials}
 \paragraph{Data and research materials.}
