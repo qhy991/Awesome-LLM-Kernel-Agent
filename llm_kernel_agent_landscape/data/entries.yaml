@@ -123,13 +123,17 @@
   name: TritonForge
   year: 2025
   period: 2025 H2
-  category: LLM4Kernel
-  subcategory: SFT + RL
+  category: Agent4Kernel
+  subcategory: Profiling-guided optimization
   backends:
   - Triton
   method_tags:
-  - sft
-  - rl
+  - profiling
+  - iterative-optimization
+  url: https://arxiv.org/abs/2512.09196
+  first_author: Haonan Li
+  corresponding_author: "-"
+  affiliation: University of California, Riverside; Meta; University of California, Irvine
   source: awesome_llm_kernel_agent
   affiliation_short: UCR · Meta · UCI
   display_priority: 1
@@ -427,15 +431,21 @@
   show_in_report: false
   show_in_full: true
 - id: argus
-  name: ARGUS
+  name: Ave
   year: 2026
   period: 2026+
   category: Agent4Kernel
   subcategory: Data-flow invariants
   backends:
-  - CUDA
+  - AMD MI300X
   method_tags:
   - agent
+  - data-flow
+  - smt
+  url: https://arxiv.org/abs/2604.18616
+  first_author: Haohui Mai
+  corresponding_author: "-"
+  affiliation: CausalFlow Inc.; HKUST; Tsinghua University; Stanford University; UCAS; UC Riverside
   source: awesome_llm_kernel_agent
   affiliation_short: HKUST · Stanford
   display_priority: 0
@@ -457,15 +467,20 @@
   show_in_report: false
   show_in_full: true
 - id: kernelskill
-  name: KernelSkill
+  name: KernelClaw
   year: 2026
   period: 2026+
   category: Agent4Kernel
-  subcategory: Multi-agent + memory
+  subcategory: Multi-agent dual memory
   backends:
   - CUDA
   method_tags:
   - agent
+  - dual-memory
+  url: https://arxiv.org/abs/2603.10085
+  first_author: Qitong Sun
+  corresponding_author: Tianlin Li
+  affiliation: Beihang University; Zhejiang Lab; Nanyang Technological University
   source: awesome_llm_kernel_agent
   affiliation_short: Beihang · NTU
   display_priority: 0
@@ -1626,27 +1641,31 @@
   url: https://arxiv.org/abs/2608.12629
   notes: Co-designs a typed hardware-explicit schedule IR with verifier, cost-model, localized-diagnostic, and reusable-tactic evolution driven by recurring agent failures.
 - id: zomboss
-  name: Zomboss
+  name: Contour
   year: 2026
   period: 2026+
-  category: LLM4Kernel
-  subcategory: Compiler-mediated verified DSE
+  category: Agent4Kernel
+  subcategory: Extensible mapping surfaces
   backends:
   - Gemmini
   - PLENA
+  - VTA
   method_tags:
   - agent
   - compiler-mediated
   - verified-dse
   - emerging-accelerators
   source: awesome_llm_kernel_agent
-  affiliation_short: University of Michigan
+  first_author: Ruijie Gao
+  corresponding_author: "-"
+  affiliation: University of Michigan; The University of Texas at Austin; University of Glasgow
+  affiliation_short: Michigan · UT Austin · Glasgow
   display_priority: 1
   show_in_report: false
   show_in_full: true
   timeline_date: "2026-08"
   url: https://arxiv.org/abs/2608.00894
-  notes: Compiles workload-invariant machine semantics into a reusable mapping interface and confines neural search to verified workload-dependent decisions.
+  notes: Agents search valid schedules and extend the compiler with new scheduling controls when search stalls.
 - id: cutegen
   name: CuTeGen
   year: 2026
@@ -2562,3 +2581,631 @@
   timeline_date: "2026-12"
   url: https://arxiv.org/abs/2612.18795
   notes: An MLIR-to-MLIR compiler whose passes are each proved once in Rocq, letting untrusted agents search pass schedules for kernels that stay memory-safe, race-free, and bit-accurate within a proved error bound.
+- id: ammo
+  name: AMMO
+  year: 2026
+  period: 2026+
+  category: Systems / Platforms
+  subcategory: Kernel integration in vLLM
+  first_author: Jin Huang
+  corresponding_author: '-'
+  affiliation: Amazon Web Services
+  backends:
+  - vLLM
+  - GPU
+  method_tags:
+  - agent
+  - deployment
+  - end-to-end
+  source: awesome_llm_kernel_agent
+  affiliation_short: AWS
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: 2026-08
+  url: https://arxiv.org/abs/2612.15505
+- id: ascendarena
+  name: AscendArena
+  year: 2026
+  period: 2026+
+  category: Benchmarks
+  subcategory: Per-case regression limits
+  first_author: Zixiao Huang
+  corresponding_author: Ruoyu Sun; Xiangfeng Wang
+  affiliation: East China Normal University; Shenzhen Loop Area Institute; Shenzhen Research Institute of Big Data; Autokernel (Shenzhen); The Chinese University of Hong Kong (Shenzhen)
+  backends:
+  - AscendC
+  - NPU
+  method_tags:
+  - cann
+  - benchmark
+  - repository-level
+  source: awesome_llm_kernel_agent
+  affiliation_short: ECNU · Loop · SRIBD · CUHK-SZ
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: 2026-10
+  url: https://arxiv.org/abs/2612.25206
+- id: auto_kforge
+  name: Auto-KForge
+  year: 2026
+  period: 2026+
+  category: Systems / Platforms
+  subcategory: Hardware-specific skills for kernel generation
+  first_author: Ankita Nayak
+  corresponding_author: '-'
+  affiliation: Gimlet Labs
+  backends:
+  - CUDA
+  - HIP
+  method_tags:
+  - agent
+  - verification
+  - blackwell
+  - mi350x
+  source: awesome_llm_kernel_agent
+  affiliation_short: Gimlet Labs
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: 2026-10
+  url: https://arxiv.org/abs/2612.25255
+- id: lmsysdojo
+  name: LMSysDojo
+  year: 2026
+  period: 2026+
+  category: Benchmarks
+  subcategory: Replaying serving optimization patches
+  first_author: Junyan Cheng
+  corresponding_author: '-'
+  affiliation: Dartmouth College; Rice University; Google
+  backends:
+  - vLLM
+  - SGLang
+  method_tags:
+  - benchmark
+  - pull-requests
+  - throughput
+  source: awesome_llm_kernel_agent
+  affiliation_short: Dartmouth · Rice · Google
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: 2026-10
+  url: https://arxiv.org/abs/2612.31405
+- id: pallasbench
+  name: PallasBench
+  year: 2026
+  period: 2026+
+  category: Benchmarks
+  subcategory: Expert TPU kernels as baselines
+  first_author: Cathy Gao
+  corresponding_author: Sethu Sankaran
+  affiliation: Google
+  backends:
+  - TPU
+  - Pallas
+  - JAX
+  method_tags:
+  - benchmark
+  - expert-baselines
+  source: awesome_llm_kernel_agent
+  affiliation_short: Google
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: 2026-11
+  url: https://arxiv.org/abs/2612.31396
+- id: the_price_of_control
+  name: The Price of Control
+  year: 2026
+  period: 2026+
+  category: Benchmarks
+  subcategory: Profiling across GPU languages
+  first_author: Tara Saba
+  corresponding_author: '-'
+  affiliation: University of Toronto
+  backends:
+  - Triton
+  - CuTe
+  - CUDA
+  - PTX
+  method_tags:
+  - profiling
+  - kernelbench
+  source: awesome_llm_kernel_agent
+  affiliation_short: University of Toronto
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: 2026-11
+  url: https://arxiv.org/abs/2612.39995
+- id: cann_bench_2
+  name: CANN Bench 2
+  year: 2026
+  period: 2026+
+  category: Benchmarks
+  subcategory: Hardware-aware NPU scoring
+  first_author: Jiasheng Li
+  corresponding_author: Yuwei Fan; Xue-Jian Gao
+  affiliation: Huawei; Nanjing University
+  backends:
+  - Ascend
+  - NPU
+  method_tags:
+  - cann
+  - benchmark
+  - correctness
+  - performance
+  source: awesome_llm_kernel_agent
+  affiliation_short: Huawei · Nanjing University
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: 2026-11
+  url: https://arxiv.org/abs/2612.04382
+- id: trainium_agent_memory
+  name: Trainium Agent Memory
+  year: 2026
+  period: 2026+
+  category: Agent4Kernel
+  subcategory: Memory and time to verified kernels
+  first_author: Simran Kaur
+  corresponding_author: Evan Becker
+  affiliation: AWS Agentic AI; Princeton University
+  backends:
+  - Trainium
+  - NKI
+  - Rust
+  - Verus
+  method_tags:
+  - agent
+  - memory
+  - formal-verification
+  source: awesome_llm_kernel_agent
+  affiliation_short: AWS · Princeton
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: 2026-12
+  url: https://arxiv.org/abs/2612.04978
+- id: sks
+  name: SKS
+  year: 2026
+  period: 2026+
+  category: Agent4Kernel
+  subcategory: Budgeted search with backup kernels
+  first_author: Yifan Wu
+  corresponding_author: Yufeng Zhang
+  affiliation: Hunan University
+  backends:
+  - GPU
+  method_tags:
+  - agent
+  - speculative-search
+  - kernelbench
+  source: awesome_llm_kernel_agent
+  affiliation_short: Hunan University
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: 2026-12
+  url: https://arxiv.org/abs/2612.07459
+- id: acemd_engine
+  name: ACEMD Engine
+  year: 2026
+  period: 2026+
+  category: Systems / Platforms
+  subcategory: Molecular dynamics on GPUs
+  first_author: Gianni De Fabritiis
+  corresponding_author: Gianni De Fabritiis
+  affiliation: Universitat Pompeu Fabra; ICREA; Acellera Labs
+  backends:
+  - CUDA
+  method_tags:
+  - agent
+  - molecular-dynamics
+  - scientific-computing
+  source: awesome_llm_kernel_agent
+  affiliation_short: UPF · ICREA · Acellera
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: 2026-12
+  url: https://arxiv.org/abs/2612.15283
+- id: beyond_speedups
+  name: Beyond Speedups
+  year: 2026
+  period: 2026+
+  category: Benchmarks
+  subcategory: Correctness and shape coverage
+  first_author: Ankita Nayak
+  corresponding_author: '-'
+  affiliation: Gimlet Labs
+  backends:
+  - GPU
+  method_tags:
+  - evaluation
+  - speed-of-light
+  - correctness
+  - shape-coverage
+  source: awesome_llm_kernel_agent
+  affiliation_short: Gimlet Labs
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: 2026-12
+  url: https://arxiv.org/abs/2612.15895
+- id: redrsi_serve
+  name: RedRSI-Serve
+  year: 2026
+  period: 2026+
+  category: Systems / Platforms
+  subcategory: Serving optimization across accelerators
+  first_author: Juntong Wu
+  corresponding_author: Juntong Wu; Junyi Chen; Weihang Chen
+  affiliation: Xiaohongshu Inc.; Peking University; Shanghai Jiao Tong University; University of Electronic Science and Technology of China
+  backends:
+  - SGLang
+  - vLLM
+  - Ascend
+  method_tags:
+  - multi-agent
+  - rsi
+  - serving
+  source: awesome_llm_kernel_agent
+  affiliation_short: Xiaohongshu · PKU · SJTU · UESTC
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: 2026-12
+  url: https://arxiv.org/abs/2612.18163
+- id: dragstrip
+  name: Dragstrip
+  year: 2026
+  period: 2026+
+  category: Benchmarks
+  subcategory: End-to-end GPU porting benchmarks
+  first_author: Mingzhe Du
+  corresponding_author: Mingzhe Du
+  affiliation: National University of Singapore; Nanyang Technological University; CAIR, VinUniversity
+  backends:
+  - OpenMP
+  - CUDA
+  method_tags:
+  - agent
+  - benchmark
+  - porting
+  - end-to-end
+  source: awesome_llm_kernel_agent
+  affiliation_short: NUS · NTU · VinUniversity
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: 2026-12
+  url: https://arxiv.org/abs/2612.21036
+- id: kernelfuser
+  name: KernelFuser
+  year: 2026
+  period: 2026+
+  category: Agent4Kernel
+  subcategory: Forward and backward graph fusion
+  first_author: Wenbin Wang
+  corresponding_author: Jia Liu; Menglu Yu
+  affiliation: The Ohio State University; Meta
+  backends:
+  - PyTorch
+  - Triton
+  method_tags:
+  - agent
+  - fusion
+  - training
+  - inference
+  source: awesome_llm_kernel_agent
+  affiliation_short: Ohio State · Meta
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: 2026-12
+  url: https://arxiv.org/abs/2612.21258
+- id: swe_kernel_bench
+  name: SWE-KERNEL-BENCH
+  year: 2026
+  period: 2026+
+  category: Benchmarks
+  subcategory: Merged GPU optimization patches
+  first_author: Matan Orbach
+  corresponding_author: '-'
+  affiliation: IBM Research
+  backends:
+  - CUDA
+  - Triton
+  method_tags:
+  - benchmark
+  - pull-requests
+  - production
+  source: awesome_llm_kernel_agent
+  affiliation_short: IBM Research
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: 2026-12
+  url: https://arxiv.org/abs/2612.21630
+- id: vitakernels
+  name: VitaKernels
+  year: 2026
+  period: 2026+
+  category: Benchmarks
+  subcategory: Kernels from scientific AI models
+  first_author: Xinwu Ye
+  corresponding_author: He Cao; Shenghua Gao
+  affiliation: The University of Hong Kong; AbIntelli; The Chinese University of Hong Kong; IDEA; Chinese Academy of Sciences; Fudan University; Alibaba; Tsinghua University
+  backends:
+  - CUDA
+  method_tags:
+  - benchmark
+  - scientific-ai
+  - gpu-profiling
+  source: awesome_llm_kernel_agent
+  affiliation_short: HKU · AbIntelli · CUHK · IDEA
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: 2026-12
+  url: https://arxiv.org/abs/2612.22237
+- id: meako
+  name: MEAKO
+  year: 2026
+  period: 2026+
+  category: Agent4Kernel
+  subcategory: Expert ownership of kernel edits
+  first_author: Lin Gao
+  corresponding_author: Lin Gao; Ziqi Liu; Zhe Xiao
+  affiliation: Carnegie Mellon University
+  backends:
+  - Triton
+  method_tags:
+  - multi-agent
+  - profiling
+  - search
+  source: awesome_llm_kernel_agent
+  affiliation_short: CMU
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: 2026-12
+  url: https://arxiv.org/abs/2612.23217
+- id: veritile
+  name: VeriTile
+  year: 2026
+  period: 2026+
+  category: Agent4Kernel
+  subcategory: Lean proofs for Triton kernels
+  first_author: Zenan Li
+  corresponding_author: '-'
+  affiliation: ETH Zurich; Princeton University; University of Toronto
+  backends:
+  - Triton
+  - Lean
+  method_tags:
+  - formal-verification
+  - tileprover
+  - floating-point
+  source: awesome_llm_kernel_agent
+  affiliation_short: ETH · Princeton · UofT
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: 2026-12
+  url: https://arxiv.org/abs/2612.23724
+- id: kernelrank
+  name: KernelRank
+  year: 2026
+  period: 2026+
+  category: Benchmarks
+  subcategory: Cross-platform kernel optimization
+  first_author: Yuheng Si
+  corresponding_author: Yu Li
+  affiliation: Zhejiang University; Li Auto Inc.; Nankai University; KAUST; HiRun
+  backends:
+  - GPU
+  - PPU
+  - NPU
+  method_tags:
+  - benchmark
+  - rsi
+  source: awesome_llm_kernel_agent
+  affiliation_short: ZJU · Li Auto · Nankai · KAUST
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: 2026-12
+  url: https://arxiv.org/abs/2612.24105
+- id: cuverflo
+  name: CuVerFlo
+  year: 2026
+  period: 2026+
+  category: Agent4Kernel
+  subcategory: Verus proofs for Rust CUDA
+  first_author: Mahadi Hasan
+  corresponding_author: '-'
+  affiliation: University of Dhaka; BUET; University of Pennsylvania; University of Virginia
+  backends:
+  - Rust
+  - CUDA
+  - Verus
+  method_tags:
+  - agent
+  - formal-verification
+  - ptx
+  source: awesome_llm_kernel_agent
+  affiliation_short: Dhaka · BUET · Penn · UVA
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: 2026-12
+  url: https://arxiv.org/abs/2612.29125
+- id: assay
+  name: Assay
+  year: 2026
+  period: 2026+
+  category: Systems / Platforms
+  subcategory: Throughput and model quality
+  first_author: Sicheng Zhao
+  corresponding_author: '-'
+  affiliation: Trinity College Dublin
+  backends:
+  - vLLM
+  - CUDA
+  method_tags:
+  - agent
+  - serving
+  - throughput
+  source: awesome_llm_kernel_agent
+  affiliation_short: Trinity College Dublin
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: 2026-12
+  url: https://arxiv.org/abs/2612.31832
+- id: rsi_kernel
+  name: RSI-Kernel
+  year: 2026
+  period: 2026+
+  category: Agent4Kernel
+  subcategory: Learning reusable search policies
+  first_author: Chenxu Zhang
+  corresponding_author: Chenxu Zhang; Jianchao Tan
+  affiliation: Meituan LongCat Team; Imperial College London
+  backends:
+  - C++
+  method_tags:
+  - rsi
+  - policy-learning
+  - ai-accelerator
+  - kimi-delta-attention
+  source: awesome_llm_kernel_agent
+  affiliation_short: Meituan · Imperial
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: 2026-12
+  url: https://arxiv.org/abs/2612.33075
+- id: artisan
+  name: ARTISAN
+  year: 2026
+  period: 2026+
+  category: Agent4Kernel
+  subcategory: Transfer from expert kernels
+  first_author: Yufan Du
+  corresponding_author: Jason Cong
+  affiliation: University of California, Los Angeles; University of Wisconsin–Madison; Amazon
+  backends:
+  - Trainium
+  - NKI
+  method_tags:
+  - agent
+  - knowledge-transfer
+  - hardware-specialization
+  source: awesome_llm_kernel_agent
+  affiliation_short: UCLA · UW–Madison · Amazon
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: 2026-12
+  url: https://arxiv.org/abs/2612.36066
+- id: magos
+  name: MAGOS
+  year: 2026
+  period: 2026+
+  category: Agent4Kernel
+  subcategory: Joint graph and schedule search
+  first_author: Xingbo Gao
+  corresponding_author: Yang Yang
+  affiliation: Zhejiang University; Peking University; AgiBot
+  backends:
+  - GPU
+  method_tags:
+  - agent
+  - megakernel
+  - task-graph
+  - scheduling
+  source: awesome_llm_kernel_agent
+  affiliation_short: ZJU · PKU · AgiBot
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: 2026-12
+  url: https://arxiv.org/abs/2612.36795
+- id: lightspeed
+  name: Lightspeed
+  year: 2026
+  period: 2026+
+  category: Agent4Kernel
+  subcategory: Paired timing for kernel search
+  first_author: Sicheng Zhao
+  corresponding_author: '-'
+  affiliation: Trinity College Dublin
+  backends:
+  - CUDA
+  method_tags:
+  - agent
+  - tree-search
+  - benchmarking
+  - correctness
+  source: awesome_llm_kernel_agent
+  affiliation_short: Trinity College Dublin
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: 2026-12
+  url: https://arxiv.org/abs/2612.37458
+- id: autokernel_tpu
+  name: AutoKernel (TPU)
+  year: 2026
+  period: 2026+
+  category: Systems / Platforms
+  subcategory: Fusion across HLO boundaries
+  first_author: Rabimba Karanjai
+  corresponding_author: Rabimba Karanjai
+  affiliation: PayPal AI
+  backends:
+  - TPU
+  - Pallas
+  - XLA
+  method_tags:
+  - fusion
+  - hlo
+  - model-optimization
+  source: awesome_llm_kernel_agent
+  affiliation_short: PayPal AI
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: 2026-12
+  url: https://arxiv.org/abs/2612.38023
+- id: kda
+  name: KDA
+  year: 2026
+  period: 2026+
+  category: Systems / Platforms
+  subcategory: Kernel workflows for LLM serving
+  first_author: Dongyun Zou
+  corresponding_author: Ligeng Zhu
+  affiliation: Nunchux; Carnegie Mellon University; NVIDIA; MIT; RadixArk; Databricks; Nebius; University of Washington
+  backends:
+  - CUDA
+  - SGLang
+  method_tags:
+  - agent
+  - serving
+  - gpu-scheduling
+  - skills
+  source: awesome_llm_kernel_agent
+  affiliation_short: NVIDIA · CMU · MIT
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: 2026-12
+  url: https://arxiv.org/abs/2612.38337
