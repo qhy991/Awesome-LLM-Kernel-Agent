@@ -26,6 +26,7 @@ flowchart TB
         maxcode["MaxCode<br/><i>Max-reward RL</i>"]
         maxkernel["MaxKernel<br/><i>Multi-agent TPU kernel generation</i>"]
         musacoder["MusaCoder<br/><i>Full-stack CUDA/MUSA RL</i>"]
+        autotrion ~~~ qimen_kernel ~~~ cuda_l1 ~~~ cuda_l2 ~~~ concur ~~~ cudallm ~~~ kevin ~~~ sparse_cuda ~~~ transfer_cuda ~~~ tritonrl ~~~ ascendcraft ~~~ ascend_kernelgen ~~~ ascendllm ~~~ asmevo ~~~ cake ~~~ cuda_agent ~~~ cuda_harness ~~~ cutegen ~~~ drtriton ~~~ dr_kernel ~~~ incoder32b ~~~ kernelllm ~~~ maxcode ~~~ maxkernel ~~~ musacoder
     end
     subgraph agent4kernel["Agentic Workflow"]
         direction TB
@@ -100,6 +101,7 @@ flowchart TB
         xe_forge["Xe-Forge<br/><i>Intel GPU multi-stage</i>"]
         davinci_kernel["daVinci-kernel<br/><i>Co-evolving skill library</i>"]
         musmith["μSmith<br/><i>Specialized serving-engine factory</i>"]
+        cuda_llm ~~~ ai_cuda_engineer ~~~ accelopt ~~~ astra ~~~ cudaforge ~~~ evoengineer ~~~ geak ~~~ gpu_kernel_scientist ~~~ kernelband ~~~ minimal_exec_kernel ~~~ robust_kbench ~~~ stark ~~~ swizzleperf ~~~ tritonforge ~~~ cupilot ~~~ ai_as_compiler ~~~ artisan ~~~ adaexplore ~~~ ask_dont_equip ~~~ atrex_kernel_agent ~~~ autokernel ~~~ automegakernel ~~~ argus ~~~ cuco ~~~ compoundingkernel ~~~ zomboss ~~~ correct_but_unsafe ~~~ cuverflo ~~~ duodiscover ~~~ enginetailor ~~~ evolving_agent_teams ~~~ fact ~~~ flashvector ~~~ fleetrsi ~~~ forge_megakernel ~~~ harness_engineering ~~~ justgoal ~~~ k_search ~~~ keet ~~~ kernel_contracts ~~~ kernelarc ~~~ kernel_audit ~~~ kernelskill ~~~ kernelfoundry ~~~ kernelfuser ~~~ kernelopt ~~~ lark ~~~ llm4llm ~~~ lightspeed ~~~ magos ~~~ meako ~~~ model2kernel ~~~ optiml ~~~ proving_generated_kernels ~~~ qscientist ~~~ qimeng_kernelagent ~~~ rsi_kernel ~~~ rsinfer ~~~ seis ~~~ sks ~~~ solar ~~~ stitchcuda ~~~ tensorlean ~~~ together_compiler ~~~ trainium_agent_memory ~~~ veritile ~~~ warpline ~~~ weaveprofiler ~~~ xe_forge ~~~ davinci_kernel ~~~ musmith
     end
     subgraph datasets["Data Assets"]
         direction TB
@@ -111,6 +113,7 @@ flowchart TB
         kernelbook["KernelBook<br/><i>PyTorch→Triton pairs</i>"]
         amd_kernel_vault["AMDKernelVault<br/><i>Execution-verified AMD kernel corpus</i>"]
         liger_kernel["Liger-Kernel<br/><i>Kernel library</i>"]
+        flaggems ~~~ stack_v2_hpc ~~~ ai_cuda_archive ~~~ flashinfer ~~~ kb_samples ~~~ kernelbook ~~~ amd_kernel_vault ~~~ liger_kernel
     end
     subgraph benchmarks["Evaluation"]
         direction TB
@@ -156,6 +159,7 @@ flowchart TB
         siliconbench["SiliconBench<br/><i>Unified-memory LLM serving evaluation</i>"]
         the_price_of_control["The Price of Control<br/><i>Profiling across GPU languages</i>"]
         vitakernels["VitaKernels<br/><i>Kernels from scientific AI models</i>"]
+        pareval ~~~ backendbench ~~~ computeeval ~~~ equibench ~~~ gpuflopbench ~~~ hecbench ~~~ kernelbench ~~~ multikernelbench ~~~ npueval ~~~ tritonbench ~~~ ascendarena ~~~ ascendgym ~~~ beyond_speedups ~~~ cann_bench_2 ~~~ cudabench ~~~ contract_grade_verifier ~~~ d2k_bench ~~~ dragstrip ~~~ fastkernels ~~~ flashinfer_bench ~~~ hp_agent_bench ~~~ iso_bench ~~~ inferencebench ~~~ infrathon ~~~ kacobench ~~~ kernelbench_verified ~~~ kernelbenchx ~~~ kernelcraft ~~~ kernelgenbench ~~~ kernelrank ~~~ lmsysdojo ~~~ metakernelbench ~~~ ptxbench ~~~ pallasbench ~~~ rsi_inference_bench ~~~ rooflinebench ~~~ sol_execbench ~~~ swe_kernel_bench ~~~ swe_serve ~~~ siliconbench ~~~ the_price_of_control ~~~ vitakernels
     end
     subgraph systems___platforms["Integrated Systems"]
         direction TB
@@ -173,4 +177,5 @@ flowchart TB
         kernelmem["KernelMem<br/><i>Memory + multi-agent</i>"]
         kernelowl["KernelOwl<br/><i>Self-evolving platform</i>"]
         redrsi_serve["RedRSI-Serve<br/><i>Serving optimization across accelerators</i>"]
+        kforge ~~~ kernelevolve ~~~ kernelfalcon ~~~ acemd_engine ~~~ ako4all ~~~ ammo ~~~ assay ~~~ auto_kforge ~~~ autokernel_tpu ~~~ kcert ~~~ kda ~~~ kernelmem ~~~ kernelowl ~~~ redrsi_serve
     end

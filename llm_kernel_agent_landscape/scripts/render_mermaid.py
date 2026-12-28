@@ -95,8 +95,10 @@ def build_category_map(data: dict[str, Any], locale: str) -> str:
         ]
         cat_entries.sort(key=lambda e: (e.get("year", 0), e.get("name", "")))
 
+        entry_ids = []
         for entry in cat_entries:
             safe_id = re.sub(r"[^a-zA-Z0-9_]", "_", entry["id"])
+            entry_ids.append(safe_id)
             label = entry_label(entry)
             sub = sanitize_mermaid_text(entry.get("subcategory", ""))
             if sub:
@@ -104,6 +106,8 @@ def build_category_map(data: dict[str, Any], locale: str) -> str:
             else:
                 lines.append(f'        {safe_id}["{label}"]')
 
+        if len(entry_ids) > 1:
+            lines.append("        " + " ~~~ ".join(entry_ids))
         lines.append("    end")
 
     return "\n".join(lines) + "\n"
