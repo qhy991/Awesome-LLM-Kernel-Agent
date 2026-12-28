@@ -451,6 +451,7 @@
   display_priority: 0
   show_in_report: false
   show_in_full: true
+  notes: "The first arXiv version used the name ARGUS."
 - id: adaexplore
   name: AdaExplore
   year: 2026
@@ -486,6 +487,7 @@
   display_priority: 0
   show_in_report: false
   show_in_full: true
+  notes: "The first arXiv version used the name KernelSkill."
 - id: stitchcuda
   name: StitchCUDA
   year: 2026
@@ -1665,7 +1667,7 @@
   show_in_full: true
   timeline_date: "2026-08"
   url: https://arxiv.org/abs/2608.00894
-  notes: Agents search valid schedules and extend the compiler with new scheduling controls when search stalls.
+  notes: The first arXiv version was titled Rethinking Agentic Kernel Generation for Emerging Accelerators. Agents search valid schedules and extend the compiler with new scheduling controls when search stalls.
 - id: cutegen
   name: CuTeGen
   year: 2026
