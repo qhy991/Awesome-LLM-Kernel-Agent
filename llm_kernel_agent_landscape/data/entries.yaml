@@ -2016,6 +2016,31 @@
   timeline_date: "2026-11"
   url: https://arxiv.org/abs/2611.03517
   notes: Guides kernel optimization with explicit questions that select a hypothesis and the evidence needed to test it, reducing premature tool use and trial-heavy search.
+- id: kernelrank
+  name: KernelRank
+  year: 2026
+  period: 2026+
+  category: Benchmarks
+  subcategory: Cross-accelerator kernel optimization
+  first_author: "Yuheng Si"
+  corresponding_author: "Yu Li"
+  affiliation: "Zhejiang University; Li Auto; Nankai University; KAUST; HiRun"
+  backends:
+  - CUDA
+  - Zhenwu PPU
+  - Ascend NPU
+  method_tags:
+  - benchmark
+  - rsi
+  - kernel-optimization
+  source: awesome_llm_kernel_agent
+  affiliation_short: ZJU / Li Auto
+  display_priority: 1
+  show_in_report: false
+  show_in_full: true
+  timeline_date: "2026-12"
+  url: https://arxiv.org/abs/2612.24105
+  notes: Benchmarks eight LLMs optimizing 20 kernel tasks (Hotspot-20, 114 test cases) across NVIDIA GPU, Zhenwu 810E PPU and Ascend 950PR NPU with 80 rounds of hardware feedback per search and independent retest against device-local PyTorch eager.
 - id: ascendgym
   name: AscendGYM
   year: 2026
